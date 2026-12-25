@@ -17,10 +17,10 @@ published Kumo file imports from them.
 
 ## Install and run
 
-Published publicly as `@agnamo/kumo`. Bun is the runtime.
+Package: `@agnamo/kumo`. Bun is the runtime.
 
 ```sh
-# From npm
+# From npm (after publication)
 npm install @agnamo/kumo
 
 # From this directory; Bun is the runtime. No npm install is needed.
