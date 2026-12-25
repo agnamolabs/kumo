@@ -4,6 +4,9 @@ const root = `${import.meta.dir}/..`;
 const candidates = [
   `${root}/node_modules/typescript/bin/tsc`,
   `${root}/../topos/node_modules/typescript/bin/tsc`,
+  // Nested topos/extensions/kumo layout: the repo root is two levels up
+  // (change.kumo.layout.1). Dev-only lookup; adds no dependency.
+  `${root}/../../node_modules/typescript/bin/tsc`,
 ];
 
 let compiler: string | undefined;

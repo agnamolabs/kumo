@@ -41,7 +41,22 @@ function check(name: string, condition: boolean, detail: string): void {
   else failures.push(`${name}: ${detail}`);
 }
 
-const craw = (await import(new URL("../../craw/src/plugin.ts", import.meta.url).href)) as {
+// Sibling convention first (../../craw from scripts/); also support the nested
+// topos/extensions/kumo layout where craw sits at the tier level, four levels
+// up from this script (change.kumo.layout.1). Nothing in craw is modified.
+const crawCandidates = [
+  new URL("../../craw/src/plugin.ts", import.meta.url).href,
+  new URL("../../../../craw/src/plugin.ts", import.meta.url).href,
+];
+let crawUrl = "";
+for (const candidate of crawCandidates) {
+  if (await Bun.file(new URL(candidate)).exists()) { crawUrl = candidate; break; }
+}
+if (!crawUrl) {
+  process.stderr.write("[fail] craw.checkout: no craw checkout found (sibling ../craw or tier-level)\n");
+  process.exit(1);
+}
+const craw = (await import(crawUrl)) as {
   discoverPlugins(options: { cwd: string }): Promise<CrawPluginManifest[]>;
   getPlugin(id: string): { manifest: CrawPluginManifest | (() => CrawPluginManifest); scrape?: unknown; run?: unknown; doctor?: unknown } | undefined;
   registerPlugin(plugin: unknown): CrawPluginManifest;

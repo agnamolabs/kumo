@@ -1,6 +1,7 @@
 /** CLI argument parser. Command ids are identical to AGENT_TOOL_IDS. */
 
 import { TOOL_IDS, type ToolId } from "../core/types.ts";
+import { refuseVideoWithoutLive, VIDEO_DEFAULTS, resolveVideoSettings, type VideoSettings } from "../record/video.ts";
 
 export interface CommonFlags {
   fixture?: string;
@@ -9,11 +10,11 @@ export interface CommonFlags {
 }
 
 export type CliCommand =
-  | ({ command: "doctor"; cdp?: string } & Partial<CommonFlags>)
+  | ({ command: "doctor"; cdp?: string; ffmpeg?: string } & Partial<CommonFlags>)
   | ({ command: "scrape"; url: string; schema?: string } & Partial<CommonFlags>)
   | ({ command: "crawl"; url: string; depth: number; delay: number } & Partial<CommonFlags>)
   | ({ command: "interact"; url: string; profile: "ghost" | "humanize" | "plain"; seed?: string } & Partial<CommonFlags>)
-  | ({ command: "record"; url: string; mode: "frames" | "screencast" } & Partial<CommonFlags>)
+  | ({ command: "record"; url?: string; mode: "frames" | "screencast"; live: boolean; all: boolean; cdp?: string; video?: boolean; videoSettings?: VideoSettings; ffmpeg?: string } & Partial<CommonFlags>)
   | { command: "replay"; manifest: string }
   | { command: "mcp"; stdio: boolean };
 
@@ -68,7 +69,7 @@ export function parseCliArgs(argv: readonly string[]): CliCommand {
 
   switch (command) {
     case "doctor":
-      return { command, fixture, out, headless, cdp: takeValue(flags, "cdp") };
+      return { command, fixture, out, headless, cdp: takeValue(flags, "cdp"), ffmpeg: takeValue(flags, "ffmpeg") };
     case "scrape":
       return { command, url: requireUrl(), fixture, out, headless, schema: takeValue(flags, "schema") };
     case "crawl":
@@ -93,7 +94,21 @@ export function parseCliArgs(argv: readonly string[]): CliCommand {
       if (mode !== "frames" && mode !== "screencast") {
         throw new Error(`--record must be frames or screencast, received ${mode}`);
       }
-      return { command, url: requireUrl(), fixture, out, headless, mode };
+      // `*` (or --all) means "capture every page target the browser has open"
+      // instead of naming one URL. Live capture is opt-in; the deterministic
+      // path still needs a URL to label its scripted trace.
+      const all = positional[0] === "*" || flags.has("all");
+      const url = all ? undefined : requireUrl();
+      const video = flags.has("video");
+      // `--video` means "encode a real MP4 from live CDP frames". It needs the
+      // live capture path, so it is refused where only the deterministic
+      // renderer or the in-place burst capture would run.
+      refuseVideoWithoutLive(video, flags.has("live"));
+      if (video && all) throw new Error("--all cannot be combined with --video: record one URL per video");
+      const videoSettings = video
+        ? resolveVideoSettings({ fps: numberFlag("fps", VIDEO_DEFAULTS.fps), durationMs: numberFlag("duration", VIDEO_DEFAULTS.durationMs) })
+        : undefined;
+      return { command, url, out, headless, mode, live: flags.has("live"), all, cdp: takeValue(flags, "cdp"), video, videoSettings, ffmpeg: takeValue(flags, "ffmpeg") };
     }
     case "replay": {
       const manifest = positional[0] ?? takeValue(flags, "manifest");

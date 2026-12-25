@@ -422,3 +422,50 @@ fail and name it) and the behavior predates this fix.
 
 **Final: PASS WITH WARNINGS — 0 blocks, 1 warning (W1).** `global_coherence_check: {}`
 ( Supervisor completes ).
+
+## Video capture (change.kumo.video.1)
+
+`kumo record <url> --live --video` records a real page. Frames are real page pixels taken through CDP
+`Page.captureScreenshot`, the external `ffmpeg` program encodes them as an H.264 MP4, and `ffprobe` then
+has to confirm the file against what was captured. The file is a **non-deterministic capture of one run**:
+its manifest and the command output say `"deterministic": false`, and another run records different frames.
+
+`ffmpeg` and `ffprobe` are external programs, not dependencies. `dependencies` and `devDependencies` in
+`package.json` stay empty. The programs are found through `--ffmpeg <path>` or on `PATH`, and
+`kumo doctor` reports whether ffmpeg was found and which version.
+
+The command produces no video, and exits non-zero, when navigation to the URL fails, when the first and
+last frames are identical, when ffmpeg or ffprobe is missing, or when ffprobe disagrees with the capture.
+`--video` without `--live` is refused on the command line, in the agent executor and in MCP. Without
+`--live`, `kumo record` still writes its deterministic frame manifest and is not a video.
+
+### What was run
+
+- One real capture of the Topos production build at `http://127.0.0.1:4174/`, in headless Edge. `ffprobe`
+  reported h264, 1280x720, 10/1, 41 frames, duration 4.100000, size 21602. The first frame shows the new
+  tab; the last frame shows the address bar with text typed through CDP input events. The video and its
+  evidence are kept in the Topos repository as `docs/release/kumo-session-after-polish.mp4` and
+  `docs/release/kumo-video-after-polish.json`. SHA-256 of the MP4:
+  `28a4b5f50a336652ee03025d8a13dc4e38ee28fdf5410424a2e2c54294c9b94f`.
+- A real refusal against a closed port: exit 2 with
+  `navigation to http://127.0.0.1:4999/ failed: net::ERR_CONNECTION_REFUSED; refusing to encode an error page as a video`.
+- `bun test tests/video.test.ts`: 32 pass / 0 fail. No test starts a real process. Each refusal was also
+  watched failing with its guard switched off in the source: navigation, identical first and last frame,
+  ffmpeg missing, ffprobe missing, ffprobe failing, and the executor rule that `--video` needs `--live`.
+- `bun run validate`: 29 pass / 1 warn / 0 fail. `bun run emit:check`: pass.
+
+### What was not run, or did not pass
+
+- `bun run test` in the repair staging copy exits 1. Three tests in `tests/validate.test.ts` fail because
+  `scripts/validate.ts` reads `../topos/runbook/contracts/browser-pool-extension-contract.md` and the staging
+  copy has no sibling directory named `topos`. `bun run test:validate` exits 1 for the same reason. These
+  tests were not re-run in a layout where that path exists.
+- No gate in the staging copy reaches the golden-hash checks in `scripts/validate.ts`. Measured directly,
+  `record-frames` matches its pinned value. `record-screencast` does not: the artifact hashes to
+  `b6a24bb2a0a1d4aaadc827434176014c0d09be6f0415513f1b7815587d085916`, against the pinned
+  `8c7cbf85cca02db880610abaedacfeecdc2465e89fed8aa5fa992dd977eb529e`. The same value is produced at the
+  baseline commit `9efea66` and at HEAD, so change.kumo.video.1 neither caused nor fixed it. It is an older
+  defect in Kumo and it is not fixed here.
+- `bun run typecheck` exits 1 in the staging copy because `scripts/typecheck.ts` finds no TypeScript compiler
+  there. The same compile, run with a compiler from another checkout, exits 0.
+- No video was captured from the Tauri desktop shell, only from the Vite build in a browser tab.

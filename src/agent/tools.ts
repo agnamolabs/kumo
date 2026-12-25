@@ -55,14 +55,17 @@ export const TOOL_DESCRIPTORS: Record<ToolId, ToolDescriptor> = {
   record: {
     id: "record",
     title: "Record",
-    description: "Record a deterministic frame manifest or a native screencast descriptor.",
+    description: "Record a deterministic frame manifest, a native screencast descriptor, or with live+video a real MP4 capture of one run.",
     inputSchema: {
       type: "object",
       required: ["url"],
-      properties: { url: { type: "string" }, mode: { type: "string", enum: ["frames", "screencast"] } },
+      properties: {
+        url: { type: "string" }, mode: { type: "string", enum: ["frames", "screencast"] }, live: { type: "boolean" }, video: { type: "boolean" },
+        fps: { type: "number" }, durationMs: { type: "number" }, cdp: { type: "string" }, ffmpeg: { type: "string" }, all: { type: "boolean" },
+      },
       additionalProperties: false,
     },
-    successAssertion: "Frames replay without a browser; screencast artifacts explicitly report deterministic:false.",
+    successAssertion: "Frames replay without a browser; screencast and video artifacts explicitly report deterministic:false, and a video is verified by ffprobe.",
   },
   replay: {
     id: "replay",

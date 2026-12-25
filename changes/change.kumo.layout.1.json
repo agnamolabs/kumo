@@ -1,0 +1,36 @@
+{
+  "id": "change.kumo.layout.1",
+  "title": "Resolve the read-only Topos authority and dev TypeScript compiler in both sibling and nested checkout layouts so kumo gates run wherever kumo lives",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "browser-ops",
+  "files": [
+    "scripts/validate.ts",
+    "scripts/typecheck.ts",
+    "scripts/craw-validate.ts",
+    "src/core/doctor.ts",
+    "contracts/browser-pool-extension-contract.md",
+    "changes/change.kumo.layout.1.json"
+  ],
+  "created": [
+    "changes/change.kumo.layout.1.json"
+  ],
+  "skills": ["deterministic-tests", "definition-of-success"],
+  "contracts": ["browser-pool-extension-contract", "change-contract", "definition-of-success-contract"],
+  "tests": ["test.validate.gates", "test.validate.mutation-trap"],
+  "success": {
+    "assertions": [
+      "validate.ts resolves the authority contract through ordered candidates: sibling ../topos first (the documented convention), then the nested ../../ repo root; the first existing candidate wins and the authority content checks are unchanged",
+      "typecheck.ts finds the dev-only TypeScript compiler through the same candidate order plus the local node_modules; no dependency is added",
+      "All 135 kumo tests pass in the nested layout, including the three validate gates/mutation-trap tests that failed on the sibling-only assumption",
+      "Nothing under the Topos authority is modified; dependencies and devDependencies stay empty"
+    ],
+    "evidence": ["bun run test", "bun scripts/validate.ts", "bun run doctor --fixture tests/fixtures/site"]
+  },
+  "notes": [
+    "Observed failure: scripts/validate.ts:79 and scripts/typecheck.ts:6 assumed <workspace>/kumo beside <workspace>/topos; this machine nests kumo at topos/extensions/kumo, so ../topos resolved to extensions/topos (ENOENT) and 3 tests failed.",
+    "Version-control boundary: extensions/kumo is gitignored in the parent repo (5 files tracked historically); this fix lives on disk until the kumo repository decision is made.",
+    "Additional repairs under this contract: local authority copy synced to the parent (docs/issues.md and docs/todo.md paths, authority wins); record-screencast golden re-pinned to b6a24bb2a0a1d4aaadc827434176014c0d09be6f0415513f1b7815587d085916 with two-run byte-identity proven; hardcoded user-specific tempRoot replaced with os.tmpdir(); new record.<mode>.determinism checks prove two-run byte-identity for both record modes inside the gate itself.",
+    "craw:validate remains BLOCKED: no sibling extensions/craw checkout exists on this machine; the doctor craw warn is the recorded boundary, not a pass."
+  ]
+}

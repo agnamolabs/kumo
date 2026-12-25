@@ -1,0 +1,48 @@
+{
+  "id": "change.kumo.parity.1",
+  "title": "Sync standalone Kumo with the newer Topos extension kumo plugin",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "orchestrator",
+  "files": [
+    "src/agent/tools.ts",
+    "src/cli/index.ts",
+    "src/cli/parse.ts",
+    "src/core/browser.ts",
+    "src/core/doctor.ts",
+    "src/core/page.ts",
+    "src/record/index.ts",
+    "src/record/video.ts",
+    "scripts/typecheck.ts",
+    "scripts/validate.ts",
+    "scripts/craw-validate.ts",
+    "scripts/verify-canvas-dom.ts",
+    "tests/core.test.ts",
+    "tests/surfaces.test.ts",
+    "tests/video.test.ts",
+    "tests/craw-plugin.test.ts",
+    "types/bun.d.ts",
+    "changes/change.kumo.layout.1.json",
+    "changes/change.kumo.video.1.json",
+    "contracts/browser-pool-extension-contract.md",
+    "README.md",
+    "HANDOFF.md",
+    "VERIFICATION.md",
+    "PLAN.md",
+    "research/browser-control.md",
+    "research/craw-integration.md",
+    "research/extraction-and-video.md"
+  ],
+  "skills": ["docs-sync", "definition-of-success"],
+  "contracts": ["browser-pool-extension-contract", "derived-artifacts-contract"],
+  "tests": ["test.video.args", "test.video.manifest", "test.video.refusals", "test.validate.gates"],
+  "success": {
+    "assertions": [
+      "Standalone Kumo carries the Topos extension video capture implementation and tests",
+      "Standalone Kumo carries the layout-compatibility fixes and synced authority contract",
+      "Package metadata remains aligned to @agnamo/kumo and github.com/agnamolabs/kumo",
+      "bun run test, bun run test:validate, bun run validate, and bun run emit:check pass"
+    ],
+    "evidence": ["bun run test", "bun run test:validate", "bun run validate", "bun run emit:check"]
+  }
+}

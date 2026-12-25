@@ -1,0 +1,55 @@
+{
+  "id": "change.kumo.video.1",
+  "title": "kumo record --live --video writes a real H.264 MP4 from live CDP frames and verifies it with ffprobe",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "browser-ops",
+  "files": [
+    "src/record/video.ts",
+    "src/record/index.ts",
+    "src/cli/parse.ts",
+    "src/cli/index.ts",
+    "src/core/doctor.ts",
+    "src/agent/tools.ts",
+    "tests/video.test.ts",
+    "tests/core.test.ts",
+    "tests/surfaces.test.ts",
+    "tests/craw-plugin.test.ts",
+    "README.md",
+    "HANDOFF.md",
+    "VERIFICATION.md"
+  ],
+  "skills": ["deterministic-tests", "definition-of-success"],
+  "contracts": ["browser-pool-extension-contract", "definition-of-success-contract"],
+  "tests": [
+    "test.video.args",
+    "test.video.manifest",
+    "test.video.visible-change",
+    "test.video.doctor",
+    "test.video.ffmpeg-args",
+    "test.video.ffprobe",
+    "test.video.encode",
+    "test.video.refusals",
+    "test.video.agent-path",
+    "test.video.stale-output"
+  ],
+  "success": {
+    "assertions": [
+      "Argument parsing, manifest building, ffmpeg argument construction and ffprobe checking are pure functions with deterministic tests that use no real ffmpeg, clock or network",
+      "Every refusal has a deterministic test that was watched failing with its guard switched off: failed navigation, identical first and last frame, ffmpeg missing, ffprobe missing or failing, and ffprobe disagreement",
+      "One real run of kumo record --live --video against a built Topos preview writes an MP4 whose frames come from Page.captureScreenshot",
+      "ffprobe reports h264, the captured width, height and frame rate, and at least 30 frames over at least 3 seconds",
+      "The manifest and command output say deterministic:false and state that the file is a capture of one run",
+      "record without --live still writes the deterministic frame manifest with its label",
+      "No default test starts a real process",
+      "dependencies and devDependencies in package.json stay empty"
+    ],
+    "evidence": [
+      "bun run test",
+      "bun run typecheck",
+      "bun run test:validate",
+      "bun run validate",
+      "bun run emit:check"
+    ]
+  }
+}

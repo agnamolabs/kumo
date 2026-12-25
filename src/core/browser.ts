@@ -96,7 +96,17 @@ export async function connectCdp(endpoint = DEFAULT_CDP_ENDPOINT): Promise<CdpCl
   const payload = (await (await fetch(`${endpoint.replace(/\/$/, "")}/json/version`)).json()) as {
     webSocketDebuggerUrl: string;
   };
-  const socket = new WebSocket(payload.webSocketDebuggerUrl);
+  return connectCdpUrl(payload.webSocketDebuggerUrl);
+}
+
+/**
+ * Connects a CdpClient to an explicit target WebSocket URL (a page target from
+ * `/json`), where the Page/Runtime/Input domains are available. The browser
+ * endpoint from `/json/version` only exposes browser-level domains, so real
+ * capture must attach to a page target instead.
+ */
+export async function connectCdpUrl(webSocketDebuggerUrl: string): Promise<CdpClient> {
+  const socket = new WebSocket(webSocketDebuggerUrl);
   await new Promise<void>((resolve, reject) => {
     socket.onopen = () => resolve();
     socket.onerror = () => reject(new Error("CDP WebSocket failed to open"));

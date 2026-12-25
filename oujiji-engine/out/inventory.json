@@ -486,7 +486,7 @@
     {
       "id": "scripts/validate.ts#validate",
       "file": "scripts/validate.ts",
-      "line": 44,
+      "line": 48,
       "name": "validate",
       "exported": true,
       "signature": "export async function validate(options: ValidationOptions = {})"
@@ -494,7 +494,7 @@
     {
       "id": "src/agent/tools.ts#createToolRegistry",
       "file": "src/agent/tools.ts",
-      "line": 100,
+      "line": 103,
       "name": "createToolRegistry",
       "exported": true,
       "signature": "export function createToolRegistry(executors: Record<ToolId, ToolExecutor>)"
@@ -502,15 +502,31 @@
     {
       "id": "src/cli/index.ts#buildTrace",
       "file": "src/cli/index.ts",
-      "line": 108,
+      "line": 135,
       "name": "buildTrace",
       "exported": false,
       "signature": "function buildTrace(input: { profile: \"ghost\" | \"humanize\" | \"plain\"; seed?: string })"
     },
     {
+      "id": "src/cli/index.ts#captureOpenTargets",
+      "file": "src/cli/index.ts",
+      "line": 232,
+      "name": "captureOpenTargets",
+      "exported": false,
+      "signature": "})"
+    },
+    {
+      "id": "src/cli/index.ts#captureVideo",
+      "file": "src/cli/index.ts",
+      "line": 305,
+      "name": "captureVideo",
+      "exported": false,
+      "signature": "async function captureVideo(input: { url: string; outDir: string; cdp?: string; settings: VideoSettings; ffmpeg?: string })"
+    },
+    {
       "id": "src/cli/index.ts#createExecutors",
       "file": "src/cli/index.ts",
-      "line": 210,
+      "line": 544,
       "name": "createExecutors",
       "exported": true,
       "signature": "export function createExecutors()"
@@ -518,15 +534,15 @@
     {
       "id": "src/cli/index.ts#dispatch",
       "file": "src/cli/index.ts",
-      "line": 191,
+      "line": 525,
       "name": "dispatch",
       "exported": true,
-      "signature": "export async function dispatch(command: CliCommand)"
+      "signature": "export async function dispatch(command: CliCommand, deps: DoctorDeps = {})"
     },
     {
       "id": "src/cli/index.ts#executeCli",
       "file": "src/cli/index.ts",
-      "line": 228,
+      "line": 572,
       "name": "executeCli",
       "exported": true,
       "signature": "export async function executeCli(argv: readonly string[], io: CliIo)"
@@ -534,7 +550,7 @@
     {
       "id": "src/cli/index.ts#readJson",
       "file": "src/cli/index.ts",
-      "line": 44,
+      "line": 65,
       "name": "readJson",
       "exported": false,
       "signature": "async function readJson(path: string)"
@@ -542,7 +558,7 @@
     {
       "id": "src/cli/index.ts#requireHtml",
       "file": "src/cli/index.ts",
-      "line": 48,
+      "line": 69,
       "name": "requireHtml",
       "exported": false,
       "signature": "async function requireHtml(fetch: FetchLike, url: string)"
@@ -550,7 +566,7 @@
     {
       "id": "src/cli/index.ts#resolveFetch",
       "file": "src/cli/index.ts",
-      "line": 35,
+      "line": 56,
       "name": "resolveFetch",
       "exported": false,
       "signature": "function resolveFetch(fixture?: string)"
@@ -558,7 +574,7 @@
     {
       "id": "src/cli/index.ts#resolveNow",
       "file": "src/cli/index.ts",
-      "line": 40,
+      "line": 61,
       "name": "resolveNow",
       "exported": false,
       "signature": "function resolveNow(fixture?: string)"
@@ -566,7 +582,7 @@
     {
       "id": "src/cli/index.ts#runCli",
       "file": "src/cli/index.ts",
-      "line": 246,
+      "line": 590,
       "name": "runCli",
       "exported": true,
       "signature": "export async function runCli(argv: readonly string[] = process.argv.slice(2)"
@@ -574,7 +590,7 @@
     {
       "id": "src/cli/index.ts#runCrawlCommand",
       "file": "src/cli/index.ts",
-      "line": 83,
+      "line": 110,
       "name": "runCrawlCommand",
       "exported": false,
       "signature": "async function runCrawlCommand(input: { url: string; fixture?: string; depth?: number; delay?: number; out?: string })"
@@ -582,15 +598,15 @@
     {
       "id": "src/cli/index.ts#runDoctorCommand",
       "file": "src/cli/index.ts",
-      "line": 54,
+      "line": 81,
       "name": "runDoctorCommand",
       "exported": false,
-      "signature": "async function runDoctorCommand(input: { fixture?: string; cdp?: string })"
+      "signature": "async function runDoctorCommand(input: { fixture?: string; cdp?: string; ffmpeg?: string }, deps: DoctorDeps = {})"
     },
     {
       "id": "src/cli/index.ts#runInteractCommand",
       "file": "src/cli/index.ts",
-      "line": 123,
+      "line": 150,
       "name": "runInteractCommand",
       "exported": false,
       "signature": "async function runInteractCommand(input: { url: string; profile: \"ghost\" | \"humanize\" | \"plain\"; seed?: string })"
@@ -598,15 +614,15 @@
     {
       "id": "src/cli/index.ts#runRecordCommand",
       "file": "src/cli/index.ts",
-      "line": 132,
+      "line": 441,
       "name": "runRecordCommand",
       "exported": false,
-      "signature": "async function runRecordCommand(input: { url: string; mode: \"frames\" | \"screencast\"; out?: string })"
+      "signature": "async function runRecordCommand(input: { url?: string; mode: \"frames\" | \"screencast\"; out?: string; live?: boolean; all?: boolean; cdp?: string; video?: boolean; videoSettings?: VideoSettings; ffmpeg?: string })"
     },
     {
       "id": "src/cli/index.ts#runReplayCommand",
       "file": "src/cli/index.ts",
-      "line": 176,
+      "line": 510,
       "name": "runReplayCommand",
       "exported": false,
       "signature": "async function runReplayCommand(input: { manifest: string })"
@@ -614,15 +630,23 @@
     {
       "id": "src/cli/index.ts#runScrapeCommand",
       "file": "src/cli/index.ts",
-      "line": 63,
+      "line": 90,
       "name": "runScrapeCommand",
       "exported": false,
       "signature": "async function runScrapeCommand(input: { url: string; fixture?: string; schema?: string; out?: string })"
     },
     {
+      "id": "src/cli/index.ts#tryLiveCapture",
+      "file": "src/cli/index.ts",
+      "line": 176,
+      "name": "tryLiveCapture",
+      "exported": false,
+      "signature": "})"
+    },
+    {
       "id": "src/cli/parse.ts#parseCliArgs",
       "file": "src/cli/parse.ts",
-      "line": 24,
+      "line": 25,
       "name": "parseCliArgs",
       "exported": true,
       "signature": "export function parseCliArgs(argv: readonly string[])"
@@ -630,7 +654,7 @@
     {
       "id": "src/cli/parse.ts#takeValue",
       "file": "src/cli/parse.ts",
-      "line": 20,
+      "line": 21,
       "name": "takeValue",
       "exported": false,
       "signature": "function takeValue(flags: Map<string, string>, name: string)"
@@ -644,6 +668,14 @@
       "signature": "export async function connectCdp(endpoint = DEFAULT_CDP_ENDPOINT)"
     },
     {
+      "id": "src/core/browser.ts#connectCdpUrl",
+      "file": "src/core/browser.ts",
+      "line": 108,
+      "name": "connectCdpUrl",
+      "exported": true,
+      "signature": "export async function connectCdpUrl(webSocketDebuggerUrl: string)"
+    },
+    {
       "id": "src/core/browser.ts#probeBrowser",
       "file": "src/core/browser.ts",
       "line": 73,
@@ -654,7 +686,7 @@
     {
       "id": "src/core/doctor.ts#doctorExitCode",
       "file": "src/core/doctor.ts",
-      "line": 60,
+      "line": 93,
       "name": "doctorExitCode",
       "exported": true,
       "signature": "export function doctorExitCode(lines: readonly DoctorLine[])"
@@ -662,7 +694,7 @@
     {
       "id": "src/core/doctor.ts#formatDoctor",
       "file": "src/core/doctor.ts",
-      "line": 64,
+      "line": 97,
       "name": "formatDoctor",
       "exported": true,
       "signature": "export function formatDoctor(lines: readonly DoctorLine[])"
@@ -670,7 +702,7 @@
     {
       "id": "src/core/doctor.ts#runDoctor",
       "file": "src/core/doctor.ts",
-      "line": 13,
+      "line": 20,
       "name": "runDoctor",
       "exported": true,
       "signature": "export async function runDoctor(options: DoctorOptions = {})"
@@ -1828,9 +1860,185 @@
       "signature": "function describeError(error: unknown)"
     },
     {
+      "id": "src/record/video.ts#buildFfmpegArgs",
+      "file": "src/record/video.ts",
+      "line": 48,
+      "name": "buildFfmpegArgs",
+      "exported": true,
+      "signature": "export function buildFfmpegArgs(input: { framePattern: string; fps: number; out: string })"
+    },
+    {
+      "id": "src/record/video.ts#buildFfprobeArgs",
+      "file": "src/record/video.ts",
+      "line": 53,
+      "name": "buildFfprobeArgs",
+      "exported": true,
+      "signature": "export function buildFfprobeArgs(file: string)"
+    },
+    {
+      "id": "src/record/video.ts#buildVideoManifest",
+      "file": "src/record/video.ts",
+      "line": 162,
+      "name": "buildVideoManifest",
+      "exported": true,
+      "signature": "})"
+    },
+    {
+      "id": "src/record/video.ts#checkFfprobeReport",
+      "file": "src/record/video.ts",
+      "line": 91,
+      "name": "checkFfprobeReport",
+      "exported": true,
+      "signature": "export function checkFfprobeReport(expected: VideoExpectation, report: unknown)"
+    },
+    {
+      "id": "src/record/video.ts#checkNavigation",
+      "file": "src/record/video.ts",
+      "line": 327,
+      "name": "checkNavigation",
+      "exported": true,
+      "signature": "export function checkNavigation(result: unknown, url: string)"
+    },
+    {
+      "id": "src/record/video.ts#encodeVideo",
+      "file": "src/record/video.ts",
+      "line": 440,
+      "name": "encodeVideo",
+      "exported": true,
+      "signature": ")"
+    },
+    {
+      "id": "src/record/video.ts#finishCapture",
+      "file": "src/record/video.ts",
+      "line": 392,
+      "name": "finishCapture",
+      "exported": true,
+      "signature": "deps: { resolve: ProgramResolver; run: ProcessRunner; readFile: (path: string)"
+    },
+    {
+      "id": "src/record/video.ts#framesDiffer",
+      "file": "src/record/video.ts",
+      "line": 335,
+      "name": "framesDiffer",
+      "exported": true,
+      "signature": "export function framesDiffer(first: Uint8Array, last: Uint8Array)"
+    },
+    {
+      "id": "src/record/video.ts#isRecord",
+      "file": "src/record/video.ts",
+      "line": 86,
+      "name": "isRecord",
+      "exported": false,
+      "signature": "function isRecord(value: unknown)"
+    },
+    {
+      "id": "src/record/video.ts#isRecordNumber",
+      "file": "src/record/video.ts",
+      "line": 268,
+      "name": "isRecordNumber",
+      "exported": false,
+      "signature": "function isRecordNumber(value: unknown)"
+    },
+    {
+      "id": "src/record/video.ts#parseFfmpegVersion",
+      "file": "src/record/video.ts",
+      "line": 311,
+      "name": "parseFfmpegVersion",
+      "exported": true,
+      "signature": "export function parseFfmpegVersion(stdout: string)"
+    },
+    {
+      "id": "src/record/video.ts#parseTextTarget",
+      "file": "src/record/video.ts",
+      "line": 263,
+      "name": "parseTextTarget",
+      "exported": true,
+      "signature": "export function parseTextTarget(value: unknown)"
+    },
+    {
+      "id": "src/record/video.ts#pngDimensions",
+      "file": "src/record/video.ts",
+      "line": 201,
+      "name": "pngDimensions",
+      "exported": true,
+      "signature": "export function pngDimensions(bytes: Uint8Array)"
+    },
+    {
+      "id": "src/record/video.ts#refuseVideoWithoutLive",
+      "file": "src/record/video.ts",
+      "line": 317,
+      "name": "refuseVideoWithoutLive",
+      "exported": true,
+      "signature": "export function refuseVideoWithoutLive(video: boolean, live: boolean)"
+    },
+    {
+      "id": "src/record/video.ts#resolveEncoderPrograms",
+      "file": "src/record/video.ts",
+      "line": 353,
+      "name": "resolveEncoderPrograms",
+      "exported": true,
+      "signature": ")"
+    },
+    {
+      "id": "src/record/video.ts#resolveOnPath",
+      "file": "src/record/video.ts",
+      "line": 214,
+      "name": "resolveOnPath",
+      "exported": true,
+      "signature": "exists: (path: string)"
+    },
+    {
+      "id": "src/record/video.ts#resolveVideoSettings",
+      "file": "src/record/video.ts",
+      "line": 24,
+      "name": "resolveVideoSettings",
+      "exported": true,
+      "signature": "export function resolveVideoSettings(input: { fps?: number; durationMs?: number })"
+    },
+    {
+      "id": "src/record/video.ts#runProcess",
+      "file": "src/record/video.ts",
+      "line": 296,
+      "name": "runProcess",
+      "exported": true,
+      "signature": "export async function runProcess(command: string, args: readonly string[])"
+    },
+    {
+      "id": "src/record/video.ts#staleVideoFiles",
+      "file": "src/record/video.ts",
+      "line": 344,
+      "name": "staleVideoFiles",
+      "exported": true,
+      "signature": "export function staleVideoFiles(outRoot: string)"
+    },
+    {
+      "id": "src/record/video.ts#videoFrameName",
+      "file": "src/record/video.ts",
+      "line": 43,
+      "name": "videoFrameName",
+      "exported": true,
+      "signature": "export function videoFrameName(index: number)"
+    },
+    {
+      "id": "src/record/video.ts#videoFramePattern",
+      "file": "src/record/video.ts",
+      "line": 39,
+      "name": "videoFramePattern",
+      "exported": true,
+      "signature": "export function videoFramePattern()"
+    },
+    {
+      "id": "src/record/video.ts#visibleChangePlan",
+      "file": "src/record/video.ts",
+      "line": 279,
+      "name": "visibleChangePlan",
+      "exported": true,
+      "signature": "export function visibleChangePlan(target: InputTarget | null, viewport: { width: number; height: number })"
+    },
+    {
       "id": "tests/core.test.ts#record",
       "file": "tests/core.test.ts",
-      "line": 18,
+      "line": 19,
       "name": "record",
       "exported": false,
       "signature": "function record(url: string, text = \"body\")"
@@ -1900,9 +2108,57 @@
       "signature": "function manifest()"
     },
     {
+      "id": "tests/video.test.ts#captureOf",
+      "file": "tests/video.test.ts",
+      "line": 345,
+      "name": "captureOf",
+      "exported": false,
+      "signature": "function captureOf(first: Uint8Array, last: Uint8Array)"
+    },
+    {
+      "id": "tests/video.test.ts#capturedFrame",
+      "file": "tests/video.test.ts",
+      "line": 336,
+      "name": "capturedFrame",
+      "exported": false,
+      "signature": "function capturedFrame(fill: number)"
+    },
+    {
+      "id": "tests/video.test.ts#harness",
+      "file": "tests/video.test.ts",
+      "line": 350,
+      "name": "harness",
+      "exported": false,
+      "signature": "function harness(options: { ffmpegMissing?: boolean; ffprobeMissing?: boolean; ffprobeExit?: number } = {})"
+    },
+    {
+      "id": "tests/video.test.ts#matchingReport",
+      "file": "tests/video.test.ts",
+      "line": 36,
+      "name": "matchingReport",
+      "exported": false,
+      "signature": "function matchingReport(count = 40)"
+    },
+    {
+      "id": "tests/video.test.ts#pngHeader",
+      "file": "tests/video.test.ts",
+      "line": 44,
+      "name": "pngHeader",
+      "exported": false,
+      "signature": "function pngHeader(width: number, height: number)"
+    },
+    {
+      "id": "tests/video.test.ts#refusal",
+      "file": "tests/video.test.ts",
+      "line": 365,
+      "name": "refusal",
+      "exported": false,
+      "signature": "async function refusal(promise: Promise<unknown>)"
+    },
+    {
       "id": "types/bun.d.ts#describe",
       "file": "types/bun.d.ts",
-      "line": 35,
+      "line": 39,
       "name": "describe",
       "exported": true,
       "signature": "export function describe(name: string, fn: ()"
@@ -1910,7 +2166,7 @@
     {
       "id": "types/bun.d.ts#it",
       "file": "types/bun.d.ts",
-      "line": 36,
+      "line": 40,
       "name": "it",
       "exported": true,
       "signature": "export function it(name: string, fn: ()"
@@ -1918,7 +2174,7 @@
     {
       "id": "types/bun.d.ts#test",
       "file": "types/bun.d.ts",
-      "line": 37,
+      "line": 41,
       "name": "test",
       "exported": true,
       "signature": "export function test(name: string, fn: ()"
@@ -2089,7 +2345,9 @@
         "in-process"
       ],
       "tests": [
-        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+        "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+        "test.video.agent-path > validates the video settings in the executor before any browser is contacted"
       ]
     },
     {
@@ -2114,7 +2372,8 @@
         "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
         "test.surfaces.cli > returns a usage error for an unknown command",
         "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
-        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+        "test.video.visible-change > clicks the page's text control and gives it text when there is one"
       ]
     },
     {
@@ -2156,7 +2415,8 @@
       "tests": [
         "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
         "test.surfaces.mcp > reports unknown tools without throwing",
-        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+        "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser"
       ]
     },
     {
@@ -2210,7 +2470,9 @@
         "test.core.doctor > fails when a runtime dependency is declared",
         "test.core.doctor > reports missing browser without failing when a fixture is present",
         "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
-        "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+        "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+        "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+        "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found"
       ]
     },
     {
@@ -2238,7 +2500,8 @@
       "tests": [
         "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
         "test.surfaces.mcp > reports unknown tools without throwing",
-        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+        "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser"
       ]
     },
     {
@@ -2270,7 +2533,9 @@
         "test.record.screencast > records injected chunks and reports deterministic:false",
         "test.record.screencast > selects the first supported MIME type from the preferred list",
         "test.record.screencast > throws an explicit error when display capture permission is denied",
-        "test.validate.mutation-trap > traps record and interact capabilities independently"
+        "test.validate.mutation-trap > traps record and interact capabilities independently",
+        "test.video.args > defaults the video settings and leaves --record frames usable without video",
+        "test.video.args > parses --live --video with explicit settings and keeps earlier record flags"
       ]
     },
     {
@@ -2365,13 +2630,13 @@
     {
       "id": "crawl",
       "file": "src/cli/index.ts",
-      "line": 197,
+      "line": 531,
       "source": "src/cli/index.ts"
     },
     {
       "id": "crawl",
       "file": "src/cli/parse.ts",
-      "line": 74,
+      "line": 75,
       "source": "src/cli/parse.ts"
     },
     {
@@ -2407,13 +2672,13 @@
     {
       "id": "doctor",
       "file": "src/cli/index.ts",
-      "line": 193,
+      "line": 527,
       "source": "src/cli/index.ts"
     },
     {
       "id": "doctor",
       "file": "src/cli/parse.ts",
-      "line": 70,
+      "line": 71,
       "source": "src/cli/parse.ts"
     },
     {
@@ -2491,13 +2756,13 @@
     {
       "id": "interact",
       "file": "src/cli/index.ts",
-      "line": 199,
+      "line": 533,
       "source": "src/cli/index.ts"
     },
     {
       "id": "interact",
       "file": "src/cli/parse.ts",
-      "line": 84,
+      "line": 85,
       "source": "src/cli/parse.ts"
     },
     {
@@ -2533,13 +2798,13 @@
     {
       "id": "mcp",
       "file": "src/cli/index.ts",
-      "line": 205,
+      "line": 539,
       "source": "src/cli/index.ts"
     },
     {
       "id": "mcp",
       "file": "src/cli/parse.ts",
-      "line": 103,
+      "line": 118,
       "source": "src/cli/parse.ts"
     },
     {
@@ -2635,13 +2900,13 @@
     {
       "id": "record",
       "file": "src/cli/index.ts",
-      "line": 201,
+      "line": 535,
       "source": "src/cli/index.ts"
     },
     {
       "id": "record",
       "file": "src/cli/parse.ts",
-      "line": 91,
+      "line": 92,
       "source": "src/cli/parse.ts"
     },
     {
@@ -2665,13 +2930,13 @@
     {
       "id": "replay",
       "file": "src/cli/index.ts",
-      "line": 203,
+      "line": 537,
       "source": "src/cli/index.ts"
     },
     {
       "id": "replay",
       "file": "src/cli/parse.ts",
-      "line": 98,
+      "line": 113,
       "source": "src/cli/parse.ts"
     },
     {
@@ -2707,13 +2972,13 @@
     {
       "id": "scrape",
       "file": "src/cli/index.ts",
-      "line": 195,
+      "line": 529,
       "source": "src/cli/index.ts"
     },
     {
       "id": "scrape",
       "file": "src/cli/parse.ts",
-      "line": 72,
+      "line": 73,
       "source": "src/cli/parse.ts"
     },
     {
@@ -2769,7 +3034,7 @@
     {
       "path": "HANDOFF.md",
       "title": "Handoff prompt: implement Kumo (standalone sibling project)",
-      "lines": 218,
+      "lines": 227,
       "headings": [
         "Handoff prompt: implement Kumo (standalone sibling project)",
         "Paths (resolve these first)",
@@ -2787,14 +3052,38 @@
       "links": []
     },
     {
+      "path": "PLAN.md",
+      "title": "Kumo plan",
+      "lines": 142,
+      "headings": [
+        "Kumo plan",
+        "Non-negotiables",
+        "Decisions already made",
+        "Architecture",
+        "Core",
+        "Human layer",
+        "Crawl and extract",
+        "Record and replay",
+        "Surfaces",
+        "CLI surface",
+        "Phases and gates",
+        "Success criteria",
+        "Risks"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
       "path": "README.md",
       "title": "Kumo",
-      "lines": 108,
+      "lines": 126,
       "headings": [
         "Kumo",
         "Relationship to Topos",
         "Install and run",
+        "From npm (after publication)",
         "From this directory; Bun is the runtime. No npm install is needed.",
+        "A real video needs a browser on a CDP endpoint and the external ffmpeg program.",
         "Surfaces",
         "Craw interoperability",
         "Package exports",
@@ -2808,7 +3097,7 @@
     {
       "path": "VERIFICATION.md",
       "title": "Kumo verification evidence (P6 / change.kumo.p6.verify.1)",
-      "lines": 423,
+      "lines": 472,
       "headings": [
         "Kumo verification evidence (P6 / change.kumo.p6.verify.1)",
         "Success block under review",
@@ -2826,7 +3115,10 @@
         "Registry.json observation (decided, not a finding)",
         "Not independently re-run",
         "Self-fix iteration 2 — critic W2 (change.kumo.p6.selffix.1)",
-        "Fresh critic verdict (iteration 2)"
+        "Fresh critic verdict (iteration 2)",
+        "Video capture (change.kumo.video.1)",
+        "What was run",
+        "What was not run, or did not pass"
       ],
       "todo": 0,
       "links": []
@@ -2953,6 +3245,57 @@
         "Inputs",
         "Outputs (`oujiji-engine/out/`)",
         "Invariants"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "research/browser-control.md",
+      "title": "Browser control research",
+      "lines": 102,
+      "headings": [
+        "Browser control research",
+        "Sources and licenses",
+        "Extractable algorithms (per project)",
+        "Playwright",
+        "ghost-cursor",
+        "playwright-humanize",
+        "What Kumo should implement itself (no dependency)",
+        "CLI surface notes",
+        "Relevant file/API names to mirror"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "research/craw-integration.md",
+      "title": "Craw integration research",
+      "lines": 264,
+      "headings": [
+        "Craw integration research",
+        "Verified package facts",
+        "Plugin contract",
+        "Output shapes",
+        "Integration options for Kumo",
+        "Minimal compatibility checklist",
+        "Risks and mismatches",
+        "Secondary reference license matrix (change.launch.wavee.kumo.1)"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "research/extraction-and-video.md",
+      "title": "Extraction and video research",
+      "lines": 57,
+      "headings": [
+        "Extraction and video research",
+        "Sources and licenses",
+        "Extraction techniques worth extracting",
+        "Video techniques worth extracting",
+        "Storage/output shapes to mirror",
+        "What Kumo should implement itself (no dependency)",
+        "CLI surface notes"
       ],
       "todo": 0,
       "links": []
@@ -3083,77 +3426,77 @@
       "suite": "test.core.doctor",
       "name": "fails when a runtime dependency is declared",
       "file": "tests/core.test.ts",
-      "line": 75
+      "line": 80
     },
     {
       "id": "test.core.doctor > reports missing browser without failing when a fixture is present",
       "suite": "test.core.doctor",
       "name": "reports missing browser without failing when a fixture is present",
       "file": "tests/core.test.ts",
-      "line": 63
+      "line": 67
     },
     {
       "id": "test.core.fixture > maps the fixed local origin to fixture files",
       "suite": "test.core.fixture",
       "name": "maps the fixed local origin to fixture files",
       "file": "tests/core.test.ts",
-      "line": 45
+      "line": 46
     },
     {
       "id": "test.core.fixture > rejects external origins and traversal",
       "suite": "test.core.fixture",
       "name": "rejects external origins and traversal",
       "file": "tests/core.test.ts",
-      "line": 54
+      "line": 55
     },
     {
       "id": "test.core.hash > canonicalizes URLs for stable page ids",
       "suite": "test.core.hash",
       "name": "canonicalizes URLs for stable page ids",
       "file": "tests/core.test.ts",
-      "line": 38
+      "line": 39
     },
     {
       "id": "test.core.hash > matches known SHA-256 vectors without node:crypto",
       "suite": "test.core.hash",
       "name": "matches known SHA-256 vectors without node:crypto",
       "file": "tests/core.test.ts",
-      "line": 33
+      "line": 34
     },
     {
       "id": "test.core.output > writes Craw-compatible deterministic artifacts with caps",
       "suite": "test.core.output",
       "name": "writes Craw-compatible deterministic artifacts with caps",
       "file": "tests/core.test.ts",
-      "line": 150
+      "line": 156
     },
     {
       "id": "test.core.page > enforces strict actionability semantics",
       "suite": "test.core.page",
       "name": "enforces strict actionability semantics",
       "file": "tests/core.test.ts",
-      "line": 116
+      "line": 122
     },
     {
       "id": "test.core.page > re-resolves strict locators and dispatches CDP input",
       "suite": "test.core.page",
       "name": "re-resolves strict locators and dispatches CDP input",
       "file": "tests/core.test.ts",
-      "line": 123
+      "line": 129
     },
     {
       "id": "test.core.queue > deduplicates canonically and orders by depth then url",
       "suite": "test.core.queue",
       "name": "deduplicates canonically and orders by depth then url",
       "file": "tests/core.test.ts",
-      "line": 87
+      "line": 93
     },
     {
       "id": "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
       "suite": "test.core.scheduler",
       "name": "applies per-domain delay on the injected clock and preserves input order",
       "file": "tests/core.test.ts",
-      "line": 103
+      "line": 109
     },
     {
       "id": "test.craw-plugin.manifest > contains every verified required field and a valid id",
@@ -3741,49 +4084,49 @@
       "suite": "test.surfaces.cli",
       "name": "returns a usage error for an unknown command",
       "file": "tests/surfaces.test.ts",
-      "line": 75
+      "line": 77
     },
     {
       "id": "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
       "suite": "test.surfaces.cli",
       "name": "runs doctor and scrape through the CLI dispatcher",
       "file": "tests/surfaces.test.ts",
-      "line": 67
+      "line": 68
     },
     {
       "id": "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
       "suite": "test.surfaces.mcp",
       "name": "calls a tool deterministically through an in-memory transport",
       "file": "tests/surfaces.test.ts",
-      "line": 37
+      "line": 38
     },
     {
       "id": "test.surfaces.mcp > reports unknown tools without throwing",
       "suite": "test.surfaces.mcp",
       "name": "reports unknown tools without throwing",
       "file": "tests/surfaces.test.ts",
-      "line": 58
+      "line": 59
     },
     {
       "id": "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
       "suite": "test.surfaces.shared-ids",
       "name": "honors --headed as the opt-out of default headless mode",
       "file": "tests/surfaces.test.ts",
-      "line": 26
+      "line": 27
     },
     {
       "id": "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
       "suite": "test.surfaces.shared-ids",
       "name": "rejects ambiguous or invalid flags",
       "file": "tests/surfaces.test.ts",
-      "line": 20
+      "line": 21
     },
     {
       "id": "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
       "suite": "test.surfaces.shared-ids",
       "name": "uses the same ids for CLI, agent descriptors and MCP",
       "file": "tests/surfaces.test.ts",
-      "line": 13
+      "line": 14
     },
     {
       "id": "test.validate.gates > reproduces the success block with no failures",
@@ -3805,6 +4148,230 @@
       "name": "traps record and interact capabilities independently",
       "file": "tests/validate.test.ts",
       "line": 21
+    },
+    {
+      "id": "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "suite": "test.video.agent-path",
+      "name": "refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "file": "tests/video.test.ts",
+      "line": 420
+    },
+    {
+      "id": "test.video.agent-path > validates the video settings in the executor before any browser is contacted",
+      "suite": "test.video.agent-path",
+      "name": "validates the video settings in the executor before any browser is contacted",
+      "file": "tests/video.test.ts",
+      "line": 426
+    },
+    {
+      "id": "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "suite": "test.video.args",
+      "name": "defaults the video settings and leaves --record frames usable without video",
+      "file": "tests/video.test.ts",
+      "line": 67
+    },
+    {
+      "id": "test.video.args > parses --live --video with explicit settings and keeps earlier record flags",
+      "suite": "test.video.args",
+      "name": "parses --live --video with explicit settings and keeps earlier record flags",
+      "file": "tests/video.test.ts",
+      "line": 56
+    },
+    {
+      "id": "test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "suite": "test.video.args",
+      "name": "refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "file": "tests/video.test.ts",
+      "line": 77
+    },
+    {
+      "id": "test.video.args > rejects settings that could produce a video too short or too small to be worth watching",
+      "suite": "test.video.args",
+      "name": "rejects settings that could produce a video too short or too small to be worth watching",
+      "file": "tests/video.test.ts",
+      "line": 82
+    },
+    {
+      "id": "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "suite": "test.video.args",
+      "name": "resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "file": "tests/video.test.ts",
+      "line": 89
+    },
+    {
+      "id": "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "suite": "test.video.args",
+      "name": "resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "file": "tests/video.test.ts",
+      "line": 95
+    },
+    {
+      "id": "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "suite": "test.video.doctor",
+      "name": "reports ffmpeg as found with its version when it can be started",
+      "file": "tests/video.test.ts",
+      "line": 193
+    },
+    {
+      "id": "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "suite": "test.video.doctor",
+      "name": "reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "file": "tests/video.test.ts",
+      "line": 201
+    },
+    {
+      "id": "test.video.encode > fails when ffmpeg reports failure",
+      "suite": "test.video.encode",
+      "name": "fails when ffmpeg reports failure",
+      "file": "tests/video.test.ts",
+      "line": 299
+    },
+    {
+      "id": "test.video.encode > fails when ffprobe disagrees with the capture",
+      "suite": "test.video.encode",
+      "name": "fails when ffprobe disagrees with the capture",
+      "file": "tests/video.test.ts",
+      "line": 322
+    },
+    {
+      "id": "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "suite": "test.video.encode",
+      "name": "fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "file": "tests/video.test.ts",
+      "line": 311
+    },
+    {
+      "id": "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "suite": "test.video.encode",
+      "name": "runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "file": "tests/video.test.ts",
+      "line": 283
+    },
+    {
+      "id": "test.video.ffmpeg-args > builds the documented ffprobe query",
+      "suite": "test.video.ffmpeg-args",
+      "name": "builds the documented ffprobe query",
+      "file": "tests/video.test.ts",
+      "line": 222
+    },
+    {
+      "id": "test.video.ffmpeg-args > builds the documented libx264 command and nothing else",
+      "suite": "test.video.ffmpeg-args",
+      "name": "builds the documented libx264 command and nothing else",
+      "file": "tests/video.test.ts",
+      "line": 211
+    },
+    {
+      "id": "test.video.ffprobe > accepts a frame rate written as an equivalent fraction",
+      "suite": "test.video.ffprobe",
+      "name": "accepts a frame rate written as an equivalent fraction",
+      "file": "tests/video.test.ts",
+      "line": 258
+    },
+    {
+      "id": "test.video.ffprobe > accepts a report that matches what was captured",
+      "suite": "test.video.ffprobe",
+      "name": "accepts a report that matches what was captured",
+      "file": "tests/video.test.ts",
+      "line": 234
+    },
+    {
+      "id": "test.video.ffprobe > fails loudly on every disagreement",
+      "suite": "test.video.ffprobe",
+      "name": "fails loudly on every disagreement",
+      "file": "tests/video.test.ts",
+      "line": 239
+    },
+    {
+      "id": "test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "suite": "test.video.manifest",
+      "name": "is a pure function: the same input gives the same bytes and no clock is read",
+      "file": "tests/video.test.ts",
+      "line": 135
+    },
+    {
+      "id": "test.video.manifest > reads the ffmpeg version from its first output line",
+      "suite": "test.video.manifest",
+      "name": "reads the ffmpeg version from its first output line",
+      "file": "tests/video.test.ts",
+      "line": 158
+    },
+    {
+      "id": "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "suite": "test.video.manifest",
+      "name": "reads the resolution from the PNG header instead of guessing it",
+      "file": "tests/video.test.ts",
+      "line": 153
+    },
+    {
+      "id": "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "suite": "test.video.manifest",
+      "name": "says deterministic:false and states the file is a capture of one run, with measured settings",
+      "file": "tests/video.test.ts",
+      "line": 112
+    },
+    {
+      "id": "test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "suite": "test.video.refusals",
+      "name": "refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "file": "tests/video.test.ts",
+      "line": 382
+    },
+    {
+      "id": "test.video.refusals > refuses a failed navigation, and accepts a successful one",
+      "suite": "test.video.refusals",
+      "name": "refuses a failed navigation, and accepts a successful one",
+      "file": "tests/video.test.ts",
+      "line": 375
+    },
+    {
+      "id": "test.video.refusals > refuses when ffmpeg is missing, before any process is started",
+      "suite": "test.video.refusals",
+      "name": "refuses when ffmpeg is missing, before any process is started",
+      "file": "tests/video.test.ts",
+      "line": 396
+    },
+    {
+      "id": "test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded",
+      "suite": "test.video.refusals",
+      "name": "refuses when ffprobe fails after ffmpeg succeeded",
+      "file": "tests/video.test.ts",
+      "line": 408
+    },
+    {
+      "id": "test.video.refusals > refuses when ffprobe is missing, before any process is started",
+      "suite": "test.video.refusals",
+      "name": "refuses when ffprobe is missing, before any process is started",
+      "file": "tests/video.test.ts",
+      "line": 402
+    },
+    {
+      "id": "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "suite": "test.video.stale-output",
+      "name": "clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "file": "tests/video.test.ts",
+      "line": 434
+    },
+    {
+      "id": "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "suite": "test.video.visible-change",
+      "name": "clicks the page's text control and gives it text when there is one",
+      "file": "tests/video.test.ts",
+      "line": 165
+    },
+    {
+      "id": "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "suite": "test.video.visible-change",
+      "name": "falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "file": "tests/video.test.ts",
+      "line": 175
+    },
+    {
+      "id": "test.video.visible-change > reads the control's centre and rejects anything that is not a finite point",
+      "suite": "test.video.visible-change",
+      "name": "reads the control's centre and rejects anything that is not a finite point",
+      "file": "tests/video.test.ts",
+      "line": 182
     }
   ],
   "definitionsOfSuccess": [
@@ -3823,18 +4390,18 @@
       "line": 130
     },
     {
-      "id": "HANDOFF.md:214",
+      "id": "HANDOFF.md:223",
       "source": "doc",
       "statement": "never weakens an",
       "file": "HANDOFF.md",
-      "line": 214
+      "line": 223
     },
     {
-      "id": "HANDOFF.md:216",
+      "id": "HANDOFF.md:225",
       "source": "doc",
       "statement": "never in the default suite.",
       "file": "HANDOFF.md",
-      "line": 216
+      "line": 225
     },
     {
       "id": "HANDOFF.md:27",
@@ -3907,32 +4474,46 @@
       "line": 96
     },
     {
-      "id": "README.md:44",
+      "id": "PLAN.md:10",
       "source": "doc",
-      "statement": "never hidden between calls.",
-      "file": "README.md",
-      "line": 44
+      "statement": "never installed into Topos.",
+      "file": "PLAN.md",
+      "line": 10
     },
     {
-      "id": "README.md:79",
+      "id": "PLAN.md:140",
       "source": "doc",
-      "statement": "Never hand-edit a derived file: change `docs/` and run `bun run emit:write -- change.<approved-id>`.",
-      "file": "README.md",
-      "line": 79
+      "statement": "never used as a gate artifact.",
+      "file": "PLAN.md",
+      "line": 140
     },
     {
-      "id": "README.md:96",
+      "id": "README.md:114",
       "source": "doc",
       "statement": "never part of the default suite. Generated",
       "file": "README.md",
-      "line": 96
+      "line": 114
     },
     {
-      "id": "VERIFICATION.md:290",
+      "id": "README.md:62",
+      "source": "doc",
+      "statement": "never hidden between calls.",
+      "file": "README.md",
+      "line": 62
+    },
+    {
+      "id": "README.md:97",
+      "source": "doc",
+      "statement": "Never hand-edit a derived file: change `docs/` and run `bun run emit:write -- change.<approved-id>`.",
+      "file": "README.md",
+      "line": 97
+    },
+    {
+      "id": "VERIFICATION.md:292",
       "source": "doc",
       "statement": "do not prove output equals the hash printed there. Proof: `bun scripts/validate.ts`",
       "file": "VERIFICATION.md",
-      "line": 290
+      "line": 292
     },
     {
       "id": "contracts/browser-pool-extension-contract.md:1",
@@ -4038,6 +4619,97 @@
       "statement": "do not edit`; never hand-edit it.",
       "file": "oujiji-engine/README.md",
       "line": 64
+    },
+    {
+      "id": "research/browser-control.md:16",
+      "source": "doc",
+      "statement": "do not write browsing data to disk; popups belong to the parent context. Relevant controls: `storageState`, `addInitScript`, `setExtraHTTPHeaders`, `grantPermissions`, `setOffline`, `route`, `routeFromHAR`, `routeWebSocket`, `newCDPSession`",
+      "file": "research/browser-control.md",
+      "line": 16
+    },
+    {
+      "id": "research/browser-control.md:84",
+      "source": "doc",
+      "statement": "Do not add fingerprint spoofing, CAPTCHA solving, or other evasion claims; the research supports behavioral shaping, not anonymity guarantees.",
+      "file": "research/browser-control.md",
+      "line": 84
+    },
+    {
+      "id": "research/browser-control.md:93",
+      "source": "doc",
+      "statement": "never wall-clock entropy.",
+      "file": "research/browser-control.md",
+      "line": 93
+    },
+    {
+      "id": "research/craw-integration.md:223",
+      "source": "doc",
+      "statement": "Do not rely on a bare `export function manifest()` — that fallback registers craw's base `scrape`, not Kumo's logic.",
+      "file": "research/craw-integration.md",
+      "line": 223
+    },
+    {
+      "id": "research/craw-integration.md:236",
+      "source": "doc",
+      "statement": "never silently upgraded.",
+      "file": "research/craw-integration.md",
+      "line": 236
+    },
+    {
+      "id": "research/craw-integration.md:243",
+      "source": "doc",
+      "statement": "do not implement silent fallback that craw itself deliberately avoids.",
+      "file": "research/craw-integration.md",
+      "line": 243
+    },
+    {
+      "id": "research/extraction-and-video.md:10",
+      "source": "doc",
+      "statement": "do not use contributor names to endorse derived work without permission; keep the upstream Parsel BSD attribution for adapted translator code. |",
+      "file": "research/extraction-and-video.md",
+      "line": 10
+    },
+    {
+      "id": "research/extraction-and-video.md:11",
+      "source": "doc",
+      "statement": "do not assume reuse rights for it. | Keep the MIT copyright and permission notice if MCP code is adapted. Do not describe the hosted extraction service as MIT-licensed. |",
+      "file": "research/extraction-and-video.md",
+      "line": 11
+    },
+    {
+      "id": "research/extraction-and-video.md:13",
+      "source": "doc",
+      "statement": "Do not vendor code until the upstream LICENSE is read. | If code is ever adapted, retain the MIT notice; treat the manifest declaration as provisional until the upstream license is verified. |",
+      "file": "research/extraction-and-video.md",
+      "line": 13
+    },
+    {
+      "id": "research/extraction-and-video.md:31",
+      "source": "doc",
+      "statement": "Do not reuse Remotion code because of its custom license.",
+      "file": "research/extraction-and-video.md",
+      "line": 31
+    },
+    {
+      "id": "research/extraction-and-video.md:32",
+      "source": "doc",
+      "statement": "never label a screencast as deterministic output.",
+      "file": "research/extraction-and-video.md",
+      "line": 32
+    },
+    {
+      "id": "research/extraction-and-video.md:48",
+      "source": "doc",
+      "statement": "do not vendor Firecrawl's AGPL server code or Remotion's custom-licensed code. If Apache-2.0 Crawlee, BSD-3-Clause Scrapling, or MIT Craw code is ever adapted, carry the license text, notices, and change markers required by that license.",
+      "file": "research/extraction-and-video.md",
+      "line": 48
+    },
+    {
+      "id": "research/extraction-and-video.md:8",
+      "source": "doc",
+      "statement": "Do not copy self-hosted server code into Kumo. MIT-licensed SDK code may be adapted under its notice terms. | Preserve copyright and license notices. If AGPL code is adapted and offered over a network, the AGPL source-availability obligatio",
+      "file": "research/extraction-and-video.md",
+      "line": 8
     },
     {
       "id": "test:oujiji-engine/src/emit-docs.test.ts:42",
@@ -4278,81 +4950,81 @@
       "line": 66
     },
     {
-      "id": "test:tests/core.test.ts:103",
+      "id": "test:tests/core.test.ts:109",
       "source": "test",
       "statement": "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
       "file": "tests/core.test.ts",
-      "line": 103
+      "line": 109
     },
     {
-      "id": "test:tests/core.test.ts:116",
+      "id": "test:tests/core.test.ts:122",
       "source": "test",
       "statement": "test.core.page > enforces strict actionability semantics",
       "file": "tests/core.test.ts",
-      "line": 116
+      "line": 122
     },
     {
-      "id": "test:tests/core.test.ts:123",
+      "id": "test:tests/core.test.ts:129",
       "source": "test",
       "statement": "test.core.page > re-resolves strict locators and dispatches CDP input",
       "file": "tests/core.test.ts",
-      "line": 123
+      "line": 129
     },
     {
-      "id": "test:tests/core.test.ts:150",
+      "id": "test:tests/core.test.ts:156",
       "source": "test",
       "statement": "test.core.output > writes Craw-compatible deterministic artifacts with caps",
       "file": "tests/core.test.ts",
-      "line": 150
+      "line": 156
     },
     {
-      "id": "test:tests/core.test.ts:33",
+      "id": "test:tests/core.test.ts:34",
       "source": "test",
       "statement": "test.core.hash > matches known SHA-256 vectors without node:crypto",
       "file": "tests/core.test.ts",
-      "line": 33
+      "line": 34
     },
     {
-      "id": "test:tests/core.test.ts:38",
+      "id": "test:tests/core.test.ts:39",
       "source": "test",
       "statement": "test.core.hash > canonicalizes URLs for stable page ids",
       "file": "tests/core.test.ts",
-      "line": 38
+      "line": 39
     },
     {
-      "id": "test:tests/core.test.ts:45",
+      "id": "test:tests/core.test.ts:46",
       "source": "test",
       "statement": "test.core.fixture > maps the fixed local origin to fixture files",
       "file": "tests/core.test.ts",
-      "line": 45
+      "line": 46
     },
     {
-      "id": "test:tests/core.test.ts:54",
+      "id": "test:tests/core.test.ts:55",
       "source": "test",
       "statement": "test.core.fixture > rejects external origins and traversal",
       "file": "tests/core.test.ts",
-      "line": 54
+      "line": 55
     },
     {
-      "id": "test:tests/core.test.ts:63",
+      "id": "test:tests/core.test.ts:67",
       "source": "test",
       "statement": "test.core.doctor > reports missing browser without failing when a fixture is present",
       "file": "tests/core.test.ts",
-      "line": 63
+      "line": 67
     },
     {
-      "id": "test:tests/core.test.ts:75",
+      "id": "test:tests/core.test.ts:80",
       "source": "test",
       "statement": "test.core.doctor > fails when a runtime dependency is declared",
       "file": "tests/core.test.ts",
-      "line": 75
+      "line": 80
     },
     {
-      "id": "test:tests/core.test.ts:87",
+      "id": "test:tests/core.test.ts:93",
       "source": "test",
       "statement": "test.core.queue > deduplicates canonically and orders by depth then url",
       "file": "tests/core.test.ts",
-      "line": 87
+      "line": 93
     },
     {
       "id": "test:tests/craw-plugin.test.ts:22",
@@ -4719,53 +5391,53 @@
       "line": 94
     },
     {
-      "id": "test:tests/surfaces.test.ts:13",
+      "id": "test:tests/surfaces.test.ts:14",
       "source": "test",
       "statement": "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
       "file": "tests/surfaces.test.ts",
-      "line": 13
+      "line": 14
     },
     {
-      "id": "test:tests/surfaces.test.ts:20",
+      "id": "test:tests/surfaces.test.ts:21",
       "source": "test",
       "statement": "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
       "file": "tests/surfaces.test.ts",
-      "line": 20
+      "line": 21
     },
     {
-      "id": "test:tests/surfaces.test.ts:26",
+      "id": "test:tests/surfaces.test.ts:27",
       "source": "test",
       "statement": "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
       "file": "tests/surfaces.test.ts",
-      "line": 26
+      "line": 27
     },
     {
-      "id": "test:tests/surfaces.test.ts:37",
+      "id": "test:tests/surfaces.test.ts:38",
       "source": "test",
       "statement": "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
       "file": "tests/surfaces.test.ts",
-      "line": 37
+      "line": 38
     },
     {
-      "id": "test:tests/surfaces.test.ts:58",
+      "id": "test:tests/surfaces.test.ts:59",
       "source": "test",
       "statement": "test.surfaces.mcp > reports unknown tools without throwing",
       "file": "tests/surfaces.test.ts",
-      "line": 58
+      "line": 59
     },
     {
-      "id": "test:tests/surfaces.test.ts:67",
+      "id": "test:tests/surfaces.test.ts:68",
       "source": "test",
       "statement": "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
       "file": "tests/surfaces.test.ts",
-      "line": 67
+      "line": 68
     },
     {
-      "id": "test:tests/surfaces.test.ts:75",
+      "id": "test:tests/surfaces.test.ts:77",
       "source": "test",
       "statement": "test.surfaces.cli > returns a usage error for an unknown command",
       "file": "tests/surfaces.test.ts",
-      "line": 75
+      "line": 77
     },
     {
       "id": "test:tests/validate.test.ts:15",
@@ -4787,18 +5459,242 @@
       "statement": "test.validate.gates > reproduces the success block with no failures",
       "file": "tests/validate.test.ts",
       "line": 5
+    },
+    {
+      "id": "test:tests/video.test.ts:112",
+      "source": "test",
+      "statement": "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "file": "tests/video.test.ts",
+      "line": 112
+    },
+    {
+      "id": "test:tests/video.test.ts:135",
+      "source": "test",
+      "statement": "test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "file": "tests/video.test.ts",
+      "line": 135
+    },
+    {
+      "id": "test:tests/video.test.ts:153",
+      "source": "test",
+      "statement": "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "file": "tests/video.test.ts",
+      "line": 153
+    },
+    {
+      "id": "test:tests/video.test.ts:158",
+      "source": "test",
+      "statement": "test.video.manifest > reads the ffmpeg version from its first output line",
+      "file": "tests/video.test.ts",
+      "line": 158
+    },
+    {
+      "id": "test:tests/video.test.ts:165",
+      "source": "test",
+      "statement": "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "file": "tests/video.test.ts",
+      "line": 165
+    },
+    {
+      "id": "test:tests/video.test.ts:175",
+      "source": "test",
+      "statement": "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "file": "tests/video.test.ts",
+      "line": 175
+    },
+    {
+      "id": "test:tests/video.test.ts:182",
+      "source": "test",
+      "statement": "test.video.visible-change > reads the control's centre and rejects anything that is not a finite point",
+      "file": "tests/video.test.ts",
+      "line": 182
+    },
+    {
+      "id": "test:tests/video.test.ts:193",
+      "source": "test",
+      "statement": "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "file": "tests/video.test.ts",
+      "line": 193
+    },
+    {
+      "id": "test:tests/video.test.ts:201",
+      "source": "test",
+      "statement": "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "file": "tests/video.test.ts",
+      "line": 201
+    },
+    {
+      "id": "test:tests/video.test.ts:211",
+      "source": "test",
+      "statement": "test.video.ffmpeg-args > builds the documented libx264 command and nothing else",
+      "file": "tests/video.test.ts",
+      "line": 211
+    },
+    {
+      "id": "test:tests/video.test.ts:222",
+      "source": "test",
+      "statement": "test.video.ffmpeg-args > builds the documented ffprobe query",
+      "file": "tests/video.test.ts",
+      "line": 222
+    },
+    {
+      "id": "test:tests/video.test.ts:234",
+      "source": "test",
+      "statement": "test.video.ffprobe > accepts a report that matches what was captured",
+      "file": "tests/video.test.ts",
+      "line": 234
+    },
+    {
+      "id": "test:tests/video.test.ts:239",
+      "source": "test",
+      "statement": "test.video.ffprobe > fails loudly on every disagreement",
+      "file": "tests/video.test.ts",
+      "line": 239
+    },
+    {
+      "id": "test:tests/video.test.ts:258",
+      "source": "test",
+      "statement": "test.video.ffprobe > accepts a frame rate written as an equivalent fraction",
+      "file": "tests/video.test.ts",
+      "line": 258
+    },
+    {
+      "id": "test:tests/video.test.ts:283",
+      "source": "test",
+      "statement": "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "file": "tests/video.test.ts",
+      "line": 283
+    },
+    {
+      "id": "test:tests/video.test.ts:299",
+      "source": "test",
+      "statement": "test.video.encode > fails when ffmpeg reports failure",
+      "file": "tests/video.test.ts",
+      "line": 299
+    },
+    {
+      "id": "test:tests/video.test.ts:311",
+      "source": "test",
+      "statement": "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "file": "tests/video.test.ts",
+      "line": 311
+    },
+    {
+      "id": "test:tests/video.test.ts:322",
+      "source": "test",
+      "statement": "test.video.encode > fails when ffprobe disagrees with the capture",
+      "file": "tests/video.test.ts",
+      "line": 322
+    },
+    {
+      "id": "test:tests/video.test.ts:375",
+      "source": "test",
+      "statement": "test.video.refusals > refuses a failed navigation, and accepts a successful one",
+      "file": "tests/video.test.ts",
+      "line": 375
+    },
+    {
+      "id": "test:tests/video.test.ts:382",
+      "source": "test",
+      "statement": "test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "file": "tests/video.test.ts",
+      "line": 382
+    },
+    {
+      "id": "test:tests/video.test.ts:396",
+      "source": "test",
+      "statement": "test.video.refusals > refuses when ffmpeg is missing, before any process is started",
+      "file": "tests/video.test.ts",
+      "line": 396
+    },
+    {
+      "id": "test:tests/video.test.ts:402",
+      "source": "test",
+      "statement": "test.video.refusals > refuses when ffprobe is missing, before any process is started",
+      "file": "tests/video.test.ts",
+      "line": 402
+    },
+    {
+      "id": "test:tests/video.test.ts:408",
+      "source": "test",
+      "statement": "test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded",
+      "file": "tests/video.test.ts",
+      "line": 408
+    },
+    {
+      "id": "test:tests/video.test.ts:420",
+      "source": "test",
+      "statement": "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "file": "tests/video.test.ts",
+      "line": 420
+    },
+    {
+      "id": "test:tests/video.test.ts:426",
+      "source": "test",
+      "statement": "test.video.agent-path > validates the video settings in the executor before any browser is contacted",
+      "file": "tests/video.test.ts",
+      "line": 426
+    },
+    {
+      "id": "test:tests/video.test.ts:434",
+      "source": "test",
+      "statement": "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "file": "tests/video.test.ts",
+      "line": 434
+    },
+    {
+      "id": "test:tests/video.test.ts:56",
+      "source": "test",
+      "statement": "test.video.args > parses --live --video with explicit settings and keeps earlier record flags",
+      "file": "tests/video.test.ts",
+      "line": 56
+    },
+    {
+      "id": "test:tests/video.test.ts:67",
+      "source": "test",
+      "statement": "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "file": "tests/video.test.ts",
+      "line": 67
+    },
+    {
+      "id": "test:tests/video.test.ts:77",
+      "source": "test",
+      "statement": "test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "file": "tests/video.test.ts",
+      "line": 77
+    },
+    {
+      "id": "test:tests/video.test.ts:82",
+      "source": "test",
+      "statement": "test.video.args > rejects settings that could produce a video too short or too small to be worth watching",
+      "file": "tests/video.test.ts",
+      "line": 82
+    },
+    {
+      "id": "test:tests/video.test.ts:89",
+      "source": "test",
+      "statement": "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "file": "tests/video.test.ts",
+      "line": 89
+    },
+    {
+      "id": "test:tests/video.test.ts:95",
+      "source": "test",
+      "statement": "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "file": "tests/video.test.ts",
+      "line": 95
     }
   ],
   "gaps": [],
   "counts": {
-    "functions": 240,
+    "functions": 272,
     "features": 21,
     "commands": 77,
-    "docs": 13,
+    "docs": 17,
     "spineBlobs": 3,
-    "tests": 107,
-    "successCriteria": 140,
-    "coverageGaps": 139,
+    "tests": 139,
+    "successCriteria": 187,
+    "coverageGaps": 147,
     "planned": 3,
     "gaps": 0
   }

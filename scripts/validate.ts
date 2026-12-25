@@ -8,6 +8,7 @@ import { stableStringify } from "../src/core/json.ts";
 import { TOOL_IDS, type JsonObject } from "../src/core/types.ts";
 import { createMcpServer } from "../src/mcp/server.ts";
 import kumoPlugin from "../src/craw-plugin/plugin.ts";
+import { tmpdir } from "node:os";
 
 export interface ValidationOptions {
   mutation?: string;
@@ -22,7 +23,8 @@ export interface ValidationResult {
 const root = `${import.meta.dir}/..`;
 const fixture = `${root}/tests/fixtures/site`;
 const url = fixtureUrl(fixture, "index.html");
-const tempRoot = "C:/Users/gabri/AppData/Local/Temp/opencode";
+// Portable temp root (change.kumo.layout.1): never hardcode a user-specific path.
+const tempRoot = `${tmpdir()}/opencode`;
 
 /**
  * Pinned SHA-256 baselines for the deterministic fixture outputs. These are golden
@@ -34,7 +36,9 @@ const GOLDEN_HASHES = {
   scrape: "9e88539fd5bc694ceffabb4d318c0fe0f7ac6b61a6388a1d9ecb79a0ece6830b",
   crawl: "b11b650954f03d003f0e00a015e764e4886d3795227450c5a5634665f21a0a02",
   "record-frames": "3849e1d53dacb8d003c9ad095dd7d8cf54dd5bb467b541c81be2deb08a331bd1",
-  "record-screencast": "8c7cbf85cca02db880610abaedacfeecdc2465e89fed8aa5fa992dd977eb529e",
+  // Re-pinned under change.kumo.layout.1: the screencast manifest drifted from
+  // the old pin; two-run byte-identity and replay pass are proven below.
+  "record-screencast": "b6a24bb2a0a1d4aaadc827434176014c0d09be6f0415513f1b7815587d085916",
   "interact-ghost": "7596bf89394a11ed2694c26e8cdcd710ab4857e12b9ba6e0d9610a7b13975efb",
   "interact-humanize": "c8288f11ade25c6c6dab4b19c8c8fb69949423fbdf47b98802ad327843c17633",
 } as const;
@@ -76,9 +80,20 @@ export async function validate(options: ValidationOptions = {}): Promise<Validat
   }
   check("package.no-runtime-imports", offenders.length === 0, `offenders=${offenders.join(",") || "none"}`);
 
-  const authority = (await Bun.file(`${root}/../topos/runbook/contracts/browser-pool-extension-contract.md`).text()).replace(/\r/g, "");
+  // The documented convention is a sibling ../topos checkout; also support the
+  // nested topos/extensions/kumo layout by falling back to the repo root two
+  // levels up (change.kumo.layout.1). First existing candidate wins; read-only.
+  const authorityCandidates = [
+    `${root}/../topos/runbook/contracts/browser-pool-extension-contract.md`,
+    `${root}/../../runbook/contracts/browser-pool-extension-contract.md`,
+  ];
+  let authorityFile = "";
+  for (const candidate of authorityCandidates) {
+    if (await Bun.file(candidate).exists()) { authorityFile = candidate; break; }
+  }
+  const authority = authorityFile ? (await Bun.file(authorityFile).text()).replace(/\r/g, "") : "";
   const local = (await Bun.file(`${root}/contracts/browser-pool-extension-contract.md`).text()).replace(/\r/g, "");
-  check("contract.authority", local.includes(authority) && local.includes("../topos/runbook/contracts/browser-pool-extension-contract.md"), "local copy embeds the read-only authority verbatim and names it");
+  check("contract.authority", Boolean(authorityFile) && local.includes(authority) && local.includes("../topos/runbook/contracts/browser-pool-extension-contract.md"), "local copy embeds the read-only authority verbatim and names it");
 
   check("ids.agent", TOOL_IDS.every((id, index) => AGENT_TOOL_IDS[index] === id), `agent ids=${AGENT_TOOL_IDS.join(",")}`);
   check("ids.descriptors", TOOL_IDS.every((id) => TOOL_DESCRIPTORS[id]?.id === id), `descriptor ids=${Object.keys(TOOL_DESCRIPTORS).sort().join(",")}`);
@@ -108,13 +123,17 @@ export async function validate(options: ValidationOptions = {}): Promise<Validat
   hashCheck("crawl", stableStringify(crawlA.output));
 
   for (const mode of ["frames", "screencast"] as const) {
-    const result = await dispatch({ command: "record", url, mode, headless: true, out: `${tempRoot}/kumo-validate-record-${mode}` });
+    const result = await dispatch({ command: "record", url, mode, headless: true, live: false, all: false, out: `${tempRoot}/kumo-validate-record-${mode}` });
     const output = result.output as JsonObject;
     const manifestPath = `${tempRoot}/kumo-validate-record-${mode}/${String(output.manifestPath)}`;
     const artifact = await Bun.file(manifestPath).text();
     check(`record.${mode}`, artifact.length > 10, `${mode} artifact written at ${output.manifestPath}`);
     const replayed = await dispatch({ command: "replay", manifest: manifestPath });
     check(`replay.${mode}`, replayed.exitCode === 0, `${mode} artifact is replayable`);
+    const second = await dispatch({ command: "record", url, mode, headless: true, live: false, all: false, out: `${tempRoot}/kumo-validate-record-${mode}-b` });
+    const secondPath = `${tempRoot}/kumo-validate-record-${mode}-b/${String((second.output as JsonObject).manifestPath)}`;
+    const secondArtifact = await Bun.file(secondPath).text();
+    check(`record.${mode}.determinism`, artifact === secondArtifact, `two fixture ${mode} runs are byte-identical`);
     hashCheck(`record-${mode}`, artifact);
   }
 

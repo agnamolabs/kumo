@@ -54,7 +54,7 @@
     {
       "id": "doc.ok.HANDOFF.md",
       "status": "pass",
-      "message": "HANDOFF.md: 218 lines, 11 headings",
+      "message": "HANDOFF.md: 227 lines, 11 headings",
       "evidence": [
         "HANDOFF.md"
       ]
@@ -62,7 +62,7 @@
     {
       "id": "doc.ok.README.md",
       "status": "pass",
-      "message": "README.md: 113 lines, 11 headings",
+      "message": "README.md: 126 lines, 12 headings",
       "evidence": [
         "README.md"
       ]
@@ -70,7 +70,7 @@
     {
       "id": "doc.ok.VERIFICATION.md",
       "status": "pass",
-      "message": "VERIFICATION.md: 425 lines, 17 headings",
+      "message": "VERIFICATION.md: 472 lines, 20 headings",
       "evidence": [
         "VERIFICATION.md"
       ]
@@ -206,7 +206,7 @@
     {
       "id": "tests.count",
       "status": "pass",
-      "message": "107 deterministic tests discovered",
+      "message": "139 deterministic tests discovered",
       "evidence": []
     },
     {

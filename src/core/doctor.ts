@@ -1,6 +1,7 @@
 /** read-only doctor: `missing` is informational, only `fail` affects the exit code. */
 
 import { probeBrowser, type BrowserProbe } from "./browser.ts";
+import { parseFfmpegVersion, resolveOnPath, runProcess } from "../record/video.ts";
 import type { DoctorLine, DoctorStatus } from "./types.ts";
 
 export interface DoctorOptions {
@@ -8,6 +9,12 @@ export interface DoctorOptions {
   fixtureDir?: string;
   cdpEndpoint?: string;
   browserProbe?: (endpoint: string) => Promise<BrowserProbe>;
+  /** Explicit ffmpeg path (`--ffmpeg`); without it PATH is searched. */
+  ffmpegPath?: string;
+  /** Injected version probe so unit tests never start a real ffmpeg. */
+  ffmpegProbe?: (command: string) => Promise<string>;
+  /** Injected PATH value so unit tests never depend on the machine's PATH. */
+  searchPath?: () => string | undefined;
 }
 
 export async function runDoctor(options: DoctorOptions = {}): Promise<DoctorLine[]> {
@@ -45,11 +52,37 @@ export async function runDoctor(options: DoctorOptions = {}): Promise<DoctorLine
   const probe = options.browserProbe ? await options.browserProbe(endpoint) : await probeBrowser(endpoint);
   add("browser", probe.available ? "pass" : "missing", probe.detail);
 
-  const crawPkg = `${root}/../craw/package.json`;
+  // ffmpeg is an external program, not a dependency: doctor only reports whether
+  // it is there and which version, so `kumo record --live --video` can encode.
+  let ffmpeg: string | undefined;
+  let ffmpegVersion = "";
+  let ffmpegDetail = "not found on PATH or --ffmpeg; kumo record --live --video cannot encode a video";
+  try {
+    ffmpeg = await resolveOnPath("ffmpeg", options.ffmpegPath, (path) => Bun.file(path).exists(), () => (options.searchPath ? options.searchPath() : process.env.PATH));
+    if (ffmpeg) {
+      ffmpegVersion = options.ffmpegProbe ? await options.ffmpegProbe(ffmpeg) : parseFfmpegVersion((await runProcess(ffmpeg, ["-version"])).stdout);
+      ffmpegDetail = ffmpegVersion
+        ? `${ffmpeg}: version ${ffmpegVersion}; kumo record --live --video can encode`
+        : `${ffmpeg} found but printed no version`;
+    }
+  } catch (error) {
+    ffmpegVersion = "";
+    ffmpegDetail = `${ffmpeg ?? "ffmpeg"} could not be started (${error instanceof Error ? error.message : String(error)})`;
+  }
+  add("ffmpeg", ffmpegVersion ? "pass" : "missing", ffmpegDetail);
+
+  // Sibling convention first; also support the nested topos/extensions/kumo
+  // layout where the tier-level craw checkout is three levels up
+  // (change.kumo.layout.1). Read-only either way.
+  const crawCandidates = [`${root}/../craw/package.json`, `${root}/../../../craw/package.json`];
+  let crawFound = false;
+  for (const candidate of crawCandidates) {
+    if (await Bun.file(candidate).exists()) { crawFound = true; break; }
+  }
   add(
     "craw",
-    (await Bun.file(crawPkg).exists()) ? "pass" : "warn",
-    (await Bun.file(crawPkg).exists())
+    crawFound ? "pass" : "warn",
+    crawFound
       ? "sibling craw checkout available read-only"
       : "no sibling craw checkout; adapter reports unavailable",
   );

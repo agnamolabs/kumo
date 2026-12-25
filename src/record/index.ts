@@ -22,3 +22,42 @@ export type {
 export { checkScreencastSupport, createScreencastRecorder } from "./screencast.ts";
 
 export { replay, replayFrame } from "./replay.ts";
+
+export type {
+  VideoSettings,
+  VideoExpectation,
+  VideoCheck,
+  VideoManifest,
+  FfprobeReport,
+  FinishedCapture,
+  ProcessResult,
+  ProcessRunner,
+  ProgramResolver,
+} from "./video.ts";
+export {
+  VIDEO_DEFAULTS,
+  VIDEO_MINIMUM,
+  VIDEO_NOTE,
+  FIND_TEXT_TARGET,
+  TYPED_TEXT,
+  buildFfmpegArgs,
+  buildFfprobeArgs,
+  buildVideoManifest,
+  checkFfprobeReport,
+  checkNavigation,
+  encodeVideo,
+  finishCapture,
+  framesDiffer,
+  parseFfmpegVersion,
+  parseTextTarget,
+  pngDimensions,
+  refuseVideoWithoutLive,
+  resolveEncoderPrograms,
+  resolveOnPath,
+  resolveVideoSettings,
+  runProcess,
+  staleVideoFiles,
+  videoFrameName,
+  videoFramePattern,
+  visibleChangePlan,
+} from "./video.ts";

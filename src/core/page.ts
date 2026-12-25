@@ -40,6 +40,31 @@ export class PageSession {
     await this.client.send("Page.navigate", { url });
   }
 
+  /**
+   * Resolves on the next `Page.loadEventFired`, or after `timeoutMs` so a cached
+   * or already-loaded document never hangs capture. Call before `navigate` to
+   * avoid missing the event; the listener is registered synchronously.
+   */
+  waitForLoad(timeoutMs = 6000): Promise<void> {
+    return new Promise<void>((resolve) => {
+      let settled = false;
+      const settle = () => {
+        if (settled) return;
+        settled = true;
+        off();
+        resolve();
+      };
+      const off = this.client.on("Page.loadEventFired", settle);
+      setTimeout(settle, timeoutMs);
+    });
+  }
+
+  /** Real viewport pixels as a base64 data payload (PNG by default). */
+  async captureScreenshot(format: "png" | "jpeg" = "png"): Promise<string> {
+    const result = (await this.client.send("Page.captureScreenshot", { format })) as { data?: string };
+    return result.data ?? "";
+  }
+
   async evaluate(expression: string): Promise<JsonValue> {
     const result = (await this.client.send("Runtime.evaluate", {
       expression,

@@ -127,4 +127,4 @@ Evidence commands:
 ## Prune / change authority
 
 Any add, rename or prune of Kumo tests or capabilities cites a `change.*` id, records the reason in
-`issues.md` or `todo.md`, and never weakens an assertion to clear a gate.
+`docs/issues.md` or `docs/todo.md`, and never weakens an assertion to clear a gate.

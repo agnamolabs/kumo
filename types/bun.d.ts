@@ -21,7 +21,7 @@ declare class BunGlob {
 declare const Bun: {
   Glob: typeof BunGlob;
   write(path: string, data: string | Uint8Array): Promise<number>;
-  file(path: string): { exists(): Promise<boolean>; text(): Promise<string>; arrayBuffer(): Promise<ArrayBuffer> };
+  file(path: string | URL): { exists(): Promise<boolean>; text(): Promise<string>; arrayBuffer(): Promise<ArrayBuffer> };
   stdin: { stream(): ReadableStream<Uint8Array> };
   spawn(command: string[], options?: { cwd?: string; stdout?: "inherit" | "pipe"; stderr?: "inherit" | "pipe" }): { exited: Promise<number> };
   serve(options: {
@@ -30,6 +30,10 @@ declare const Bun: {
     fetch(request: Request): Response | Promise<Response>;
   }): { hostname: string; port: number; stop(closeActiveConnections?: boolean): void };
 };
+
+declare module "node:os" {
+  export const tmpdir: () => string;
+}
 
 declare module "bun:test" {
   export function describe(name: string, fn: () => void): void;

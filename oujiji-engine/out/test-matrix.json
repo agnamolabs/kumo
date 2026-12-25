@@ -109,7 +109,39 @@
       "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
       "test.validate.gates > reproduces the success block with no failures",
       "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "test.video.agent-path > validates the video settings in the executor before any browser is contacted",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags",
+      "test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "test.video.args > rejects settings that could produce a video too short or too small to be worth watching",
+      "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "test.video.encode > fails when ffmpeg reports failure",
+      "test.video.encode > fails when ffprobe disagrees with the capture",
+      "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "test.video.ffmpeg-args > builds the documented ffprobe query",
+      "test.video.ffmpeg-args > builds the documented libx264 command and nothing else",
+      "test.video.ffprobe > accepts a frame rate written as an equivalent fraction",
+      "test.video.ffprobe > accepts a report that matches what was captured",
+      "test.video.ffprobe > fails loudly on every disagreement",
+      "test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "test.video.manifest > reads the ffmpeg version from its first output line",
+      "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "test.video.refusals > refuses a failed navigation, and accepts a successful one",
+      "test.video.refusals > refuses when ffmpeg is missing, before any process is started",
+      "test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded",
+      "test.video.refusals > refuses when ffprobe is missing, before any process is started",
+      "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "test.video.visible-change > reads the control's centre and rejects anything that is not a finite point"
     ],
     "covered": true,
     "status": "covered"
@@ -195,7 +227,32 @@
       "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
       "test.validate.gates > reproduces the success block with no failures",
       "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.agent-path > validates the video settings in the executor before any browser is contacted",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "test.video.args > rejects settings that could produce a video too short or too small to be worth watching",
+      "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "test.video.encode > fails when ffprobe disagrees with the capture",
+      "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "test.video.ffmpeg-args > builds the documented ffprobe query",
+      "test.video.ffmpeg-args > builds the documented libx264 command and nothing else",
+      "test.video.ffprobe > accepts a frame rate written as an equivalent fraction",
+      "test.video.ffprobe > accepts a report that matches what was captured",
+      "test.video.ffprobe > fails loudly on every disagreement",
+      "test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "test.video.refusals > refuses when ffmpeg is missing, before any process is started",
+      "test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded",
+      "test.video.refusals > refuses when ffprobe is missing, before any process is started",
+      "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "test.video.visible-change > reads the control's centre and rejects anything that is not a finite point"
     ],
     "covered": true,
     "status": "covered"
@@ -226,7 +283,8 @@
       "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
       "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
       "test.record.replay > is pure and needs no network or browser handle",
-      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong"
+      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "test.video.agent-path > validates the video settings in the executor before any browser is contacted"
     ],
     "covered": true,
     "status": "covered"
@@ -237,7 +295,11 @@
     "source": "src/extract/markdown.ts",
     "tests": [
       "test.record.frames > feeds an inclusive range to a pluggable encoder",
-      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes"
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.video.encode > fails when ffmpeg reports failure",
+      "test.video.encode > fails when ffprobe disagrees with the capture",
+      "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner"
     ],
     "covered": true,
     "status": "covered"
@@ -351,7 +413,9 @@
       "test.core.doctor > fails when a runtime dependency is declared",
       "test.core.doctor > reports missing browser without failing when a fixture is present",
       "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
-      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found"
     ],
     "covered": true,
     "status": "covered"
@@ -365,7 +429,9 @@
       "test.core.doctor > fails when a runtime dependency is declared",
       "test.core.doctor > reports missing browser without failing when a fixture is present",
       "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
-      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found"
     ],
     "covered": true,
     "status": "covered"
@@ -379,7 +445,9 @@
       "test.core.doctor > fails when a runtime dependency is declared",
       "test.core.doctor > reports missing browser without failing when a fixture is present",
       "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
-      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found"
     ],
     "covered": true,
     "status": "covered"
@@ -393,7 +461,9 @@
       "test.core.doctor > fails when a runtime dependency is declared",
       "test.core.doctor > reports missing browser without failing when a fixture is present",
       "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
-      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found"
     ],
     "covered": true,
     "status": "covered"
@@ -407,7 +477,9 @@
       "test.core.doctor > fails when a runtime dependency is declared",
       "test.core.doctor > reports missing browser without failing when a fixture is present",
       "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
-      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found"
     ],
     "covered": true,
     "status": "covered"
@@ -447,7 +519,8 @@
       "test.oujiji.spine.emit > invents no ids that are absent from the authority",
       "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
       "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
-      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport"
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.video.ffprobe > fails loudly on every disagreement"
     ],
     "covered": true,
     "status": "covered"
@@ -500,7 +573,8 @@
       "test.record.screencast > throws an explicit error when display capture permission is denied",
       "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
       "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
-      "test.surfaces.mcp > reports unknown tools without throwing"
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner"
     ],
     "covered": true,
     "status": "covered"
@@ -615,7 +689,39 @@
       "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
       "test.validate.gates > reproduces the success block with no failures",
       "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "test.video.agent-path > validates the video settings in the executor before any browser is contacted",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags",
+      "test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "test.video.args > rejects settings that could produce a video too short or too small to be worth watching",
+      "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "test.video.encode > fails when ffmpeg reports failure",
+      "test.video.encode > fails when ffprobe disagrees with the capture",
+      "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "test.video.ffmpeg-args > builds the documented ffprobe query",
+      "test.video.ffmpeg-args > builds the documented libx264 command and nothing else",
+      "test.video.ffprobe > accepts a frame rate written as an equivalent fraction",
+      "test.video.ffprobe > accepts a report that matches what was captured",
+      "test.video.ffprobe > fails loudly on every disagreement",
+      "test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "test.video.manifest > reads the ffmpeg version from its first output line",
+      "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "test.video.refusals > refuses a failed navigation, and accepts a successful one",
+      "test.video.refusals > refuses when ffmpeg is missing, before any process is started",
+      "test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded",
+      "test.video.refusals > refuses when ffprobe is missing, before any process is started",
+      "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "test.video.visible-change > reads the control's centre and rejects anything that is not a finite point"
     ],
     "covered": true,
     "status": "covered"
@@ -643,8 +749,8 @@
     "kind": "command",
     "source": "src/extract/schema.ts",
     "tests": [],
-    "covered": false,
-    "status": "untested"
+    "covered": true,
+    "status": "covered"
   },
   {
     "id": "interact",
@@ -715,7 +821,8 @@
     "tests": [
       "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
       "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
-      "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode"
+      "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video"
     ],
     "covered": true,
     "status": "covered"
@@ -727,7 +834,8 @@
     "tests": [
       "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
       "test.surfaces.mcp > reports unknown tools without throwing",
-      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser"
     ],
     "covered": true,
     "status": "covered"
@@ -739,7 +847,8 @@
     "tests": [
       "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
       "test.surfaces.mcp > reports unknown tools without throwing",
-      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser"
     ],
     "covered": true,
     "status": "covered"
@@ -751,7 +860,8 @@
     "tests": [
       "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
       "test.surfaces.mcp > reports unknown tools without throwing",
-      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser"
     ],
     "covered": true,
     "status": "covered"
@@ -763,7 +873,8 @@
     "tests": [
       "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
       "test.surfaces.mcp > reports unknown tools without throwing",
-      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser"
     ],
     "covered": true,
     "status": "covered"
@@ -850,7 +961,14 @@
       "test.oujiji.scan > collects registry features sorted by group and id",
       "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
       "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
-      "test.surfaces.mcp > reports unknown tools without throwing"
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "test.video.visible-change > reads the control's centre and rejects anything that is not a finite point"
     ],
     "covered": true,
     "status": "covered"
@@ -941,7 +1059,37 @@
       "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
       "test.validate.gates > reproduces the success block with no failures",
       "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "test.video.agent-path > validates the video settings in the executor before any browser is contacted",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags",
+      "test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "test.video.args > rejects settings that could produce a video too short or too small to be worth watching",
+      "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "test.video.encode > fails when ffmpeg reports failure",
+      "test.video.encode > fails when ffprobe disagrees with the capture",
+      "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "test.video.ffmpeg-args > builds the documented ffprobe query",
+      "test.video.ffmpeg-args > builds the documented libx264 command and nothing else",
+      "test.video.ffprobe > accepts a frame rate written as an equivalent fraction",
+      "test.video.ffprobe > accepts a report that matches what was captured",
+      "test.video.ffprobe > fails loudly on every disagreement",
+      "test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "test.video.manifest > reads the ffmpeg version from its first output line",
+      "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "test.video.refusals > refuses a failed navigation, and accepts a successful one",
+      "test.video.refusals > refuses when ffmpeg is missing, before any process is started",
+      "test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded",
+      "test.video.refusals > refuses when ffprobe is missing, before any process is started",
+      "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "test.video.visible-change > reads the control's centre and rejects anything that is not a finite point"
     ],
     "covered": true,
     "status": "covered"
@@ -1006,7 +1154,9 @@
       "test.record.screencast > records injected chunks and reports deterministic:false",
       "test.record.screencast > selects the first supported MIME type from the preferred list",
       "test.record.screencast > throws an explicit error when display capture permission is denied",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags"
     ],
     "covered": true,
     "status": "covered"
@@ -1034,7 +1184,9 @@
       "test.record.screencast > records injected chunks and reports deterministic:false",
       "test.record.screencast > selects the first supported MIME type from the preferred list",
       "test.record.screencast > throws an explicit error when display capture permission is denied",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags"
     ],
     "covered": true,
     "status": "covered"
@@ -1062,7 +1214,9 @@
       "test.record.screencast > records injected chunks and reports deterministic:false",
       "test.record.screencast > selects the first supported MIME type from the preferred list",
       "test.record.screencast > throws an explicit error when display capture permission is denied",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags"
     ],
     "covered": true,
     "status": "covered"
@@ -1090,7 +1244,9 @@
       "test.record.screencast > records injected chunks and reports deterministic:false",
       "test.record.screencast > selects the first supported MIME type from the preferred list",
       "test.record.screencast > throws an explicit error when display capture permission is denied",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags"
     ],
     "covered": true,
     "status": "covered"
@@ -1270,7 +1426,39 @@
       "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
       "test.validate.gates > reproduces the success block with no failures",
       "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "test.video.agent-path > validates the video settings in the executor before any browser is contacted",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags",
+      "test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "test.video.args > rejects settings that could produce a video too short or too small to be worth watching",
+      "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "test.video.encode > fails when ffmpeg reports failure",
+      "test.video.encode > fails when ffprobe disagrees with the capture",
+      "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "test.video.ffmpeg-args > builds the documented ffprobe query",
+      "test.video.ffmpeg-args > builds the documented libx264 command and nothing else",
+      "test.video.ffprobe > accepts a frame rate written as an equivalent fraction",
+      "test.video.ffprobe > accepts a report that matches what was captured",
+      "test.video.ffprobe > fails loudly on every disagreement",
+      "test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "test.video.manifest > reads the ffmpeg version from its first output line",
+      "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "test.video.refusals > refuses a failed navigation, and accepts a successful one",
+      "test.video.refusals > refuses when ffmpeg is missing, before any process is started",
+      "test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded",
+      "test.video.refusals > refuses when ffprobe is missing, before any process is started",
+      "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "test.video.visible-change > reads the control's centre and rejects anything that is not a finite point"
     ],
     "covered": true,
     "status": "covered"
@@ -1361,7 +1549,9 @@
     "tests": [
       "test.extract.adaptive > chooses by text similarity deterministically",
       "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
-      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames"
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control"
     ],
     "covered": true,
     "status": "covered"
@@ -1388,7 +1578,10 @@
       "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
       "test.extract.adaptive > returns null when no candidate matches",
       "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
-      "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode"
+      "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > rejects settings that could produce a video too short or too small to be worth watching",
+      "test.video.refusals > refuses a failed navigation, and accepts a successful one"
     ],
     "covered": true,
     "status": "covered"
@@ -1408,7 +1601,9 @@
     "kind": "feature",
     "source": "docs/registry.kumo.json",
     "tests": [
-      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "test.video.agent-path > validates the video settings in the executor before any browser is contacted"
     ],
     "covered": true,
     "status": "covered"
@@ -1437,7 +1632,8 @@
       "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
       "test.surfaces.cli > returns a usage error for an unknown command",
       "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
-      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.video.visible-change > clicks the page's text control and gives it text when there is one"
     ],
     "covered": true,
     "status": "covered"
@@ -1498,7 +1694,9 @@
       "test.core.doctor > fails when a runtime dependency is declared",
       "test.core.doctor > reports missing browser without failing when a fixture is present",
       "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
-      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found"
     ],
     "covered": true,
     "status": "covered"
@@ -1562,7 +1760,8 @@
     "tests": [
       "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
       "test.surfaces.mcp > reports unknown tools without throwing",
-      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser"
     ],
     "covered": true,
     "status": "covered"
@@ -1574,7 +1773,8 @@
     "tests": [
       "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
       "test.surfaces.mcp > reports unknown tools without throwing",
-      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser"
     ],
     "covered": true,
     "status": "covered"
@@ -1602,7 +1802,9 @@
       "test.record.screencast > records injected chunks and reports deterministic:false",
       "test.record.screencast > selects the first supported MIME type from the preferred list",
       "test.record.screencast > throws an explicit error when display capture permission is denied",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags"
     ],
     "covered": true,
     "status": "covered"
@@ -1668,8 +1870,8 @@
     "kind": "feature",
     "source": "docs/registry.kumo.json",
     "tests": [],
-    "covered": false,
-    "status": "untested"
+    "covered": true,
+    "status": "covered"
   },
   {
     "id": "oujiji-engine/src/cli.ts#snapshot",
@@ -1761,7 +1963,9 @@
     "source": "oujiji-engine/src/emit-docs.ts",
     "tests": [
       "test.core.page > re-resolves strict locators and dispatches CDP input",
-      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail"
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension"
     ],
     "covered": true,
     "status": "covered"
@@ -1989,7 +2193,9 @@
     "tests": [
       "test.extract.adaptive > chooses by text similarity deterministically",
       "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
-      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames"
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control"
     ],
     "covered": true,
     "status": "covered"
@@ -2117,7 +2323,12 @@
       "test.oujiji.scan > collects docs and bun:test suites with stable ids",
       "test.oujiji.validate > fails with the exact id when a required document is missing",
       "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
-      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "test.video.ffmpeg-args > builds the documented ffprobe query",
+      "test.video.ffmpeg-args > builds the documented libx264 command and nothing else"
     ],
     "covered": true,
     "status": "covered"
@@ -2176,7 +2387,8 @@
       "test.oujiji.validate > warns when a configured surface is absent from the spine",
       "test.validate.gates > reproduces the success block with no failures",
       "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.agent-path > validates the video settings in the executor before any browser is contacted"
     ],
     "covered": true,
     "status": "covered"
@@ -2211,7 +2423,8 @@
       "test.oujiji.validate > warns when a configured surface is absent from the spine",
       "test.validate.gates > reproduces the success block with no failures",
       "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.agent-path > validates the video settings in the executor before any browser is contacted"
     ],
     "covered": true,
     "status": "covered"
@@ -2226,6 +2439,22 @@
   },
   {
     "id": "src/cli/index.ts#buildTrace",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#captureOpenTargets",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#captureVideo",
     "kind": "function",
     "source": "src/cli/index.ts",
     "tests": [],
@@ -2349,6 +2578,14 @@
     "status": "untested"
   },
   {
+    "id": "src/cli/index.ts#tryLiveCapture",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
     "id": "src/cli/parse.ts#parseCliArgs",
     "kind": "function",
     "source": "src/cli/parse.ts",
@@ -2366,6 +2603,14 @@
   },
   {
     "id": "src/core/browser.ts#connectCdp",
+    "kind": "function",
+    "source": "src/core/browser.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/core/browser.ts#connectCdpUrl",
     "kind": "function",
     "source": "src/core/browser.ts",
     "tests": [],
@@ -2525,7 +2770,9 @@
       "test.core.doctor > fails when a runtime dependency is declared",
       "test.core.doctor > reports missing browser without failing when a fixture is present",
       "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
-      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found"
     ],
     "covered": true,
     "status": "covered"
@@ -2536,7 +2783,12 @@
     "source": "src/craw-plugin/plugin.ts",
     "tests": [
       "test.craw-plugin.manifest > contains every verified required field and a valid id",
-      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()"
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "test.video.manifest > reads the ffmpeg version from its first output line",
+      "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest"
     ],
     "covered": true,
     "status": "covered"
@@ -2556,7 +2808,9 @@
     "tests": [
       "test.core.doctor > fails when a runtime dependency is declared",
       "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
-      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings"
     ],
     "covered": true,
     "status": "covered"
@@ -3380,7 +3634,14 @@
       "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
       "test.oujiji.validate > fails with the exact id when a required document is missing",
       "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
-      "test.validate.gates > reproduces the success block with no failures"
+      "test.validate.gates > reproduces the success block with no failures",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "test.video.encode > fails when ffmpeg reports failure",
+      "test.video.encode > fails when ffprobe disagrees with the capture",
+      "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "test.video.ffprobe > fails loudly on every disagreement",
+      "test.video.refusals > refuses a failed navigation, and accepts a successful one",
+      "test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded"
     ],
     "covered": true,
     "status": "covered"
@@ -3610,6 +3871,184 @@
     "status": "untested"
   },
   {
+    "id": "src/record/video.ts#buildFfmpegArgs",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#buildFfprobeArgs",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#buildVideoManifest",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#checkFfprobeReport",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#checkNavigation",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#encodeVideo",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#finishCapture",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#framesDiffer",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/video.ts#isRecord",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/video.ts#isRecordNumber",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/video.ts#parseFfmpegVersion",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#parseTextTarget",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#pngDimensions",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#refuseVideoWithoutLive",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/video.ts#resolveEncoderPrograms",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/video.ts#resolveOnPath",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#resolveVideoSettings",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [
+      "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#runProcess",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/video.ts#staleVideoFiles",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#videoFrameName",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#videoFramePattern",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/video.ts#visibleChangePlan",
+    "kind": "function",
+    "source": "src/record/video.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
     "id": "tests/core.test.ts#record",
     "kind": "function",
     "source": "tests/core.test.ts",
@@ -3632,7 +4071,9 @@
       "test.record.screencast > records injected chunks and reports deterministic:false",
       "test.record.screencast > selects the first supported MIME type from the preferred list",
       "test.record.screencast > throws an explicit error when display capture permission is denied",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags"
     ],
     "covered": true,
     "status": "covered"
@@ -3708,7 +4149,10 @@
       "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
       "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
       "test.record.frames > serializes twice byte-identically and round-trips through parse",
-      "test.record.replay > returns frames in index order with hashes matching the renderer"
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started"
     ],
     "covered": true,
     "status": "covered"
@@ -3719,7 +4163,66 @@
     "source": "tests/record.test.ts",
     "tests": [
       "test.craw-plugin.manifest > contains every verified required field and a valid id",
-      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()"
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "test.video.manifest > reads the ffmpeg version from its first output line",
+      "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/video.test.ts#captureOf",
+    "kind": "function",
+    "source": "tests/video.test.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/video.test.ts#capturedFrame",
+    "kind": "function",
+    "source": "tests/video.test.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/video.test.ts#harness",
+    "kind": "function",
+    "source": "tests/video.test.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/video.test.ts#matchingReport",
+    "kind": "function",
+    "source": "tests/video.test.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/video.test.ts#pngHeader",
+    "kind": "function",
+    "source": "tests/video.test.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/video.test.ts#refusal",
+    "kind": "function",
+    "source": "tests/video.test.ts",
+    "tests": [
+      "test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "test.video.refusals > refuses a failed navigation, and accepts a successful one",
+      "test.video.refusals > refuses when ffmpeg is missing, before any process is started",
+      "test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded",
+      "test.video.refusals > refuses when ffprobe is missing, before any process is started"
     ],
     "covered": true,
     "status": "covered"
@@ -3728,7 +4231,9 @@
     "id": "types/bun.d.ts#describe",
     "kind": "function",
     "source": "types/bun.d.ts",
-    "tests": [],
+    "tests": [
+      "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video"
+    ],
     "covered": true,
     "status": "covered"
   },
@@ -3788,7 +4293,23 @@
       "test.surfaces.mcp > reports unknown tools without throwing",
       "test.validate.gates > reproduces the success block with no failures",
       "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags",
+      "test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "test.video.encode > fails when ffprobe disagrees with the capture",
+      "test.video.ffprobe > accepts a frame rate written as an equivalent fraction",
+      "test.video.manifest > reads the ffmpeg version from its first output line",
+      "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "test.video.visible-change > reads the control's centre and rejects anything that is not a finite point"
     ],
     "covered": true,
     "status": "covered"
@@ -3901,7 +4422,39 @@
       "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
       "test.validate.gates > reproduces the success block with no failures",
       "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
-      "test.validate.mutation-trap > traps record and interact capabilities independently"
+      "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "test.video.agent-path > validates the video settings in the executor before any browser is contacted",
+      "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "test.video.args > parses --live --video with explicit settings and keeps earlier record flags",
+      "test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "test.video.args > rejects settings that could produce a video too short or too small to be worth watching",
+      "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "test.video.encode > fails when ffmpeg reports failure",
+      "test.video.encode > fails when ffprobe disagrees with the capture",
+      "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "test.video.ffmpeg-args > builds the documented ffprobe query",
+      "test.video.ffmpeg-args > builds the documented libx264 command and nothing else",
+      "test.video.ffprobe > accepts a frame rate written as an equivalent fraction",
+      "test.video.ffprobe > accepts a report that matches what was captured",
+      "test.video.ffprobe > fails loudly on every disagreement",
+      "test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "test.video.manifest > reads the ffmpeg version from its first output line",
+      "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "test.video.refusals > refuses a failed navigation, and accepts a successful one",
+      "test.video.refusals > refuses when ffmpeg is missing, before any process is started",
+      "test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded",
+      "test.video.refusals > refuses when ffprobe is missing, before any process is started",
+      "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "test.video.visible-change > reads the control's centre and rejects anything that is not a finite point"
     ],
     "covered": true,
     "status": "covered"

@@ -1,5 +1,414 @@
 {
   "schema": 1,
   "generator": "oujiji",
-  "changes": []
+  "changes": [
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/cli/index.ts#captureOpenTargets",
+      "detail": "functions src/cli/index.ts#captureOpenTargets is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/cli/index.ts#captureVideo",
+      "detail": "functions src/cli/index.ts#captureVideo is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/cli/index.ts#tryLiveCapture",
+      "detail": "functions src/cli/index.ts#tryLiveCapture is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/core/browser.ts#connectCdpUrl",
+      "detail": "functions src/core/browser.ts#connectCdpUrl is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#buildFfmpegArgs",
+      "detail": "functions src/record/video.ts#buildFfmpegArgs is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#buildFfprobeArgs",
+      "detail": "functions src/record/video.ts#buildFfprobeArgs is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#buildVideoManifest",
+      "detail": "functions src/record/video.ts#buildVideoManifest is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#checkFfprobeReport",
+      "detail": "functions src/record/video.ts#checkFfprobeReport is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#checkNavigation",
+      "detail": "functions src/record/video.ts#checkNavigation is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#encodeVideo",
+      "detail": "functions src/record/video.ts#encodeVideo is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#finishCapture",
+      "detail": "functions src/record/video.ts#finishCapture is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#framesDiffer",
+      "detail": "functions src/record/video.ts#framesDiffer is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#isRecord",
+      "detail": "functions src/record/video.ts#isRecord is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#isRecordNumber",
+      "detail": "functions src/record/video.ts#isRecordNumber is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#parseFfmpegVersion",
+      "detail": "functions src/record/video.ts#parseFfmpegVersion is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#parseTextTarget",
+      "detail": "functions src/record/video.ts#parseTextTarget is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#pngDimensions",
+      "detail": "functions src/record/video.ts#pngDimensions is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#refuseVideoWithoutLive",
+      "detail": "functions src/record/video.ts#refuseVideoWithoutLive is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#resolveEncoderPrograms",
+      "detail": "functions src/record/video.ts#resolveEncoderPrograms is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#resolveOnPath",
+      "detail": "functions src/record/video.ts#resolveOnPath is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#resolveVideoSettings",
+      "detail": "functions src/record/video.ts#resolveVideoSettings is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#runProcess",
+      "detail": "functions src/record/video.ts#runProcess is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#staleVideoFiles",
+      "detail": "functions src/record/video.ts#staleVideoFiles is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#videoFrameName",
+      "detail": "functions src/record/video.ts#videoFrameName is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#videoFramePattern",
+      "detail": "functions src/record/video.ts#videoFramePattern is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "src/record/video.ts#visibleChangePlan",
+      "detail": "functions src/record/video.ts#visibleChangePlan is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "tests/video.test.ts#captureOf",
+      "detail": "functions tests/video.test.ts#captureOf is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "tests/video.test.ts#capturedFrame",
+      "detail": "functions tests/video.test.ts#capturedFrame is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "tests/video.test.ts#harness",
+      "detail": "functions tests/video.test.ts#harness is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "tests/video.test.ts#matchingReport",
+      "detail": "functions tests/video.test.ts#matchingReport is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "tests/video.test.ts#pngHeader",
+      "detail": "functions tests/video.test.ts#pngHeader is new"
+    },
+    {
+      "kind": "added",
+      "domain": "functions",
+      "id": "tests/video.test.ts#refusal",
+      "detail": "functions tests/video.test.ts#refusal is new"
+    },
+    {
+      "kind": "added",
+      "domain": "docs",
+      "id": "PLAN.md",
+      "detail": "docs PLAN.md is new"
+    },
+    {
+      "kind": "added",
+      "domain": "docs",
+      "id": "research/browser-control.md",
+      "detail": "docs research/browser-control.md is new"
+    },
+    {
+      "kind": "added",
+      "domain": "docs",
+      "id": "research/craw-integration.md",
+      "detail": "docs research/craw-integration.md is new"
+    },
+    {
+      "kind": "added",
+      "domain": "docs",
+      "id": "research/extraction-and-video.md",
+      "detail": "docs research/extraction-and-video.md is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "detail": "tests tests/video.test.ts:test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.agent-path > validates the video settings in the executor before any browser is contacted",
+      "detail": "tests tests/video.test.ts:test.video.agent-path > validates the video settings in the executor before any browser is contacted is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "detail": "tests tests/video.test.ts:test.video.args > defaults the video settings and leaves --record frames usable without video is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.args > parses --live --video with explicit settings and keeps earlier record flags",
+      "detail": "tests tests/video.test.ts:test.video.args > parses --live --video with explicit settings and keeps earlier record flags is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "detail": "tests tests/video.test.ts:test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.args > rejects settings that could produce a video too short or too small to be worth watching",
+      "detail": "tests tests/video.test.ts:test.video.args > rejects settings that could produce a video too short or too small to be worth watching is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "detail": "tests tests/video.test.ts:test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "detail": "tests tests/video.test.ts:test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "detail": "tests tests/video.test.ts:test.video.doctor > reports ffmpeg as found with its version when it can be started is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "detail": "tests tests/video.test.ts:test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.encode > fails when ffmpeg reports failure",
+      "detail": "tests tests/video.test.ts:test.video.encode > fails when ffmpeg reports failure is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.encode > fails when ffprobe disagrees with the capture",
+      "detail": "tests tests/video.test.ts:test.video.encode > fails when ffprobe disagrees with the capture is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "detail": "tests tests/video.test.ts:test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "detail": "tests tests/video.test.ts:test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.ffmpeg-args > builds the documented ffprobe query",
+      "detail": "tests tests/video.test.ts:test.video.ffmpeg-args > builds the documented ffprobe query is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.ffmpeg-args > builds the documented libx264 command and nothing else",
+      "detail": "tests tests/video.test.ts:test.video.ffmpeg-args > builds the documented libx264 command and nothing else is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.ffprobe > accepts a frame rate written as an equivalent fraction",
+      "detail": "tests tests/video.test.ts:test.video.ffprobe > accepts a frame rate written as an equivalent fraction is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.ffprobe > accepts a report that matches what was captured",
+      "detail": "tests tests/video.test.ts:test.video.ffprobe > accepts a report that matches what was captured is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.ffprobe > fails loudly on every disagreement",
+      "detail": "tests tests/video.test.ts:test.video.ffprobe > fails loudly on every disagreement is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "detail": "tests tests/video.test.ts:test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.manifest > reads the ffmpeg version from its first output line",
+      "detail": "tests tests/video.test.ts:test.video.manifest > reads the ffmpeg version from its first output line is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "detail": "tests tests/video.test.ts:test.video.manifest > reads the resolution from the PNG header instead of guessing it is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "detail": "tests tests/video.test.ts:test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "detail": "tests tests/video.test.ts:test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.refusals > refuses a failed navigation, and accepts a successful one",
+      "detail": "tests tests/video.test.ts:test.video.refusals > refuses a failed navigation, and accepts a successful one is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.refusals > refuses when ffmpeg is missing, before any process is started",
+      "detail": "tests tests/video.test.ts:test.video.refusals > refuses when ffmpeg is missing, before any process is started is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded",
+      "detail": "tests tests/video.test.ts:test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.refusals > refuses when ffprobe is missing, before any process is started",
+      "detail": "tests tests/video.test.ts:test.video.refusals > refuses when ffprobe is missing, before any process is started is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "detail": "tests tests/video.test.ts:test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "detail": "tests tests/video.test.ts:test.video.visible-change > clicks the page's text control and gives it text when there is one is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "detail": "tests tests/video.test.ts:test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control is new"
+    },
+    {
+      "kind": "added",
+      "domain": "tests",
+      "id": "tests/video.test.ts:test.video.visible-change > reads the control's centre and rejects anything that is not a finite point",
+      "detail": "tests tests/video.test.ts:test.video.visible-change > reads the control's centre and rejects anything that is not a finite point is new"
+    }
+  ]
 }

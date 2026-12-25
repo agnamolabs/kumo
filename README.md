@@ -31,6 +31,8 @@ bun run kumo interact http://localhost:41737/ --ghost --seed demo
 bun run kumo interact http://localhost:41737/ --humanize --seed demo
 bun run kumo record http://localhost:41737/ --record frames
 bun run kumo record http://localhost:41737/ --record screencast
+# A real video needs a browser on a CDP endpoint and the external ffmpeg program.
+bun run kumo record http://localhost:41737/ --live --video --cdp http://127.0.0.1:9222
 bun run kumo replay storage/record/frame-manifest.json
 bun run kumo mcp --stdio
 ```
@@ -39,6 +41,17 @@ bun run kumo mcp --stdio
 (typing timing) are mutually exclusive and affect only input geometry/timing. `--seed` makes traces
 reproducible. Fixture mode injects a fixed clock (`2020-01-01T00:00:00.000Z`) so repeated runs are
 byte-identical; live runs are opt-in and may use the clock. There are no evasion claims.
+
+`kumo record <url> --live --video` writes a real H.264 MP4. Frames come from the page through CDP
+`Page.captureScreenshot`, the external `ffmpeg` program encodes them, and `ffprobe` must confirm the file
+against what was captured. The file is a **non-deterministic capture of one run**: its manifest and the
+command output say `"deterministic": false`, and another run records different frames. `ffmpeg` and
+`ffprobe` are external programs, not dependencies, so `dependencies` and `devDependencies` stay empty;
+`kumo doctor` reports whether ffmpeg was found and which version. `--fps`, `--duration` (at least 3000 ms and
+30 frames) and `--ffmpeg <path>` set the capture. The command exits non-zero instead of writing a video when
+navigation fails, when the first and last frames are identical, when a program is missing, or when `ffprobe`
+disagrees with the capture. `--video` needs `--live`; without `--live`, `kumo record` still writes the
+deterministic frame manifest, which is not a video.
 
 ## Surfaces
 
@@ -109,4 +122,4 @@ references and their licenses: Playwright (Apache-2.0, NOTICE), ghost-cursor (MI
 playwright-humanize (MIT), Crawlee (Apache-2.0), Scrapling (BSD-3-Clause), Craw (MIT), Scrapezy MCP
 server (MIT), MDN docs (CC). Firecrawl core (AGPL-3.0) and Remotion (custom two-tier license) were
 **not** copied; only documented behavior and data models were reimplemented. See `LICENSE` and the
-research notes under `../topos/extensions/kumo/research/`.
+research notes under `research/`.

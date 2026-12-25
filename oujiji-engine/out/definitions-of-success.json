@@ -17,18 +17,18 @@
       "line": 130
     },
     {
-      "id": "HANDOFF.md:214",
+      "id": "HANDOFF.md:223",
       "source": "doc",
       "statement": "never weakens an",
       "file": "HANDOFF.md",
-      "line": 214
+      "line": 223
     },
     {
-      "id": "HANDOFF.md:216",
+      "id": "HANDOFF.md:225",
       "source": "doc",
       "statement": "never in the default suite.",
       "file": "HANDOFF.md",
-      "line": 216
+      "line": 225
     },
     {
       "id": "HANDOFF.md:27",
@@ -101,32 +101,46 @@
       "line": 96
     },
     {
-      "id": "README.md:44",
+      "id": "PLAN.md:10",
       "source": "doc",
-      "statement": "never hidden between calls.",
-      "file": "README.md",
-      "line": 44
+      "statement": "never installed into Topos.",
+      "file": "PLAN.md",
+      "line": 10
     },
     {
-      "id": "README.md:79",
+      "id": "PLAN.md:140",
       "source": "doc",
-      "statement": "Never hand-edit a derived file: change `docs/` and run `bun run emit:write -- change.<approved-id>`.",
-      "file": "README.md",
-      "line": 79
+      "statement": "never used as a gate artifact.",
+      "file": "PLAN.md",
+      "line": 140
     },
     {
-      "id": "README.md:96",
+      "id": "README.md:114",
       "source": "doc",
       "statement": "never part of the default suite. Generated",
       "file": "README.md",
-      "line": 96
+      "line": 114
     },
     {
-      "id": "VERIFICATION.md:290",
+      "id": "README.md:62",
+      "source": "doc",
+      "statement": "never hidden between calls.",
+      "file": "README.md",
+      "line": 62
+    },
+    {
+      "id": "README.md:97",
+      "source": "doc",
+      "statement": "Never hand-edit a derived file: change `docs/` and run `bun run emit:write -- change.<approved-id>`.",
+      "file": "README.md",
+      "line": 97
+    },
+    {
+      "id": "VERIFICATION.md:292",
       "source": "doc",
       "statement": "do not prove output equals the hash printed there. Proof: `bun scripts/validate.ts`",
       "file": "VERIFICATION.md",
-      "line": 290
+      "line": 292
     },
     {
       "id": "contracts/browser-pool-extension-contract.md:1",
@@ -232,6 +246,97 @@
       "statement": "do not edit`; never hand-edit it.",
       "file": "oujiji-engine/README.md",
       "line": 64
+    },
+    {
+      "id": "research/browser-control.md:16",
+      "source": "doc",
+      "statement": "do not write browsing data to disk; popups belong to the parent context. Relevant controls: `storageState`, `addInitScript`, `setExtraHTTPHeaders`, `grantPermissions`, `setOffline`, `route`, `routeFromHAR`, `routeWebSocket`, `newCDPSession`",
+      "file": "research/browser-control.md",
+      "line": 16
+    },
+    {
+      "id": "research/browser-control.md:84",
+      "source": "doc",
+      "statement": "Do not add fingerprint spoofing, CAPTCHA solving, or other evasion claims; the research supports behavioral shaping, not anonymity guarantees.",
+      "file": "research/browser-control.md",
+      "line": 84
+    },
+    {
+      "id": "research/browser-control.md:93",
+      "source": "doc",
+      "statement": "never wall-clock entropy.",
+      "file": "research/browser-control.md",
+      "line": 93
+    },
+    {
+      "id": "research/craw-integration.md:223",
+      "source": "doc",
+      "statement": "Do not rely on a bare `export function manifest()` — that fallback registers craw's base `scrape`, not Kumo's logic.",
+      "file": "research/craw-integration.md",
+      "line": 223
+    },
+    {
+      "id": "research/craw-integration.md:236",
+      "source": "doc",
+      "statement": "never silently upgraded.",
+      "file": "research/craw-integration.md",
+      "line": 236
+    },
+    {
+      "id": "research/craw-integration.md:243",
+      "source": "doc",
+      "statement": "do not implement silent fallback that craw itself deliberately avoids.",
+      "file": "research/craw-integration.md",
+      "line": 243
+    },
+    {
+      "id": "research/extraction-and-video.md:10",
+      "source": "doc",
+      "statement": "do not use contributor names to endorse derived work without permission; keep the upstream Parsel BSD attribution for adapted translator code. |",
+      "file": "research/extraction-and-video.md",
+      "line": 10
+    },
+    {
+      "id": "research/extraction-and-video.md:11",
+      "source": "doc",
+      "statement": "do not assume reuse rights for it. | Keep the MIT copyright and permission notice if MCP code is adapted. Do not describe the hosted extraction service as MIT-licensed. |",
+      "file": "research/extraction-and-video.md",
+      "line": 11
+    },
+    {
+      "id": "research/extraction-and-video.md:13",
+      "source": "doc",
+      "statement": "Do not vendor code until the upstream LICENSE is read. | If code is ever adapted, retain the MIT notice; treat the manifest declaration as provisional until the upstream license is verified. |",
+      "file": "research/extraction-and-video.md",
+      "line": 13
+    },
+    {
+      "id": "research/extraction-and-video.md:31",
+      "source": "doc",
+      "statement": "Do not reuse Remotion code because of its custom license.",
+      "file": "research/extraction-and-video.md",
+      "line": 31
+    },
+    {
+      "id": "research/extraction-and-video.md:32",
+      "source": "doc",
+      "statement": "never label a screencast as deterministic output.",
+      "file": "research/extraction-and-video.md",
+      "line": 32
+    },
+    {
+      "id": "research/extraction-and-video.md:48",
+      "source": "doc",
+      "statement": "do not vendor Firecrawl's AGPL server code or Remotion's custom-licensed code. If Apache-2.0 Crawlee, BSD-3-Clause Scrapling, or MIT Craw code is ever adapted, carry the license text, notices, and change markers required by that license.",
+      "file": "research/extraction-and-video.md",
+      "line": 48
+    },
+    {
+      "id": "research/extraction-and-video.md:8",
+      "source": "doc",
+      "statement": "Do not copy self-hosted server code into Kumo. MIT-licensed SDK code may be adapted under its notice terms. | Preserve copyright and license notices. If AGPL code is adapted and offered over a network, the AGPL source-availability obligatio",
+      "file": "research/extraction-and-video.md",
+      "line": 8
     },
     {
       "id": "test:oujiji-engine/src/emit-docs.test.ts:42",
@@ -472,81 +577,81 @@
       "line": 66
     },
     {
-      "id": "test:tests/core.test.ts:103",
+      "id": "test:tests/core.test.ts:109",
       "source": "test",
       "statement": "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
       "file": "tests/core.test.ts",
-      "line": 103
+      "line": 109
     },
     {
-      "id": "test:tests/core.test.ts:116",
+      "id": "test:tests/core.test.ts:122",
       "source": "test",
       "statement": "test.core.page > enforces strict actionability semantics",
       "file": "tests/core.test.ts",
-      "line": 116
+      "line": 122
     },
     {
-      "id": "test:tests/core.test.ts:123",
+      "id": "test:tests/core.test.ts:129",
       "source": "test",
       "statement": "test.core.page > re-resolves strict locators and dispatches CDP input",
       "file": "tests/core.test.ts",
-      "line": 123
+      "line": 129
     },
     {
-      "id": "test:tests/core.test.ts:150",
+      "id": "test:tests/core.test.ts:156",
       "source": "test",
       "statement": "test.core.output > writes Craw-compatible deterministic artifacts with caps",
       "file": "tests/core.test.ts",
-      "line": 150
+      "line": 156
     },
     {
-      "id": "test:tests/core.test.ts:33",
+      "id": "test:tests/core.test.ts:34",
       "source": "test",
       "statement": "test.core.hash > matches known SHA-256 vectors without node:crypto",
       "file": "tests/core.test.ts",
-      "line": 33
+      "line": 34
     },
     {
-      "id": "test:tests/core.test.ts:38",
+      "id": "test:tests/core.test.ts:39",
       "source": "test",
       "statement": "test.core.hash > canonicalizes URLs for stable page ids",
       "file": "tests/core.test.ts",
-      "line": 38
+      "line": 39
     },
     {
-      "id": "test:tests/core.test.ts:45",
+      "id": "test:tests/core.test.ts:46",
       "source": "test",
       "statement": "test.core.fixture > maps the fixed local origin to fixture files",
       "file": "tests/core.test.ts",
-      "line": 45
+      "line": 46
     },
     {
-      "id": "test:tests/core.test.ts:54",
+      "id": "test:tests/core.test.ts:55",
       "source": "test",
       "statement": "test.core.fixture > rejects external origins and traversal",
       "file": "tests/core.test.ts",
-      "line": 54
+      "line": 55
     },
     {
-      "id": "test:tests/core.test.ts:63",
+      "id": "test:tests/core.test.ts:67",
       "source": "test",
       "statement": "test.core.doctor > reports missing browser without failing when a fixture is present",
       "file": "tests/core.test.ts",
-      "line": 63
+      "line": 67
     },
     {
-      "id": "test:tests/core.test.ts:75",
+      "id": "test:tests/core.test.ts:80",
       "source": "test",
       "statement": "test.core.doctor > fails when a runtime dependency is declared",
       "file": "tests/core.test.ts",
-      "line": 75
+      "line": 80
     },
     {
-      "id": "test:tests/core.test.ts:87",
+      "id": "test:tests/core.test.ts:93",
       "source": "test",
       "statement": "test.core.queue > deduplicates canonically and orders by depth then url",
       "file": "tests/core.test.ts",
-      "line": 87
+      "line": 93
     },
     {
       "id": "test:tests/craw-plugin.test.ts:22",
@@ -913,53 +1018,53 @@
       "line": 94
     },
     {
-      "id": "test:tests/surfaces.test.ts:13",
+      "id": "test:tests/surfaces.test.ts:14",
       "source": "test",
       "statement": "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
       "file": "tests/surfaces.test.ts",
-      "line": 13
+      "line": 14
     },
     {
-      "id": "test:tests/surfaces.test.ts:20",
+      "id": "test:tests/surfaces.test.ts:21",
       "source": "test",
       "statement": "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
       "file": "tests/surfaces.test.ts",
-      "line": 20
+      "line": 21
     },
     {
-      "id": "test:tests/surfaces.test.ts:26",
+      "id": "test:tests/surfaces.test.ts:27",
       "source": "test",
       "statement": "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
       "file": "tests/surfaces.test.ts",
-      "line": 26
+      "line": 27
     },
     {
-      "id": "test:tests/surfaces.test.ts:37",
+      "id": "test:tests/surfaces.test.ts:38",
       "source": "test",
       "statement": "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
       "file": "tests/surfaces.test.ts",
-      "line": 37
+      "line": 38
     },
     {
-      "id": "test:tests/surfaces.test.ts:58",
+      "id": "test:tests/surfaces.test.ts:59",
       "source": "test",
       "statement": "test.surfaces.mcp > reports unknown tools without throwing",
       "file": "tests/surfaces.test.ts",
-      "line": 58
+      "line": 59
     },
     {
-      "id": "test:tests/surfaces.test.ts:67",
+      "id": "test:tests/surfaces.test.ts:68",
       "source": "test",
       "statement": "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
       "file": "tests/surfaces.test.ts",
-      "line": 67
+      "line": 68
     },
     {
-      "id": "test:tests/surfaces.test.ts:75",
+      "id": "test:tests/surfaces.test.ts:77",
       "source": "test",
       "statement": "test.surfaces.cli > returns a usage error for an unknown command",
       "file": "tests/surfaces.test.ts",
-      "line": 75
+      "line": 77
     },
     {
       "id": "test:tests/validate.test.ts:15",
@@ -981,10 +1086,234 @@
       "statement": "test.validate.gates > reproduces the success block with no failures",
       "file": "tests/validate.test.ts",
       "line": 5
+    },
+    {
+      "id": "test:tests/video.test.ts:112",
+      "source": "test",
+      "statement": "test.video.manifest > says deterministic:false and states the file is a capture of one run, with measured settings",
+      "file": "tests/video.test.ts",
+      "line": 112
+    },
+    {
+      "id": "test:tests/video.test.ts:135",
+      "source": "test",
+      "statement": "test.video.manifest > is a pure function: the same input gives the same bytes and no clock is read",
+      "file": "tests/video.test.ts",
+      "line": 135
+    },
+    {
+      "id": "test:tests/video.test.ts:153",
+      "source": "test",
+      "statement": "test.video.manifest > reads the resolution from the PNG header instead of guessing it",
+      "file": "tests/video.test.ts",
+      "line": 153
+    },
+    {
+      "id": "test:tests/video.test.ts:158",
+      "source": "test",
+      "statement": "test.video.manifest > reads the ffmpeg version from its first output line",
+      "file": "tests/video.test.ts",
+      "line": 158
+    },
+    {
+      "id": "test:tests/video.test.ts:165",
+      "source": "test",
+      "statement": "test.video.visible-change > clicks the page's text control and gives it text when there is one",
+      "file": "tests/video.test.ts",
+      "line": 165
+    },
+    {
+      "id": "test:tests/video.test.ts:175",
+      "source": "test",
+      "statement": "test.video.visible-change > falls back to mouse-wheel scrolling at the viewport centre for a page without a text control",
+      "file": "tests/video.test.ts",
+      "line": 175
+    },
+    {
+      "id": "test:tests/video.test.ts:182",
+      "source": "test",
+      "statement": "test.video.visible-change > reads the control's centre and rejects anything that is not a finite point",
+      "file": "tests/video.test.ts",
+      "line": 182
+    },
+    {
+      "id": "test:tests/video.test.ts:193",
+      "source": "test",
+      "statement": "test.video.doctor > reports ffmpeg as found with its version when it can be started",
+      "file": "tests/video.test.ts",
+      "line": 193
+    },
+    {
+      "id": "test:tests/video.test.ts:201",
+      "source": "test",
+      "statement": "test.video.doctor > reports ffmpeg as missing, without failing, when it is nowhere to be found",
+      "file": "tests/video.test.ts",
+      "line": 201
+    },
+    {
+      "id": "test:tests/video.test.ts:211",
+      "source": "test",
+      "statement": "test.video.ffmpeg-args > builds the documented libx264 command and nothing else",
+      "file": "tests/video.test.ts",
+      "line": 211
+    },
+    {
+      "id": "test:tests/video.test.ts:222",
+      "source": "test",
+      "statement": "test.video.ffmpeg-args > builds the documented ffprobe query",
+      "file": "tests/video.test.ts",
+      "line": 222
+    },
+    {
+      "id": "test:tests/video.test.ts:234",
+      "source": "test",
+      "statement": "test.video.ffprobe > accepts a report that matches what was captured",
+      "file": "tests/video.test.ts",
+      "line": 234
+    },
+    {
+      "id": "test:tests/video.test.ts:239",
+      "source": "test",
+      "statement": "test.video.ffprobe > fails loudly on every disagreement",
+      "file": "tests/video.test.ts",
+      "line": 239
+    },
+    {
+      "id": "test:tests/video.test.ts:258",
+      "source": "test",
+      "statement": "test.video.ffprobe > accepts a frame rate written as an equivalent fraction",
+      "file": "tests/video.test.ts",
+      "line": 258
+    },
+    {
+      "id": "test:tests/video.test.ts:283",
+      "source": "test",
+      "statement": "test.video.encode > runs the documented ffmpeg and ffprobe commands through the injected runner",
+      "file": "tests/video.test.ts",
+      "line": 283
+    },
+    {
+      "id": "test:tests/video.test.ts:299",
+      "source": "test",
+      "statement": "test.video.encode > fails when ffmpeg reports failure",
+      "file": "tests/video.test.ts",
+      "line": 299
+    },
+    {
+      "id": "test:tests/video.test.ts:311",
+      "source": "test",
+      "statement": "test.video.encode > fails when the injected encoder does nothing and ffprobe cannot describe a video",
+      "file": "tests/video.test.ts",
+      "line": 311
+    },
+    {
+      "id": "test:tests/video.test.ts:322",
+      "source": "test",
+      "statement": "test.video.encode > fails when ffprobe disagrees with the capture",
+      "file": "tests/video.test.ts",
+      "line": 322
+    },
+    {
+      "id": "test:tests/video.test.ts:375",
+      "source": "test",
+      "statement": "test.video.refusals > refuses a failed navigation, and accepts a successful one",
+      "file": "tests/video.test.ts",
+      "line": 375
+    },
+    {
+      "id": "test:tests/video.test.ts:382",
+      "source": "test",
+      "statement": "test.video.refusals > refuses a capture whose first and last frames are identical, before ffmpeg is started",
+      "file": "tests/video.test.ts",
+      "line": 382
+    },
+    {
+      "id": "test:tests/video.test.ts:396",
+      "source": "test",
+      "statement": "test.video.refusals > refuses when ffmpeg is missing, before any process is started",
+      "file": "tests/video.test.ts",
+      "line": 396
+    },
+    {
+      "id": "test:tests/video.test.ts:402",
+      "source": "test",
+      "statement": "test.video.refusals > refuses when ffprobe is missing, before any process is started",
+      "file": "tests/video.test.ts",
+      "line": 402
+    },
+    {
+      "id": "test:tests/video.test.ts:408",
+      "source": "test",
+      "statement": "test.video.refusals > refuses when ffprobe fails after ffmpeg succeeded",
+      "file": "tests/video.test.ts",
+      "line": 408
+    },
+    {
+      "id": "test:tests/video.test.ts:420",
+      "source": "test",
+      "statement": "test.video.agent-path > refuses video without live in the agent and MCP executor, not only in the command-line parser",
+      "file": "tests/video.test.ts",
+      "line": 420
+    },
+    {
+      "id": "test:tests/video.test.ts:426",
+      "source": "test",
+      "statement": "test.video.agent-path > validates the video settings in the executor before any browser is contacted",
+      "file": "tests/video.test.ts",
+      "line": 426
+    },
+    {
+      "id": "test:tests/video.test.ts:434",
+      "source": "test",
+      "statement": "test.video.stale-output > clears an older video and its manifest before a new capture, so an unverified file never sits beside a verified manifest",
+      "file": "tests/video.test.ts",
+      "line": 434
+    },
+    {
+      "id": "test:tests/video.test.ts:56",
+      "source": "test",
+      "statement": "test.video.args > parses --live --video with explicit settings and keeps earlier record flags",
+      "file": "tests/video.test.ts",
+      "line": 56
+    },
+    {
+      "id": "test:tests/video.test.ts:67",
+      "source": "test",
+      "statement": "test.video.args > defaults the video settings and leaves --record frames usable without video",
+      "file": "tests/video.test.ts",
+      "line": 67
+    },
+    {
+      "id": "test:tests/video.test.ts:77",
+      "source": "test",
+      "statement": "test.video.args > refuses --video without --live and with --all, so nothing labelled video skips real capture",
+      "file": "tests/video.test.ts",
+      "line": 77
+    },
+    {
+      "id": "test:tests/video.test.ts:82",
+      "source": "test",
+      "statement": "test.video.args > rejects settings that could produce a video too short or too small to be worth watching",
+      "file": "tests/video.test.ts",
+      "line": 82
+    },
+    {
+      "id": "test:tests/video.test.ts:89",
+      "source": "test",
+      "statement": "test.video.args > resolveVideoSettings enforces the watchable minimum: 30 frames in 3 seconds",
+      "file": "tests/video.test.ts",
+      "line": 89
+    },
+    {
+      "id": "test:tests/video.test.ts:95",
+      "source": "test",
+      "statement": "test.video.args > resolves ffmpeg from an explicit path before PATH, with and without a Windows extension",
+      "file": "tests/video.test.ts",
+      "line": 95
     }
   ],
   "counts": {
-    "docs": 33,
-    "tests": 107
+    "docs": 48,
+    "tests": 139
   }
 }

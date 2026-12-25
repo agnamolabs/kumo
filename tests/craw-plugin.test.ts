@@ -55,6 +55,11 @@ describe("test.craw-plugin.records", () => {
     expect(ran.toolIds).toEqual(["doctor", "scrape", "crawl", "interact", "record", "replay", "mcp"]);
     const lines = await plugin.doctor({
       browserProbe: async (endpoint: string) => ({ available: false, endpoint, detail: "no browser (test probe)" }),
+      // Injected: no default test may start a real ffmpeg.
+      searchPath: () => "",
+      ffmpegProbe: async () => {
+        throw new Error("a default test tried to start a real ffmpeg");
+      },
     });
     expect(lines.find((line) => line.check === "browser")?.status).toBe("missing");
     expect(lines.some((line) => line.status === "fail")).toBe(false);

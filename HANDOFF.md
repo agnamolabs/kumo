@@ -157,11 +157,18 @@ bun run kumo scrape <url> [--fixture <dir>] [--schema <file>]
 bun run kumo crawl <url> [--fixture <dir>] [--headless] [--depth <n>] [--delay <ms>]
 bun run kumo interact <url> [--ghost | --humanize] [--seed <value>] [--headless]
 bun run kumo record <url> [--record frames | screencast] [--headless]
+bun run kumo record <url> --live --video [--fps <n>] [--duration <ms>] [--ffmpeg <path>] [--cdp <endpoint>]
 bun run kumo replay <manifest>
 bun run kumo mcp [--stdio]
 ```
 
 CLI command ids, agent tool ids and MCP tool ids must match exactly. `--headed` opts out of headless.
+`--live --video` writes a real H.264 MP4 from CDP page frames. It is a non-deterministic capture of one run
+(`"deterministic": false` in its manifest and output), encoded by the external `ffmpeg` program, which is
+not a dependency: `dependencies` and `devDependencies` stay empty. The command exits non-zero instead of a
+video when navigation fails, the first and last frames are identical, ffmpeg or ffprobe is missing, or
+`ffprobe` disagrees with the capture. `--video` requires `--live` on the command line and in the agent
+executor. `src/record/video.ts` holds the pure parts; `tests/video.test.ts` covers them without a real process.
 
 ## Implementation phases (execute in order; gate each)
 
@@ -188,6 +195,8 @@ Assertions:
 - `kumo scrape --fixture <site>` returns JSON-LD/schema records; two runs byte-identical.
 - `kumo crawl --fixture <site> --headless` writes Craw-compatible `stream.jsonl` and `CONTEXT.json`.
 - `kumo record --record frames` and `--record screencast` each produce replayable artifacts.
+- `kumo record --live --video` writes an MP4 that `ffprobe` confirms against the capture. It is a
+  non-deterministic capture of one run and needs the external `ffmpeg` program, which is not a dependency.
 - `kumo interact --ghost` and `--humanize` each produce a bounded movement trace.
 - `kumo mcp` exposes the agent tool ids; a deterministic test calls one successfully.
 - The craw adapter's `manifest()` validates by loading through `../craw`.

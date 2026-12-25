@@ -1,4 +1,5 @@
 import { describe, expect, it } from "bun:test";
+import { tmpdir } from "node:os";
 import { CdpClient, type CdpTransport } from "../src/core/browser.ts";
 import { runDoctor, doctorExitCode, formatDoctor } from "../src/core/doctor.ts";
 import { createFixtureFetch, FIXTURE_ORIGIN, fixtureUrl } from "../src/core/fixture.ts";
@@ -60,10 +61,14 @@ describe("test.core.fixture", () => {
 });
 
 describe("test.core.doctor", () => {
+  // Nothing in a default test may start a real program: ffmpeg is not looked up and any attempt to probe it fails the test.
+  const noRealFfmpeg = { searchPath: () => "", ffmpegProbe: async (): Promise<string> => { throw new Error("a default test tried to start a real ffmpeg"); } };
+
   it("reports missing browser without failing when a fixture is present", async () => {
     const lines = await runDoctor({
       fixtureDir: "tests/fixtures/site",
       browserProbe: async (endpoint) => ({ available: false, endpoint, detail: "no browser (fixture probe)" }),
+      ...noRealFfmpeg,
     });
     expect(lines.find((line) => line.check === "browser")?.status).toBe("missing");
     expect(lines.find((line) => line.check === "fixture")?.status).toBe("pass");
@@ -73,11 +78,12 @@ describe("test.core.doctor", () => {
   });
 
   it("fails when a runtime dependency is declared", async () => {
-    const root = "C:/Users/gabri/AppData/Local/Temp/opencode/kumo-bad-package";
+    const root = `${tmpdir()}/opencode/kumo-bad-package`;
     await Bun.write(`${root}/package.json`, JSON.stringify({ dependencies: { playwright: "1.0.0" } }));
     const lines = await runDoctor({
-      rootDir: "C:/Users/gabri/AppData/Local/Temp/opencode/kumo-bad-package",
+      rootDir: root,
       browserProbe: async (endpoint) => ({ available: true, endpoint, detail: "stub" }),
+      ...noRealFfmpeg,
     });
     expect(lines.find((line) => line.check === "package")?.status).toBe("fail");
   });
@@ -148,7 +154,7 @@ describe("test.core.page", () => {
 
 describe("test.core.output", () => {
   it("writes Craw-compatible deterministic artifacts with caps", async () => {
-    const root = "C:/Users/gabri/AppData/Local/Temp/opencode/kumo-dataset-probe";
+    const root = `${tmpdir()}/opencode/kumo-dataset-probe`;
     const records = Array.from({ length: 25 }, (_, i) => record(`${FIXTURE_ORIGIN}p${i}.html`, "x".repeat(600)));
     const paths = await writeDataset({ outDir: root, records, now: "2020-01-01T00:00:00.000Z", taskId: "kumo:scrape" });
     const jsonl = await Bun.file(`${root}/${paths.jsonl}`).text();

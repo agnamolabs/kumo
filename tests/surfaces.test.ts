@@ -1,4 +1,5 @@
 import { describe, expect, it } from "bun:test";
+import { tmpdir } from "node:os";
 import { AGENT_TOOL_IDS, TOOL_DESCRIPTORS, createToolRegistry } from "../src/agent/tools.ts";
 import { createExecutors, dispatch, executeCli, FIXTURE_NOW } from "../src/cli/index.ts";
 import { parseCliArgs } from "../src/cli/parse.ts";
@@ -65,9 +66,10 @@ describe("test.surfaces.mcp", () => {
 
 describe("test.surfaces.cli", () => {
   it("runs doctor and scrape through the CLI dispatcher", async () => {
-    const doctor = await dispatch({ command: "doctor", fixture, headless: true });
+    // Injected: no default test may start a real ffmpeg.
+    const doctor = await dispatch({ command: "doctor", fixture, headless: true }, { searchPath: () => "", ffmpegProbe: async () => { throw new Error("a default test tried to start a real ffmpeg"); } });
     expect(doctor.exitCode).toBe(0);
-    const scrape = await dispatch({ command: "scrape", url, fixture, headless: true, out: "C:/Users/gabri/AppData/Local/Temp/opencode/kumo-cli-scrape" });
+    const scrape = await dispatch({ command: "scrape", url, fixture, headless: true, out: `${tmpdir()}/opencode/kumo-cli-scrape` });
     expect(JSON.stringify(scrape.output)).toContain("Kumo Test Widget");
     expect((scrape.output as { records: Array<{ retrievedAt: string }> }).records[0]?.retrievedAt).toBe(FIXTURE_NOW);
   });
