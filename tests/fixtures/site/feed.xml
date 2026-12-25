@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>Kumo Fixture Feed</title>
+  <link>http://localhost:41737/</link>
+  <description>Deterministic RSS fixture.</description>
+  <item>
+    <title>Feed Entry: Widget Update</title>
+    <link>http://localhost:41737/article.html</link>
+    <description>A feed-only summary of the Kumo widget update.</description>
+  </item>
+</channel></rss>

@@ -1,0 +1,26 @@
+{
+  "id": "change.kumo.p6.verify.1",
+  "title": "Run the full gate suite and hand verbatim evidence to an independent reviewer",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "release-critic",
+  "files": ["VERIFICATION.md"],
+  "skills": ["deterministic-tests", "definition-of-success"],
+  "contracts": ["browser-pool-extension-contract", "definition-of-success-contract"],
+  "tests": ["test.verify.full-gates", "test.verify.no-authority-edits"],
+  "success": {
+    "assertions": [
+      "bun run check and bun run test:validate are green",
+      "npm pack --dry-run lists only intended files with zero dependencies",
+      "No file under ../topos or ../craw was modified",
+      "Verbatim gate output is recorded for the independent reviewer"
+    ],
+    "evidence": [
+      "bun run check",
+      "bun run test:validate",
+      "bun run doctor --fixture tests/fixtures/site",
+      "npm pack --dry-run",
+      "cd ../topos && bun run validate"
+    ]
+  }
+}

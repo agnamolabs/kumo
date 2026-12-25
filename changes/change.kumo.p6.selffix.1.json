@@ -1,0 +1,22 @@
+{
+  "id": "change.kumo.p6.selffix.1",
+  "title": "Pin golden hashes in the mutation-trap validator (critic W2)",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "orchestrator",
+  "supersedes_finding": "VERIFICATION.md critic iteration 1 W2 (medium warning, ai_bias_flags: optimistic_assessment/self_approval_bias)",
+  "files": ["scripts/validate.ts", "VERIFICATION.md"],
+  "skills": ["definition-of-success", "deterministic-tests"],
+  "contracts": ["browser-pool-extension-contract", "test-contract"],
+  "tests": ["test.validate.gates", "test.validate.mutation-trap"],
+  "success": {
+    "assertions": [
+      "scripts/validate.ts compares each capability digest against a pinned GOLDEN_HASHES constant rather than a value derived from the run under test",
+      "Normal validation prints six [pass] mutation.* lines that prove output matches the pinned golden baselines",
+      "--mutation-trap <capability> compares against <golden>-mutated, exits 1 and names the capability",
+      "bun run check stays green with 73 tests and 29 validator checks",
+      "No authority file under ../topos or ../craw is edited"
+    ],
+    "evidence": ["bun run check", "bun scripts/validate.ts --mutation-trap scrape", "fresh critic acceptance iteration 2"]
+  }
+}

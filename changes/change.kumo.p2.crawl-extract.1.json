@@ -1,0 +1,36 @@
+{
+  "id": "change.kumo.p2.crawl-extract.1",
+  "title": "Implement deterministic crawl frontier and ordered extraction chain",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "orchestrator",
+  "files": [
+    "src/crawl/frontier.ts",
+    "src/crawl/robots.ts",
+    "src/crawl/discovery.ts",
+    "src/crawl/engine.ts",
+    "src/crawl/index.ts",
+    "src/extract/html.ts",
+    "src/extract/chain.ts",
+    "src/extract/schema.ts",
+    "src/extract/markdown.ts",
+    "src/extract/adaptive.ts",
+    "src/extract/index.ts",
+    "tests/crawl.test.ts",
+    "tests/extract.test.ts"
+  ],
+  "skills": ["deterministic-tests", "contract-first-feature"],
+  "contracts": ["browser-pool-extension-contract", "test-contract"],
+  "tests": ["test.extract.chain", "test.extract.schema", "test.extract.markdown", "test.crawl.frontier", "test.crawl.robots", "test.crawl.determinism"],
+  "success": {
+    "assertions": [
+      "Extraction precedence is JSON-LD, microdata, RDFa, embedded JSON, RSS, DOM heuristic, with provenance recorded",
+      "Schema validation reports missing and wrong-typed fields without a model call",
+      "Main-content markdown preserves headings, lists, tables, code, links and images",
+      "Frontier deduplicates canonically, enforces depth and robots, and orders URLs deterministically",
+      "Two fixture crawls over the same site produce byte-identical records",
+      "Retries honor Retry-After through the injected virtual clock"
+    ],
+    "evidence": ["bun test tests/extract.test.ts", "bun test tests/crawl.test.ts", "bun run typecheck"]
+  }
+}

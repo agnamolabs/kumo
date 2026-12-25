@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "project": "kumo",
+  "notice": "Kumo authoring source — edit here, then run the Oujiji emitter",
+  "surfaces": {
+    "cli": {
+      "label": "Command line",
+      "capabilities": ["doctor", "scrape", "crawl", "interact", "record", "replay", "mcp"],
+      "permissions": ["local-fs", "fixture-fetch"]
+    },
+    "agent": {
+      "label": "Agent tool registry",
+      "capabilities": ["tool-descriptors", "stable-ids"],
+      "permissions": ["in-process"]
+    },
+    "mcp": {
+      "label": "MCP server",
+      "capabilities": ["tools-list", "tools-call", "resources-list", "resources-read"],
+      "permissions": ["stdio"]
+    },
+    "craw-plugin": {
+      "label": "Craw plugin adapter",
+      "capabilities": ["manifest", "scrape", "doctor", "run"],
+      "permissions": ["public-page"]
+    },
+    "storage": {
+      "label": "Craw-compatible artifacts",
+      "capabilities": ["stream-jsonl", "key-value-store"],
+      "permissions": ["local-fs"]
+    }
+  },
+  "nodes": {
+    "browser.cdp": {
+      "label": "CDP transport",
+      "capabilities": ["websocket", "dispatch"],
+      "permissions": []
+    },
+    "browser.page": {
+      "label": "Page session",
+      "capabilities": ["locators", "actionability"],
+      "permissions": []
+    },
+    "crawl.frontier": {
+      "label": "Crawl frontier",
+      "capabilities": ["dedupe", "robots", "depth", "delay", "retry"],
+      "permissions": []
+    },
+    "extract.chain": {
+      "label": "Extractor chain",
+      "capabilities": ["jsonld", "microdata", "rdfa", "embedded", "rss", "dom"],
+      "permissions": []
+    },
+    "human.ghost": {
+      "label": "Ghost movement profile",
+      "capabilities": ["bezier", "fitts", "overshoot"],
+      "permissions": []
+    },
+    "human.humanize": {
+      "label": "Humanize typing profile",
+      "capabilities": ["jitter", "typo", "space-pause"],
+      "permissions": []
+    },
+    "record.frames": {
+      "label": "Frame manifest recorder",
+      "capabilities": ["pure-render", "replay"],
+      "permissions": []
+    },
+    "record.screencast": {
+      "label": "Native screencast recorder",
+      "capabilities": ["display-media", "media-recorder"],
+      "permissions": []
+    },
+    "session.replay": {
+      "label": "Session replay",
+      "capabilities": ["manifest", "deterministic-frames"],
+      "permissions": []
+    }
+  },
+  "tools": {
+    "doctor": {
+      "label": "Doctor",
+      "capabilities": ["environment-probe"],
+      "permissions": []
+    },
+    "scrape": {
+      "label": "Scrape",
+      "capabilities": ["single-page-extraction"],
+      "permissions": []
+    },
+    "crawl": {
+      "label": "Crawl",
+      "capabilities": ["multi-page-crawl"],
+      "permissions": []
+    },
+    "interact": {
+      "label": "Interact",
+      "capabilities": ["human-like-input"],
+      "permissions": []
+    },
+    "record": {
+      "label": "Record",
+      "capabilities": ["frames", "screencast"],
+      "permissions": []
+    },
+    "replay": {
+      "label": "Replay",
+      "capabilities": ["deterministic-playback"],
+      "permissions": []
+    },
+    "mcp": {
+      "label": "MCP",
+      "capabilities": ["stdio-server"],
+      "permissions": []
+    }
+  },
+  "commands": {
+    "doctor": {
+      "label": "Run doctor",
+      "capabilities": ["fixture-probe"],
+      "permissions": []
+    },
+    "scrape": {
+      "label": "Scrape one URL",
+      "capabilities": ["schema", "fixture"],
+      "permissions": []
+    },
+    "crawl": {
+      "label": "Crawl a site",
+      "capabilities": ["depth", "delay", "headless"],
+      "permissions": []
+    },
+    "interact": {
+      "label": "Interact with a page",
+      "capabilities": ["ghost", "humanize", "seed"],
+      "permissions": []
+    },
+    "record": {
+      "label": "Record a session",
+      "capabilities": ["frames", "screencast"],
+      "permissions": []
+    },
+    "replay": {
+      "label": "Replay a manifest",
+      "capabilities": ["frame-render"],
+      "permissions": []
+    },
+    "mcp": {
+      "label": "Start the MCP server",
+      "capabilities": ["stdio"],
+      "permissions": []
+    }
+  }
+}

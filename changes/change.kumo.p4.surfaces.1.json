@@ -1,0 +1,36 @@
+{
+  "id": "change.kumo.p4.surfaces.1",
+  "title": "Wire CLI, agent descriptors, MCP and the standalone Craw adapter",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "orchestrator",
+  "files": [
+    "src/agent/tools.ts",
+    "src/agent/index.ts",
+    "src/mcp/server.ts",
+    "src/mcp/index.ts",
+    "src/cli/parse.ts",
+    "src/cli/index.ts",
+    "bin/kumo.ts",
+    "src/craw-plugin/plugin.ts",
+    "src/craw-plugin/index.ts",
+    "plugins/kumo.ts",
+    "src/index.ts",
+    "tests/surfaces.test.ts",
+    "tests/craw-plugin.test.ts",
+    "scripts/craw-validate.ts"
+  ],
+  "skills": ["contract-first-feature", "deterministic-tests"],
+  "contracts": ["browser-pool-extension-contract", "agent-interface-contract", "test-contract"],
+  "tests": ["test.surfaces.shared-ids", "test.surfaces.mcp", "test.craw-plugin.manifest", "test.craw-plugin.discovery"],
+  "success": {
+    "assertions": [
+      "CLI command ids, agent tool ids and MCP tool ids are exactly the same set",
+      "A deterministic test calls one MCP tool successfully through an in-memory transport",
+      "The Craw adapter exports a default plugin object carrying manifest/scrape/run/doctor hooks",
+      "Craw's real loadPlugin/discoverPlugins accepts the adapter through package.json craw.plugins and ./plugins/",
+      "No src file imports @agnamo/craw, ../craw or ../topos"
+    ],
+    "evidence": ["bun test tests/surfaces.test.ts", "bun run craw:validate", "bun run typecheck"]
+  }
+}

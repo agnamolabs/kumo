@@ -1,0 +1,23 @@
+{
+  "docs": [
+    "README.md",
+    "HANDOFF.md",
+    "VERIFICATION.md",
+    "docs/README.md",
+    "docs/PLAN.md",
+    "docs/objective.md",
+    "docs/questions.md",
+    "docs/issues.md",
+    "docs/todo.md",
+    "docs/changelog.csv"
+  ],
+  "spine": [
+    "spine/spine.json",
+    "spine/spine.yaml",
+    "docs/registry.kumo.json"
+  ],
+  "registry": "docs/registry.kumo.json",
+  "surfaces": ["cli", "agent", "mcp", "craw-plugin"],
+  "commands": ["doctor", "scrape", "crawl", "interact", "record", "replay", "mcp"],
+  "minTests": 20
+}

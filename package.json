@@ -1,0 +1,78 @@
+{
+  "name": "@agnamo/kumo",
+  "version": "0.1.0",
+  "description": "Zero-runtime-dependency browser and UI testing pool: crawl, scrape, human-like interaction, headless runs and deterministic session replay.",
+  "type": "module",
+  "license": "MIT",
+  "author": "LuxDev",
+  "homepage": "https://github.com/agnamolabs/kumo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agnamolabs/kumo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/agnamolabs/kumo/issues"
+  },
+  "keywords": [
+    "kumo",
+    "browser-testing",
+    "ui-testing",
+    "crawler",
+    "scraper",
+    "headless",
+    "mcp",
+    "bun",
+    "zero-dependencies",
+    "session-replay"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "kumo": "bin/kumo.ts"
+  },
+  "files": [
+    "bin",
+    "src",
+    "plugins",
+    "contracts",
+    "LICENSE",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./core": "./src/core/index.ts",
+    "./crawl": "./src/crawl/index.ts",
+    "./extract": "./src/extract/index.ts",
+    "./human": "./src/human/index.ts",
+    "./record": "./src/record/index.ts",
+    "./agent": "./src/agent/index.ts",
+    "./mcp": "./src/mcp/index.ts",
+    "./craw-plugin": "./src/craw-plugin/index.ts"
+  },
+  "craw": {
+    "plugins": [
+      "./plugins/kumo.ts"
+    ]
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "scripts": {
+    "kumo": "bun bin/kumo.ts",
+    "test": "bun test tests oujiji-engine/src",
+    "test:validate": "bun scripts/validate.ts",
+    "typecheck": "bun scripts/typecheck.ts",
+    "doctor": "bun bin/kumo.ts doctor",
+    "craw:validate": "bun scripts/craw-validate.ts",
+    "oujiji": "bun oujiji-engine/src/cli.ts",
+    "oujiji:accept": "bun oujiji-engine/src/cli.ts --accept-baseline",
+    "emit:check": "bun oujiji-engine/src/emit-cli.ts --check",
+    "emit:write": "bun oujiji-engine/src/emit-cli.ts --write --change",
+    "validate": "bun oujiji-engine/src/validate-cli.ts",
+    "check": "bun run typecheck && bun run test && bun run test:validate && bun run craw:validate && bun run doctor --fixture tests/fixtures/site && bun run validate && bun run oujiji && bun run emit:check",
+    "pack:dry": "npm pack --dry-run"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

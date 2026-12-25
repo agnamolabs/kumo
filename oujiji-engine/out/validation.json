@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "generator": "oujiji",
+  "ok": true,
+  "checks": [
+    {
+      "id": "blobs.parse",
+      "status": "pass",
+      "message": "All spine blobs parse",
+      "evidence": []
+    },
+    {
+      "id": "command.crawl",
+      "status": "pass",
+      "message": "Command crawl is declared and dispatched",
+      "evidence": []
+    },
+    {
+      "id": "command.doctor",
+      "status": "pass",
+      "message": "Command doctor is declared and dispatched",
+      "evidence": []
+    },
+    {
+      "id": "command.interact",
+      "status": "pass",
+      "message": "Command interact is declared and dispatched",
+      "evidence": []
+    },
+    {
+      "id": "command.mcp",
+      "status": "pass",
+      "message": "Command mcp is declared and dispatched",
+      "evidence": []
+    },
+    {
+      "id": "command.record",
+      "status": "pass",
+      "message": "Command record is declared and dispatched",
+      "evidence": []
+    },
+    {
+      "id": "command.replay",
+      "status": "pass",
+      "message": "Command replay is declared and dispatched",
+      "evidence": []
+    },
+    {
+      "id": "command.scrape",
+      "status": "pass",
+      "message": "Command scrape is declared and dispatched",
+      "evidence": []
+    },
+    {
+      "id": "doc.ok.HANDOFF.md",
+      "status": "pass",
+      "message": "HANDOFF.md: 218 lines, 11 headings",
+      "evidence": [
+        "HANDOFF.md"
+      ]
+    },
+    {
+      "id": "doc.ok.README.md",
+      "status": "pass",
+      "message": "README.md: 113 lines, 11 headings",
+      "evidence": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "doc.ok.VERIFICATION.md",
+      "status": "pass",
+      "message": "VERIFICATION.md: 425 lines, 17 headings",
+      "evidence": [
+        "VERIFICATION.md"
+      ]
+    },
+    {
+      "id": "doc.ok.docs/PLAN.md",
+      "status": "pass",
+      "message": "docs/PLAN.md: 31 lines, 4 headings",
+      "evidence": [
+        "docs/PLAN.md"
+      ]
+    },
+    {
+      "id": "doc.ok.docs/README.md",
+      "status": "pass",
+      "message": "docs/README.md: 29 lines, 2 headings",
+      "evidence": [
+        "docs/README.md"
+      ]
+    },
+    {
+      "id": "doc.ok.docs/changelog.csv",
+      "status": "pass",
+      "message": "docs/changelog.csv: 4 lines, 0 headings",
+      "evidence": [
+        "docs/changelog.csv"
+      ]
+    },
+    {
+      "id": "doc.ok.docs/issues.md",
+      "status": "pass",
+      "message": "docs/issues.md: 10 lines, 1 headings",
+      "evidence": [
+        "docs/issues.md"
+      ]
+    },
+    {
+      "id": "doc.ok.docs/objective.md",
+      "status": "pass",
+      "message": "docs/objective.md: 18 lines, 2 headings",
+      "evidence": [
+        "docs/objective.md"
+      ]
+    },
+    {
+      "id": "doc.ok.docs/questions.md",
+      "status": "pass",
+      "message": "docs/questions.md: 17 lines, 1 headings",
+      "evidence": [
+        "docs/questions.md"
+      ]
+    },
+    {
+      "id": "doc.ok.docs/todo.md",
+      "status": "pass",
+      "message": "docs/todo.md: 15 lines, 2 headings",
+      "evidence": [
+        "docs/todo.md"
+      ]
+    },
+    {
+      "id": "docs.links",
+      "status": "pass",
+      "message": "All relative documentation links resolve",
+      "evidence": []
+    },
+    {
+      "id": "registry.present",
+      "status": "pass",
+      "message": "Registry docs/registry.kumo.json is present",
+      "evidence": [
+        "docs/registry.kumo.json"
+      ]
+    },
+    {
+      "id": "spine.file.docs/registry.kumo.json",
+      "status": "pass",
+      "message": "docs/registry.kumo.json is present",
+      "evidence": [
+        "docs/registry.kumo.json"
+      ]
+    },
+    {
+      "id": "spine.file.spine/spine.json",
+      "status": "pass",
+      "message": "spine/spine.json is present",
+      "evidence": [
+        "spine/spine.json"
+      ]
+    },
+    {
+      "id": "spine.file.spine/spine.yaml",
+      "status": "pass",
+      "message": "spine/spine.yaml is present",
+      "evidence": [
+        "spine/spine.yaml"
+      ]
+    },
+    {
+      "id": "spine.present",
+      "status": "pass",
+      "message": "3 spine blob(s) found",
+      "evidence": [
+        "docs/registry.kumo.json",
+        "spine/spine.json",
+        "spine/spine.yaml"
+      ]
+    },
+    {
+      "id": "spine.surface.agent",
+      "status": "pass",
+      "message": "Surface agent is represented in spine",
+      "evidence": []
+    },
+    {
+      "id": "spine.surface.cli",
+      "status": "pass",
+      "message": "Surface cli is represented in spine",
+      "evidence": []
+    },
+    {
+      "id": "spine.surface.craw-plugin",
+      "status": "pass",
+      "message": "Surface craw-plugin is represented in spine",
+      "evidence": []
+    },
+    {
+      "id": "spine.surface.mcp",
+      "status": "pass",
+      "message": "Surface mcp is represented in spine",
+      "evidence": []
+    },
+    {
+      "id": "tests.count",
+      "status": "pass",
+      "message": "107 deterministic tests discovered",
+      "evidence": []
+    },
+    {
+      "id": "tests.coverage",
+      "status": "warn",
+      "message": "2 source file(s) have no direct test companion",
+      "evidence": [
+        "src/crawl/discovery.ts",
+        "src/human/profiles.ts"
+      ]
+    }
+  ],
+  "counts": {
+    "pass": 29,
+    "warn": 1,
+    "fail": 0
+  }
+}

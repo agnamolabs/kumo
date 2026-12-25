@@ -1,0 +1,42 @@
+{
+  "id": "change.kumo.oujiji-setup.1",
+  "title": "Establish Kumo docs/, spine/ and oujiji-engine/ derivation structure",
+  "source": "browser-pool-extension-contract; ../topos/runbook/contracts/derived-artifacts-contract.md (model, read-only)",
+  "status": "approved",
+  "owner": "orchestrator",
+  "files": [
+    "contracts/derived-artifacts-contract.md",
+    "docs/**",
+    "spine/**",
+    "oujiji-engine/**",
+    "package.json",
+    "tsconfig.json"
+  ],
+  "skills": ["deterministic-tests", "definition-of-success", "emitter-driven-derivation"],
+  "contracts": ["browser-pool-extension-contract", "derived-artifacts-contract"],
+  "tests": [
+    "test.oujiji.spine.emit",
+    "test.oujiji.docs.emit",
+    "test.oujiji.emit.plan",
+    "test.oujiji.validate",
+    "test.oujiji.scan",
+    "test.oujiji.engine.emit"
+  ],
+  "success": {
+    "assertions": [
+      "docs/, spine/ and oujiji-engine/ exist at the Kumo root with Kumo-specific content",
+      "spine/spine.json and spine/spine.yaml derive from docs/registry.kumo.json and invent no ids",
+      "bun run emit:check passes on a clean tree and fails with the exact path when a derived file is removed",
+      "bun run validate, bun run oujiji and bun test are green",
+      "No file under ../topos or ../craw was modified and Kumo keeps zero runtime dependencies"
+    ],
+    "evidence": [
+      "bun run emit:check",
+      "bun run validate",
+      "bun run oujiji",
+      "bun test tests oujiji-engine/src",
+      "bun run check",
+      "npm pack --dry-run"
+    ]
+  }
+}

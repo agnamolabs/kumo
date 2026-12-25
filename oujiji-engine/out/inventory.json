@@ -1,0 +1,4805 @@
+{
+  "schema": 1,
+  "generator": "oujiji",
+  "project": "kumo",
+  "functions": [
+    {
+      "id": "oujiji-engine/src/cli.ts#snapshot",
+      "file": "oujiji-engine/src/cli.ts",
+      "line": 38,
+      "name": "snapshot",
+      "exported": false,
+      "signature": "function snapshot(value: Inventory)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-docs.test.ts#files",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 11,
+      "name": "files",
+      "exported": false,
+      "signature": "function files()"
+    },
+    {
+      "id": "oujiji-engine/src/emit-docs.test.ts#generate",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 37,
+      "name": "generate",
+      "exported": false,
+      "signature": "function generate()"
+    },
+    {
+      "id": "oujiji-engine/src/emit-docs.ts#changelogDelimiter",
+      "file": "oujiji-engine/src/emit-docs.ts",
+      "line": 69,
+      "name": "changelogDelimiter",
+      "exported": false,
+      "signature": "function changelogDelimiter(header: string)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-docs.ts#changelogRow",
+      "file": "oujiji-engine/src/emit-docs.ts",
+      "line": 82,
+      "name": "changelogRow",
+      "exported": false,
+      "signature": "function changelogRow(header: string)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-docs.ts#deriveChangelog",
+      "file": "oujiji-engine/src/emit-docs.ts",
+      "line": 92,
+      "name": "deriveChangelog",
+      "exported": false,
+      "signature": "function deriveChangelog(files: FileMap)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-docs.ts#deriveIssues",
+      "file": "oujiji-engine/src/emit-docs.ts",
+      "line": 54,
+      "name": "deriveIssues",
+      "exported": false,
+      "signature": "function deriveIssues(files: FileMap)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-docs.ts#deriveTodo",
+      "file": "oujiji-engine/src/emit-docs.ts",
+      "line": 62,
+      "name": "deriveTodo",
+      "exported": false,
+      "signature": "function deriveTodo(files: FileMap)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-docs.ts#markedSpan",
+      "file": "oujiji-engine/src/emit-docs.ts",
+      "line": 32,
+      "name": "markedSpan",
+      "exported": false,
+      "signature": "function markedSpan(content: string, path: string)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-docs.ts#replaceSpan",
+      "file": "oujiji-engine/src/emit-docs.ts",
+      "line": 41,
+      "name": "replaceSpan",
+      "exported": false,
+      "signature": "function replaceSpan(content: string, path: string, rows: string[])"
+    },
+    {
+      "id": "oujiji-engine/src/emit-docs.ts#resolve",
+      "file": "oujiji-engine/src/emit-docs.ts",
+      "line": 26,
+      "name": "resolve",
+      "exported": false,
+      "signature": "function resolve(files: FileMap, path: string)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-docs.ts#rowsFor",
+      "file": "oujiji-engine/src/emit-docs.ts",
+      "line": 50,
+      "name": "rowsFor",
+      "exported": false,
+      "signature": "function rowsFor(region: string, matcher: RegExp)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-engine.test.ts#files",
+      "file": "oujiji-engine/src/emit-engine.test.ts",
+      "line": 7,
+      "name": "files",
+      "exported": false,
+      "signature": "function files()"
+    },
+    {
+      "id": "oujiji-engine/src/emit-engine.ts#discoverEmitters",
+      "file": "oujiji-engine/src/emit-engine.ts",
+      "line": 50,
+      "name": "discoverEmitters",
+      "exported": false,
+      "signature": "function discoverEmitters(files: FileMap)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-engine.ts#discoverScanners",
+      "file": "oujiji-engine/src/emit-engine.ts",
+      "line": 37,
+      "name": "discoverScanners",
+      "exported": false,
+      "signature": "function discoverScanners(files: FileMap)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-engine.ts#fixedSpec",
+      "file": "oujiji-engine/src/emit-engine.ts",
+      "line": 76,
+      "name": "fixedSpec",
+      "exported": false,
+      "signature": "function fixedSpec()"
+    },
+    {
+      "id": "oujiji-engine/src/emit-engine.ts#ordered",
+      "file": "oujiji-engine/src/emit-engine.ts",
+      "line": 92,
+      "name": "ordered",
+      "exported": false,
+      "signature": "function ordered(value: unknown)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-spine.test.ts#files",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 20,
+      "name": "files",
+      "exported": false,
+      "signature": "function files()"
+    },
+    {
+      "id": "oujiji-engine/src/emit-spine.test.ts#generate",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 28,
+      "name": "generate",
+      "exported": false,
+      "signature": "function generate()"
+    },
+    {
+      "id": "oujiji-engine/src/emit-spine.ts#isObject",
+      "file": "oujiji-engine/src/emit-spine.ts",
+      "line": 31,
+      "name": "isObject",
+      "exported": false,
+      "signature": "function isObject(value: unknown)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-spine.ts#needsQuotes",
+      "file": "oujiji-engine/src/emit-spine.ts",
+      "line": 58,
+      "name": "needsQuotes",
+      "exported": false,
+      "signature": "function needsQuotes(value: string)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-spine.ts#registryFrom",
+      "file": "oujiji-engine/src/emit-spine.ts",
+      "line": 43,
+      "name": "registryFrom",
+      "exported": false,
+      "signature": "function registryFrom(files: FileMap)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-spine.ts#sectionIds",
+      "file": "oujiji-engine/src/emit-spine.ts",
+      "line": 35,
+      "name": "sectionIds",
+      "exported": false,
+      "signature": "function sectionIds(registry: Record<string, unknown>, section: string)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-spine.ts#serializeYaml",
+      "file": "oujiji-engine/src/emit-spine.ts",
+      "line": 74,
+      "name": "serializeYaml",
+      "exported": false,
+      "signature": "function serializeYaml(doc: SpineDocument)"
+    },
+    {
+      "id": "oujiji-engine/src/emit-spine.ts#yamlScalar",
+      "file": "oujiji-engine/src/emit-spine.ts",
+      "line": 70,
+      "name": "yamlScalar",
+      "exported": false,
+      "signature": "function yamlScalar(value: string)"
+    },
+    {
+      "id": "oujiji-engine/src/emit.test.ts#emitter",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 7,
+      "name": "emitter",
+      "exported": false,
+      "signature": "function emitter(id: string, generated: Record<string, string>, outputs?: string[])"
+    },
+    {
+      "id": "oujiji-engine/src/emit.ts#buildEmitPlan",
+      "file": "oujiji-engine/src/emit.ts",
+      "line": 33,
+      "name": "buildEmitPlan",
+      "exported": true,
+      "signature": ")"
+    },
+    {
+      "id": "oujiji-engine/src/emit.ts#generatedHeader",
+      "file": "oujiji-engine/src/emit.ts",
+      "line": 12,
+      "name": "generatedHeader",
+      "exported": true,
+      "signature": "export function generatedHeader(kind: \"json\" | \"yaml\" | \"md\" | \"csv\")"
+    },
+    {
+      "id": "oujiji-engine/src/emit.ts#hasGeneratedMarker",
+      "file": "oujiji-engine/src/emit.ts",
+      "line": 24,
+      "name": "hasGeneratedMarker",
+      "exported": true,
+      "signature": "export function hasGeneratedMarker(content: string)"
+    },
+    {
+      "id": "oujiji-engine/src/emit.ts#lineCount",
+      "file": "oujiji-engine/src/emit.ts",
+      "line": 80,
+      "name": "lineCount",
+      "exported": false,
+      "signature": "function lineCount(content: string)"
+    },
+    {
+      "id": "oujiji-engine/src/emit.ts#renderEmitPlan",
+      "file": "oujiji-engine/src/emit.ts",
+      "line": 87,
+      "name": "renderEmitPlan",
+      "exported": true,
+      "signature": "export function renderEmitPlan(plan: EmitPlan)"
+    },
+    {
+      "id": "oujiji-engine/src/emit.ts#replaceMarkedRegion",
+      "file": "oujiji-engine/src/emit.ts",
+      "line": 101,
+      "name": "replaceMarkedRegion",
+      "exported": true,
+      "signature": "export function replaceMarkedRegion(content: string, name: string, block: string)"
+    },
+    {
+      "id": "oujiji-engine/src/files.ts#isTextFile",
+      "file": "oujiji-engine/src/files.ts",
+      "line": 13,
+      "name": "isTextFile",
+      "exported": true,
+      "signature": "export function isTextFile(path: string)"
+    },
+    {
+      "id": "oujiji-engine/src/files.ts#readRepo",
+      "file": "oujiji-engine/src/files.ts",
+      "line": 19,
+      "name": "readRepo",
+      "exported": true,
+      "signature": "export async function readRepo(root: string)"
+    },
+    {
+      "id": "oujiji-engine/src/files.ts#resolvePath",
+      "file": "oujiji-engine/src/files.ts",
+      "line": 36,
+      "name": "resolvePath",
+      "exported": true,
+      "signature": "export function resolvePath(...parts: string[])"
+    },
+    {
+      "id": "oujiji-engine/src/files.ts#toPosix",
+      "file": "oujiji-engine/src/files.ts",
+      "line": 9,
+      "name": "toPosix",
+      "exported": true,
+      "signature": "export function toPosix(path: string)"
+    },
+    {
+      "id": "oujiji-engine/src/scan.test.ts#files",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 15,
+      "name": "files",
+      "exported": false,
+      "signature": "function files()"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#TEXT",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 9,
+      "name": "TEXT",
+      "exported": true,
+      "signature": "export const TEXT = (text: string): string =>"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#buildInventory",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 289,
+      "name": "buildInventory",
+      "exported": true,
+      "signature": "export function buildInventory(files: FileMap, expectedDocs: string[] = [])"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#buildTestMatrix",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 246,
+      "name": "buildTestMatrix",
+      "exported": true,
+      "signature": "export function buildTestMatrix(inventory: Inventory, testText: string, files: FileMap = {})"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#collectBlobs",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 146,
+      "name": "collectBlobs",
+      "exported": true,
+      "signature": "export function collectBlobs(files: FileMap, kind: \"spine\")"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#collectCommands",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 59,
+      "name": "collectCommands",
+      "exported": true,
+      "signature": "export function collectCommands(files: FileMap)"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#collectDocs",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 123,
+      "name": "collectDocs",
+      "exported": true,
+      "signature": "export function collectDocs(files: FileMap)"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#collectFeatures",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 94,
+      "name": "collectFeatures",
+      "exported": true,
+      "signature": "export function collectFeatures(files: FileMap)"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#collectFunctions",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 29,
+      "name": "collectFunctions",
+      "exported": true,
+      "signature": "export function collectFunctions(files: FileMap)"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#collectSuccess",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 222,
+      "name": "collectSuccess",
+      "exported": true,
+      "signature": "export function collectSuccess(files: FileMap, tests: TestRecord[])"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#collectTests",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 183,
+      "name": "collectTests",
+      "exported": true,
+      "signature": "export function collectTests(files: FileMap)"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#covered",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 241,
+      "name": "covered",
+      "exported": false,
+      "signature": "function covered(text: string, ids: string[])"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#isObject",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 24,
+      "name": "isObject",
+      "exported": false,
+      "signature": "function isObject(value: unknown)"
+    },
+    {
+      "id": "oujiji-engine/src/scan.ts#lineAt",
+      "file": "oujiji-engine/src/scan.ts",
+      "line": 11,
+      "name": "lineAt",
+      "exported": true,
+      "signature": "export function lineAt(text: string, index: number)"
+    },
+    {
+      "id": "oujiji-engine/src/validate.test.ts#cleanFiles",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 9,
+      "name": "cleanFiles",
+      "exported": false,
+      "signature": "function cleanFiles()"
+    },
+    {
+      "id": "oujiji-engine/src/validate.test.ts#doc",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 5,
+      "name": "doc",
+      "exported": false,
+      "signature": "function doc(title: string)"
+    },
+    {
+      "id": "oujiji-engine/src/validate.ts#check",
+      "file": "oujiji-engine/src/validate.ts",
+      "line": 66,
+      "name": "check",
+      "exported": false,
+      "signature": "function check(id: string, status: CheckRecord[\"status\"], message: string, evidence: string[] = [])"
+    },
+    {
+      "id": "oujiji-engine/src/validate.ts#isExternalLink",
+      "file": "oujiji-engine/src/validate.ts",
+      "line": 54,
+      "name": "isExternalLink",
+      "exported": false,
+      "signature": "function isExternalLink(link: string)"
+    },
+    {
+      "id": "oujiji-engine/src/validate.ts#isNonShippable",
+      "file": "oujiji-engine/src/validate.ts",
+      "line": 59,
+      "name": "isNonShippable",
+      "exported": false,
+      "signature": "function isNonShippable(path: string)"
+    },
+    {
+      "id": "oujiji-engine/src/validate.ts#mergeConfig",
+      "file": "oujiji-engine/src/validate.ts",
+      "line": 35,
+      "name": "mergeConfig",
+      "exported": true,
+      "signature": "export function mergeConfig(partial: Partial<ValidationConfig> = {})"
+    },
+    {
+      "id": "oujiji-engine/src/validate.ts#normalizePath",
+      "file": "oujiji-engine/src/validate.ts",
+      "line": 43,
+      "name": "normalizePath",
+      "exported": false,
+      "signature": "function normalizePath(path: string)"
+    },
+    {
+      "id": "oujiji-engine/src/validate.ts#validate",
+      "file": "oujiji-engine/src/validate.ts",
+      "line": 71,
+      "name": "validate",
+      "exported": true,
+      "signature": "export function validate(files: FileMap, config: ValidationConfig = DEFAULT_CONFIG)"
+    },
+    {
+      "id": "scripts/craw-validate.ts#check",
+      "file": "scripts/craw-validate.ts",
+      "line": 39,
+      "name": "check",
+      "exported": false,
+      "signature": "function check(name: string, condition: boolean, detail: string)"
+    },
+    {
+      "id": "scripts/craw-validate.ts#schemaStub",
+      "file": "scripts/craw-validate.ts",
+      "line": 12,
+      "name": "schemaStub",
+      "exported": false,
+      "signature": "function schemaStub()"
+    },
+    {
+      "id": "scripts/validate.ts#validate",
+      "file": "scripts/validate.ts",
+      "line": 44,
+      "name": "validate",
+      "exported": true,
+      "signature": "export async function validate(options: ValidationOptions = {})"
+    },
+    {
+      "id": "src/agent/tools.ts#createToolRegistry",
+      "file": "src/agent/tools.ts",
+      "line": 100,
+      "name": "createToolRegistry",
+      "exported": true,
+      "signature": "export function createToolRegistry(executors: Record<ToolId, ToolExecutor>)"
+    },
+    {
+      "id": "src/cli/index.ts#buildTrace",
+      "file": "src/cli/index.ts",
+      "line": 108,
+      "name": "buildTrace",
+      "exported": false,
+      "signature": "function buildTrace(input: { profile: \"ghost\" | \"humanize\" | \"plain\"; seed?: string })"
+    },
+    {
+      "id": "src/cli/index.ts#createExecutors",
+      "file": "src/cli/index.ts",
+      "line": 210,
+      "name": "createExecutors",
+      "exported": true,
+      "signature": "export function createExecutors()"
+    },
+    {
+      "id": "src/cli/index.ts#dispatch",
+      "file": "src/cli/index.ts",
+      "line": 191,
+      "name": "dispatch",
+      "exported": true,
+      "signature": "export async function dispatch(command: CliCommand)"
+    },
+    {
+      "id": "src/cli/index.ts#executeCli",
+      "file": "src/cli/index.ts",
+      "line": 228,
+      "name": "executeCli",
+      "exported": true,
+      "signature": "export async function executeCli(argv: readonly string[], io: CliIo)"
+    },
+    {
+      "id": "src/cli/index.ts#readJson",
+      "file": "src/cli/index.ts",
+      "line": 44,
+      "name": "readJson",
+      "exported": false,
+      "signature": "async function readJson(path: string)"
+    },
+    {
+      "id": "src/cli/index.ts#requireHtml",
+      "file": "src/cli/index.ts",
+      "line": 48,
+      "name": "requireHtml",
+      "exported": false,
+      "signature": "async function requireHtml(fetch: FetchLike, url: string)"
+    },
+    {
+      "id": "src/cli/index.ts#resolveFetch",
+      "file": "src/cli/index.ts",
+      "line": 35,
+      "name": "resolveFetch",
+      "exported": false,
+      "signature": "function resolveFetch(fixture?: string)"
+    },
+    {
+      "id": "src/cli/index.ts#resolveNow",
+      "file": "src/cli/index.ts",
+      "line": 40,
+      "name": "resolveNow",
+      "exported": false,
+      "signature": "function resolveNow(fixture?: string)"
+    },
+    {
+      "id": "src/cli/index.ts#runCli",
+      "file": "src/cli/index.ts",
+      "line": 246,
+      "name": "runCli",
+      "exported": true,
+      "signature": "export async function runCli(argv: readonly string[] = process.argv.slice(2)"
+    },
+    {
+      "id": "src/cli/index.ts#runCrawlCommand",
+      "file": "src/cli/index.ts",
+      "line": 83,
+      "name": "runCrawlCommand",
+      "exported": false,
+      "signature": "async function runCrawlCommand(input: { url: string; fixture?: string; depth?: number; delay?: number; out?: string })"
+    },
+    {
+      "id": "src/cli/index.ts#runDoctorCommand",
+      "file": "src/cli/index.ts",
+      "line": 54,
+      "name": "runDoctorCommand",
+      "exported": false,
+      "signature": "async function runDoctorCommand(input: { fixture?: string; cdp?: string })"
+    },
+    {
+      "id": "src/cli/index.ts#runInteractCommand",
+      "file": "src/cli/index.ts",
+      "line": 123,
+      "name": "runInteractCommand",
+      "exported": false,
+      "signature": "async function runInteractCommand(input: { url: string; profile: \"ghost\" | \"humanize\" | \"plain\"; seed?: string })"
+    },
+    {
+      "id": "src/cli/index.ts#runRecordCommand",
+      "file": "src/cli/index.ts",
+      "line": 132,
+      "name": "runRecordCommand",
+      "exported": false,
+      "signature": "async function runRecordCommand(input: { url: string; mode: \"frames\" | \"screencast\"; out?: string })"
+    },
+    {
+      "id": "src/cli/index.ts#runReplayCommand",
+      "file": "src/cli/index.ts",
+      "line": 176,
+      "name": "runReplayCommand",
+      "exported": false,
+      "signature": "async function runReplayCommand(input: { manifest: string })"
+    },
+    {
+      "id": "src/cli/index.ts#runScrapeCommand",
+      "file": "src/cli/index.ts",
+      "line": 63,
+      "name": "runScrapeCommand",
+      "exported": false,
+      "signature": "async function runScrapeCommand(input: { url: string; fixture?: string; schema?: string; out?: string })"
+    },
+    {
+      "id": "src/cli/parse.ts#parseCliArgs",
+      "file": "src/cli/parse.ts",
+      "line": 24,
+      "name": "parseCliArgs",
+      "exported": true,
+      "signature": "export function parseCliArgs(argv: readonly string[])"
+    },
+    {
+      "id": "src/cli/parse.ts#takeValue",
+      "file": "src/cli/parse.ts",
+      "line": 20,
+      "name": "takeValue",
+      "exported": false,
+      "signature": "function takeValue(flags: Map<string, string>, name: string)"
+    },
+    {
+      "id": "src/core/browser.ts#connectCdp",
+      "file": "src/core/browser.ts",
+      "line": 93,
+      "name": "connectCdp",
+      "exported": true,
+      "signature": "export async function connectCdp(endpoint = DEFAULT_CDP_ENDPOINT)"
+    },
+    {
+      "id": "src/core/browser.ts#probeBrowser",
+      "file": "src/core/browser.ts",
+      "line": 73,
+      "name": "probeBrowser",
+      "exported": true,
+      "signature": "export async function probeBrowser(endpoint = DEFAULT_CDP_ENDPOINT)"
+    },
+    {
+      "id": "src/core/doctor.ts#doctorExitCode",
+      "file": "src/core/doctor.ts",
+      "line": 60,
+      "name": "doctorExitCode",
+      "exported": true,
+      "signature": "export function doctorExitCode(lines: readonly DoctorLine[])"
+    },
+    {
+      "id": "src/core/doctor.ts#formatDoctor",
+      "file": "src/core/doctor.ts",
+      "line": 64,
+      "name": "formatDoctor",
+      "exported": true,
+      "signature": "export function formatDoctor(lines: readonly DoctorLine[])"
+    },
+    {
+      "id": "src/core/doctor.ts#runDoctor",
+      "file": "src/core/doctor.ts",
+      "line": 13,
+      "name": "runDoctor",
+      "exported": true,
+      "signature": "export async function runDoctor(options: DoctorOptions = {})"
+    },
+    {
+      "id": "src/core/fixture.ts#createFixtureFetch",
+      "file": "src/core/fixture.ts",
+      "line": 31,
+      "name": "createFixtureFetch",
+      "exported": true,
+      "signature": "export function createFixtureFetch(rootDir: string, origin = FIXTURE_ORIGIN)"
+    },
+    {
+      "id": "src/core/fixture.ts#fixtureUrl",
+      "file": "src/core/fixture.ts",
+      "line": 10,
+      "name": "fixtureUrl",
+      "exported": true,
+      "signature": "export function fixtureUrl(rootDir: string, pathname: string, origin = FIXTURE_ORIGIN)"
+    },
+    {
+      "id": "src/core/fixture.ts#headers",
+      "file": "src/core/fixture.ts",
+      "line": 15,
+      "name": "headers",
+      "exported": false,
+      "signature": "function headers(values: Record<string, string>)"
+    },
+    {
+      "id": "src/core/fixture.ts#response",
+      "file": "src/core/fixture.ts",
+      "line": 20,
+      "name": "response",
+      "exported": false,
+      "signature": "function response(url: string, status: number, body: string, contentType: string)"
+    },
+    {
+      "id": "src/core/fixture.ts#startFixtureServer",
+      "file": "src/core/fixture.ts",
+      "line": 63,
+      "name": "startFixtureServer",
+      "exported": true,
+      "signature": "export function startFixtureServer(rootDir: string, port: number, hostname = \"127.0.0.1\")"
+    },
+    {
+      "id": "src/core/hash.ts#canonicalUrlForPageId",
+      "file": "src/core/hash.ts",
+      "line": 76,
+      "name": "canonicalUrlForPageId",
+      "exported": true,
+      "signature": "export function canonicalUrlForPageId(input: string)"
+    },
+    {
+      "id": "src/core/hash.ts#pageRecordId",
+      "file": "src/core/hash.ts",
+      "line": 87,
+      "name": "pageRecordId",
+      "exported": true,
+      "signature": "export function pageRecordId(url: string)"
+    },
+    {
+      "id": "src/core/hash.ts#rotr",
+      "file": "src/core/hash.ts",
+      "line": 17,
+      "name": "rotr",
+      "exported": false,
+      "signature": "function rotr(value: number, bits: number)"
+    },
+    {
+      "id": "src/core/hash.ts#sha256Hex",
+      "file": "src/core/hash.ts",
+      "line": 21,
+      "name": "sha256Hex",
+      "exported": true,
+      "signature": "export function sha256Hex(input: string | Uint8Array)"
+    },
+    {
+      "id": "src/core/json.ts#asJsonObject",
+      "file": "src/core/json.ts",
+      "line": 11,
+      "name": "asJsonObject",
+      "exported": true,
+      "signature": "export function asJsonObject(value: unknown)"
+    },
+    {
+      "id": "src/core/json.ts#stableStringify",
+      "file": "src/core/json.ts",
+      "line": 4,
+      "name": "stableStringify",
+      "exported": true,
+      "signature": "export function stableStringify(value: JsonValue)"
+    },
+    {
+      "id": "src/core/output.ts#writeDataset",
+      "file": "src/core/output.ts",
+      "line": 34,
+      "name": "writeDataset",
+      "exported": true,
+      "signature": "export async function writeDataset(options: WriteDatasetOptions)"
+    },
+    {
+      "id": "src/core/page.ts#actionabilityFailures",
+      "file": "src/core/page.ts",
+      "line": 24,
+      "name": "actionabilityFailures",
+      "exported": true,
+      "signature": "export function actionabilityFailures(state: ActionabilityState, op: ActionOp)"
+    },
+    {
+      "id": "src/craw-plugin/plugin.ts#defaultFetch",
+      "file": "src/craw-plugin/plugin.ts",
+      "line": 47,
+      "name": "defaultFetch",
+      "exported": false,
+      "signature": "function defaultFetch()"
+    },
+    {
+      "id": "src/craw-plugin/plugin.ts#doctor",
+      "file": "src/craw-plugin/plugin.ts",
+      "line": 124,
+      "name": "doctor",
+      "exported": true,
+      "signature": "export async function doctor(options: DoctorOptions = {})"
+    },
+    {
+      "id": "src/craw-plugin/plugin.ts#manifest",
+      "file": "src/craw-plugin/plugin.ts",
+      "line": 29,
+      "name": "manifest",
+      "exported": true,
+      "signature": "export function manifest()"
+    },
+    {
+      "id": "src/craw-plugin/plugin.ts#resolveNow",
+      "file": "src/craw-plugin/plugin.ts",
+      "line": 42,
+      "name": "resolveNow",
+      "exported": false,
+      "signature": "function resolveNow(value: KumoScrapeOptions[\"now\"])"
+    },
+    {
+      "id": "src/craw-plugin/plugin.ts#run",
+      "file": "src/craw-plugin/plugin.ts",
+      "line": 115,
+      "name": "run",
+      "exported": true,
+      "signature": "export async function run(input: unknown)"
+    },
+    {
+      "id": "src/craw-plugin/plugin.ts#scrape",
+      "file": "src/craw-plugin/plugin.ts",
+      "line": 52,
+      "name": "scrape",
+      "exported": true,
+      "signature": "export async function scrape(urls: readonly string[], opts: KumoScrapeOptions = {})"
+    },
+    {
+      "id": "src/crawl/canonical.ts#canonicalizeUrl",
+      "file": "src/crawl/canonical.ts",
+      "line": 11,
+      "name": "canonicalizeUrl",
+      "exported": true,
+      "signature": "export function canonicalizeUrl(url: string)"
+    },
+    {
+      "id": "src/crawl/canonical.ts#dedupeKeyForUrl",
+      "file": "src/crawl/canonical.ts",
+      "line": 21,
+      "name": "dedupeKeyForUrl",
+      "exported": true,
+      "signature": "export function dedupeKeyForUrl(url: string)"
+    },
+    {
+      "id": "src/crawl/canonical.ts#isLocalFixtureUrl",
+      "file": "src/crawl/canonical.ts",
+      "line": 40,
+      "name": "isLocalFixtureUrl",
+      "exported": true,
+      "signature": "export function isLocalFixtureUrl(url: string)"
+    },
+    {
+      "id": "src/crawl/discovery.ts#absoluteHttpUrl",
+      "file": "src/crawl/discovery.ts",
+      "line": 38,
+      "name": "absoluteHttpUrl",
+      "exported": false,
+      "signature": "function absoluteHttpUrl(raw: string, base?: string)"
+    },
+    {
+      "id": "src/crawl/discovery.ts#cleanText",
+      "file": "src/crawl/discovery.ts",
+      "line": 32,
+      "name": "cleanText",
+      "exported": false,
+      "signature": "function cleanText(raw: string)"
+    },
+    {
+      "id": "src/crawl/discovery.ts#decodeEntities",
+      "file": "src/crawl/discovery.ts",
+      "line": 18,
+      "name": "decodeEntities",
+      "exported": false,
+      "signature": "function decodeEntities(value: string)"
+    },
+    {
+      "id": "src/crawl/discovery.ts#extractLinks",
+      "file": "src/crawl/discovery.ts",
+      "line": 80,
+      "name": "extractLinks",
+      "exported": true,
+      "signature": "export function extractLinks(html: string, baseUrl: string)"
+    },
+    {
+      "id": "src/crawl/discovery.ts#parseFeed",
+      "file": "src/crawl/discovery.ts",
+      "line": 59,
+      "name": "parseFeed",
+      "exported": true,
+      "signature": "export function parseFeed(xml: string)"
+    },
+    {
+      "id": "src/crawl/discovery.ts#parseSitemap",
+      "file": "src/crawl/discovery.ts",
+      "line": 49,
+      "name": "parseSitemap",
+      "exported": true,
+      "signature": "export function parseSitemap(xml: string)"
+    },
+    {
+      "id": "src/crawl/engine.ts#fetchPageWithRetries",
+      "file": "src/crawl/engine.ts",
+      "line": 171,
+      "name": "fetchPageWithRetries",
+      "exported": false,
+      "signature": "async function fetchPageWithRetries(url: string)"
+    },
+    {
+      "id": "src/crawl/engine.ts#fetchTextOnce",
+      "file": "src/crawl/engine.ts",
+      "line": 98,
+      "name": "fetchTextOnce",
+      "exported": false,
+      "signature": "async function fetchTextOnce(url: string)"
+    },
+    {
+      "id": "src/crawl/engine.ts#mergeRobots",
+      "file": "src/crawl/engine.ts",
+      "line": 61,
+      "name": "mergeRobots",
+      "exported": false,
+      "signature": "function mergeRobots(left: RobotsTxt | undefined, right: RobotsTxt)"
+    },
+    {
+      "id": "src/crawl/engine.ts#pushError",
+      "file": "src/crawl/engine.ts",
+      "line": 159,
+      "name": "pushError",
+      "exported": false,
+      "signature": "function pushError(url: string, errorClass: ScrapeErrorClass, message: string, status?: number)"
+    },
+    {
+      "id": "src/crawl/engine.ts#retryAfterMsFrom",
+      "file": "src/crawl/engine.ts",
+      "line": 77,
+      "name": "retryAfterMsFrom",
+      "exported": false,
+      "signature": "function retryAfterMsFrom(response: HttpResponseLike)"
+    },
+    {
+      "id": "src/crawl/engine.ts#runCrawl",
+      "file": "src/crawl/engine.ts",
+      "line": 85,
+      "name": "runCrawl",
+      "exported": true,
+      "signature": "export async function runCrawl(options: RunCrawlOptions)"
+    },
+    {
+      "id": "src/crawl/robots.ts#escapeRegex",
+      "file": "src/crawl/robots.ts",
+      "line": 44,
+      "name": "escapeRegex",
+      "exported": false,
+      "signature": "function escapeRegex(value: string)"
+    },
+    {
+      "id": "src/crawl/robots.ts#isRobotsAllowed",
+      "file": "src/crawl/robots.ts",
+      "line": 60,
+      "name": "isRobotsAllowed",
+      "exported": true,
+      "signature": "export function isRobotsAllowed(robots: RobotsTxt, url: string)"
+    },
+    {
+      "id": "src/crawl/robots.ts#parseRobotsTxt",
+      "file": "src/crawl/robots.ts",
+      "line": 19,
+      "name": "parseRobotsTxt",
+      "exported": true,
+      "signature": "export function parseRobotsTxt(text: string)"
+    },
+    {
+      "id": "src/crawl/robots.ts#robotsUrlFor",
+      "file": "src/crawl/robots.ts",
+      "line": 90,
+      "name": "robotsUrlFor",
+      "exported": true,
+      "signature": "export function robotsUrlFor(origin: string)"
+    },
+    {
+      "id": "src/crawl/robots.ts#ruleMatches",
+      "file": "src/crawl/robots.ts",
+      "line": 48,
+      "name": "ruleMatches",
+      "exported": false,
+      "signature": "function ruleMatches(rulePath: string, targetPath: string)"
+    },
+    {
+      "id": "src/extract/adaptive.ts#allElements",
+      "file": "src/extract/adaptive.ts",
+      "line": 110,
+      "name": "allElements",
+      "exported": false,
+      "signature": "function allElements(root: HtmlNode)"
+    },
+    {
+      "id": "src/extract/adaptive.ts#findWithAdaptiveSelector",
+      "file": "src/extract/adaptive.ts",
+      "line": 149,
+      "name": "findWithAdaptiveSelector",
+      "exported": true,
+      "signature": ")"
+    },
+    {
+      "id": "src/extract/adaptive.ts#matchesSelector",
+      "file": "src/extract/adaptive.ts",
+      "line": 94,
+      "name": "matchesSelector",
+      "exported": false,
+      "signature": "function matchesSelector(element: ElementNode, selector: ParsedSelector)"
+    },
+    {
+      "id": "src/extract/adaptive.ts#normalize",
+      "file": "src/extract/adaptive.ts",
+      "line": 121,
+      "name": "normalize",
+      "exported": false,
+      "signature": "function normalize(value: string)"
+    },
+    {
+      "id": "src/extract/adaptive.ts#parseSelector",
+      "file": "src/extract/adaptive.ts",
+      "line": 41,
+      "name": "parseSelector",
+      "exported": false,
+      "signature": "function parseSelector(input: string)"
+    },
+    {
+      "id": "src/extract/adaptive.ts#textSimilarity",
+      "file": "src/extract/adaptive.ts",
+      "line": 125,
+      "name": "textSimilarity",
+      "exported": false,
+      "signature": "function textSimilarity(actual: string, expected: string)"
+    },
+    {
+      "id": "src/extract/chain.ts#allElements",
+      "file": "src/extract/chain.ts",
+      "line": 81,
+      "name": "allElements",
+      "exported": false,
+      "signature": "function allElements(root: HtmlNode)"
+    },
+    {
+      "id": "src/extract/chain.ts#cleanText",
+      "file": "src/extract/chain.ts",
+      "line": 92,
+      "name": "cleanText",
+      "exported": false,
+      "signature": "function cleanText(value: string)"
+    },
+    {
+      "id": "src/extract/chain.ts#contentRoot",
+      "file": "src/extract/chain.ts",
+      "line": 356,
+      "name": "contentRoot",
+      "exported": false,
+      "signature": "function contentRoot(doc: DocumentModel)"
+    },
+    {
+      "id": "src/extract/chain.ts#embeddedCandidates",
+      "file": "src/extract/chain.ts",
+      "line": 266,
+      "name": "embeddedCandidates",
+      "exported": false,
+      "signature": "function embeddedCandidates(doc: DocumentModel)"
+    },
+    {
+      "id": "src/extract/chain.ts#escapeRegExp",
+      "file": "src/extract/chain.ts",
+      "line": 240,
+      "name": "escapeRegExp",
+      "exported": false,
+      "signature": "function escapeRegExp(value: string)"
+    },
+    {
+      "id": "src/extract/chain.ts#excerptCandidate",
+      "file": "src/extract/chain.ts",
+      "line": 364,
+      "name": "excerptCandidate",
+      "exported": false,
+      "signature": "function excerptCandidate(doc: DocumentModel)"
+    },
+    {
+      "id": "src/extract/chain.ts#extractChain",
+      "file": "src/extract/chain.ts",
+      "line": 402,
+      "name": "extractChain",
+      "exported": true,
+      "signature": "export function extractChain(input: ExtractChainInput)"
+    },
+    {
+      "id": "src/extract/chain.ts#extractPageRecord",
+      "file": "src/extract/chain.ts",
+      "line": 456,
+      "name": "extractPageRecord",
+      "exported": true,
+      "signature": "export function extractPageRecord(input: ExtractPageRecordInput)"
+    },
+    {
+      "id": "src/extract/chain.ts#findRecordObject",
+      "file": "src/extract/chain.ts",
+      "line": 244,
+      "name": "findRecordObject",
+      "exported": false,
+      "signature": "function findRecordObject(value: JsonValue)"
+    },
+    {
+      "id": "src/extract/chain.ts#flattenOffers",
+      "file": "src/extract/chain.ts",
+      "line": 115,
+      "name": "flattenOffers",
+      "exported": false,
+      "signature": "function flattenOffers(input: JsonObject)"
+    },
+    {
+      "id": "src/extract/chain.ts#hasProductSignals",
+      "file": "src/extract/chain.ts",
+      "line": 262,
+      "name": "hasProductSignals",
+      "exported": false,
+      "signature": "function hasProductSignals(fields: JsonObject)"
+    },
+    {
+      "id": "src/extract/chain.ts#jsonLdCandidates",
+      "file": "src/extract/chain.ts",
+      "line": 150,
+      "name": "jsonLdCandidates",
+      "exported": false,
+      "signature": "function jsonLdCandidates(doc: DocumentModel)"
+    },
+    {
+      "id": "src/extract/chain.ts#jsonLdObjects",
+      "file": "src/extract/chain.ts",
+      "line": 134,
+      "name": "jsonLdObjects",
+      "exported": false,
+      "signature": "function jsonLdObjects(value: JsonValue)"
+    },
+    {
+      "id": "src/extract/chain.ts#microdataCandidates",
+      "file": "src/extract/chain.ts",
+      "line": 179,
+      "name": "microdataCandidates",
+      "exported": false,
+      "signature": "function microdataCandidates(doc: DocumentModel)"
+    },
+    {
+      "id": "src/extract/chain.ts#nameOf",
+      "file": "src/extract/chain.ts",
+      "line": 96,
+      "name": "nameOf",
+      "exported": false,
+      "signature": "function nameOf(fields: JsonObject)"
+    },
+    {
+      "id": "src/extract/chain.ts#normalizeKind",
+      "file": "src/extract/chain.ts",
+      "line": 101,
+      "name": "normalizeKind",
+      "exported": false,
+      "signature": "function normalizeKind(raw: unknown)"
+    },
+    {
+      "id": "src/extract/chain.ts#propertyValue",
+      "file": "src/extract/chain.ts",
+      "line": 171,
+      "name": "propertyValue",
+      "exported": false,
+      "signature": "function propertyValue(element: ElementNode)"
+    },
+    {
+      "id": "src/extract/chain.ts#rdfaCandidates",
+      "file": "src/extract/chain.ts",
+      "line": 211,
+      "name": "rdfaCandidates",
+      "exported": false,
+      "signature": "function rdfaCandidates(doc: DocumentModel)"
+    },
+    {
+      "id": "src/extract/chain.ts#resolveTitle",
+      "file": "src/extract/chain.ts",
+      "line": 381,
+      "name": "resolveTitle",
+      "exported": false,
+      "signature": "function resolveTitle(doc: DocumentModel, fields: JsonObject, source: ExtractionSource)"
+    },
+    {
+      "id": "src/extract/chain.ts#rssCandidates",
+      "file": "src/extract/chain.ts",
+      "line": 323,
+      "name": "rssCandidates",
+      "exported": false,
+      "signature": "function rssCandidates(doc: DocumentModel)"
+    },
+    {
+      "id": "src/extract/chain.ts#toExtractedBy",
+      "file": "src/extract/chain.ts",
+      "line": 440,
+      "name": "toExtractedBy",
+      "exported": true,
+      "signature": "export function toExtractedBy(source: ExtractionSource)"
+    },
+    {
+      "id": "src/extract/chain.ts#withNameFromHeadline",
+      "file": "src/extract/chain.ts",
+      "line": 128,
+      "name": "withNameFromHeadline",
+      "exported": false,
+      "signature": "function withNameFromHeadline(fields: JsonObject)"
+    },
+    {
+      "id": "src/extract/html.ts#attr",
+      "file": "src/extract/html.ts",
+      "line": 286,
+      "name": "attr",
+      "exported": true,
+      "signature": "export function attr(node: ElementNode, name: string)"
+    },
+    {
+      "id": "src/extract/html.ts#decodeEntities",
+      "file": "src/extract/html.ts",
+      "line": 43,
+      "name": "decodeEntities",
+      "exported": false,
+      "signature": "function decodeEntities(input: string)"
+    },
+    {
+      "id": "src/extract/html.ts#findAll",
+      "file": "src/extract/html.ts",
+      "line": 273,
+      "name": "findAll",
+      "exported": true,
+      "signature": "export function findAll(node: HtmlNode, tag: string)"
+    },
+    {
+      "id": "src/extract/html.ts#findRawClose",
+      "file": "src/extract/html.ts",
+      "line": 144,
+      "name": "findRawClose",
+      "exported": false,
+      "signature": "function findRawClose(html: string, from: number, tag: string)"
+    },
+    {
+      "id": "src/extract/html.ts#parseHtml",
+      "file": "src/extract/html.ts",
+      "line": 238,
+      "name": "parseHtml",
+      "exported": true,
+      "signature": "export function parseHtml(html: string, url: string)"
+    },
+    {
+      "id": "src/extract/html.ts#parseOpenTag",
+      "file": "src/extract/html.ts",
+      "line": 79,
+      "name": "parseOpenTag",
+      "exported": false,
+      "signature": "function parseOpenTag(html: string, start: number)"
+    },
+    {
+      "id": "src/extract/html.ts#textContent",
+      "file": "src/extract/html.ts",
+      "line": 265,
+      "name": "textContent",
+      "exported": true,
+      "signature": "export function textContent(node: HtmlNode)"
+    },
+    {
+      "id": "src/extract/html.ts#tokenize",
+      "file": "src/extract/html.ts",
+      "line": 156,
+      "name": "tokenize",
+      "exported": false,
+      "signature": "function tokenize(html: string)"
+    },
+    {
+      "id": "src/extract/markdown.ts#block",
+      "file": "src/extract/markdown.ts",
+      "line": 159,
+      "name": "block",
+      "exported": false,
+      "signature": "function block(node: ElementNode)"
+    },
+    {
+      "id": "src/extract/markdown.ts#collapse",
+      "file": "src/extract/markdown.ts",
+      "line": 35,
+      "name": "collapse",
+      "exported": false,
+      "signature": "function collapse(value: string)"
+    },
+    {
+      "id": "src/extract/markdown.ts#htmlToMarkdown",
+      "file": "src/extract/markdown.ts",
+      "line": 226,
+      "name": "htmlToMarkdown",
+      "exported": true,
+      "signature": "export function htmlToMarkdown(html: string, options: MarkdownOptions = {})"
+    },
+    {
+      "id": "src/extract/markdown.ts#inline",
+      "file": "src/extract/markdown.ts",
+      "line": 55,
+      "name": "inline",
+      "exported": false,
+      "signature": "function inline(node: HtmlNode)"
+    },
+    {
+      "id": "src/extract/markdown.ts#renderChildren",
+      "file": "src/extract/markdown.ts",
+      "line": 194,
+      "name": "renderChildren",
+      "exported": false,
+      "signature": "function renderChildren(children: readonly HtmlNode[])"
+    },
+    {
+      "id": "src/extract/markdown.ts#renderList",
+      "file": "src/extract/markdown.ts",
+      "line": 97,
+      "name": "renderList",
+      "exported": false,
+      "signature": "function renderList(list: ElementNode, ordered: boolean)"
+    },
+    {
+      "id": "src/extract/markdown.ts#renderTable",
+      "file": "src/extract/markdown.ts",
+      "line": 134,
+      "name": "renderTable",
+      "exported": false,
+      "signature": "function renderTable(table: ElementNode)"
+    },
+    {
+      "id": "src/extract/markdown.ts#selectContentRoot",
+      "file": "src/extract/markdown.ts",
+      "line": 39,
+      "name": "selectContentRoot",
+      "exported": false,
+      "signature": "function selectContentRoot(root: ElementNode)"
+    },
+    {
+      "id": "src/extract/schema.ts#isRecord",
+      "file": "src/extract/schema.ts",
+      "line": 13,
+      "name": "isRecord",
+      "exported": false,
+      "signature": "function isRecord(value: JsonValue | undefined)"
+    },
+    {
+      "id": "src/extract/schema.ts#typeMatches",
+      "file": "src/extract/schema.ts",
+      "line": 17,
+      "name": "typeMatches",
+      "exported": false,
+      "signature": "function typeMatches(value: JsonValue, expected: string)"
+    },
+    {
+      "id": "src/extract/schema.ts#validateSchema",
+      "file": "src/extract/schema.ts",
+      "line": 31,
+      "name": "validateSchema",
+      "exported": true,
+      "signature": "export function validateSchema(fields: JsonObject, schema?: JsonObject)"
+    },
+    {
+      "id": "src/human/geometry.ts#bezierAnchors",
+      "file": "src/human/geometry.ts",
+      "line": 57,
+      "name": "bezierAnchors",
+      "exported": true,
+      "signature": ")"
+    },
+    {
+      "id": "src/human/geometry.ts#bezierPath",
+      "file": "src/human/geometry.ts",
+      "line": 162,
+      "name": "bezierPath",
+      "exported": true,
+      "signature": ")"
+    },
+    {
+      "id": "src/human/geometry.ts#buildLut",
+      "file": "src/human/geometry.ts",
+      "line": 107,
+      "name": "buildLut",
+      "exported": false,
+      "signature": "function buildLut(start: Point, a1: Point, a2: Point, finish: Point)"
+    },
+    {
+      "id": "src/human/geometry.ts#clamp",
+      "file": "src/human/geometry.ts",
+      "line": 32,
+      "name": "clamp",
+      "exported": false,
+      "signature": "function clamp(value: number, min: number, max: number)"
+    },
+    {
+      "id": "src/human/geometry.ts#cubicAt",
+      "file": "src/human/geometry.ts",
+      "line": 95,
+      "name": "cubicAt",
+      "exported": false,
+      "signature": "function cubicAt(p0: Point, p1: Point, p2: Point, p3: Point, t: number)"
+    },
+    {
+      "id": "src/human/geometry.ts#fitts",
+      "file": "src/human/geometry.ts",
+      "line": 45,
+      "name": "fitts",
+      "exported": true,
+      "signature": "export function fitts(distance: number, width: number)"
+    },
+    {
+      "id": "src/human/geometry.ts#getRandomBoxPoint",
+      "file": "src/human/geometry.ts",
+      "line": 188,
+      "name": "getRandomBoxPoint",
+      "exported": true,
+      "signature": "export function getRandomBoxPoint(box: Box, rng: Rng, paddingPercentage = 0)"
+    },
+    {
+      "id": "src/human/geometry.ts#lengthBetween",
+      "file": "src/human/geometry.ts",
+      "line": 36,
+      "name": "lengthBetween",
+      "exported": false,
+      "signature": "function lengthBetween(a: Point, b: Point)"
+    },
+    {
+      "id": "src/human/geometry.ts#nonNegative",
+      "file": "src/human/geometry.ts",
+      "line": 40,
+      "name": "nonNegative",
+      "exported": false,
+      "signature": "function nonNegative(p: Point)"
+    },
+    {
+      "id": "src/human/geometry.ts#overshoot",
+      "file": "src/human/geometry.ts",
+      "line": 174,
+      "name": "overshoot",
+      "exported": true,
+      "signature": "export function overshoot(target: Point, rng: Rng, radius = DEFAULT_OVERSHOOT_RADIUS)"
+    },
+    {
+      "id": "src/human/geometry.ts#sampleLut",
+      "file": "src/human/geometry.ts",
+      "line": 136,
+      "name": "sampleLut",
+      "exported": false,
+      "signature": "function sampleLut(lut: CurveLut, count: number)"
+    },
+    {
+      "id": "src/human/geometry.ts#stepCount",
+      "file": "src/human/geometry.ts",
+      "line": 127,
+      "name": "stepCount",
+      "exported": true,
+      "signature": "export function stepCount(pathLength: number, rng: Rng, moveSpeed?: number)"
+    },
+    {
+      "id": "src/human/geometry.ts#wheelSteps",
+      "file": "src/human/geometry.ts",
+      "line": 206,
+      "name": "wheelSteps",
+      "exported": true,
+      "signature": "export function wheelSteps(from: Point, delta: Point, speed: number)"
+    },
+    {
+      "id": "src/human/profiles.ts#clamp",
+      "file": "src/human/profiles.ts",
+      "line": 78,
+      "name": "clamp",
+      "exported": false,
+      "signature": "function clamp(value: number, min: number, max: number)"
+    },
+    {
+      "id": "src/human/profiles.ts#createGhostProfile",
+      "file": "src/human/profiles.ts",
+      "line": 386,
+      "name": "createGhostProfile",
+      "exported": true,
+      "signature": "export function createGhostProfile(config: GhostProfileConfig)"
+    },
+    {
+      "id": "src/human/profiles.ts#createHumanizeProfile",
+      "file": "src/human/profiles.ts",
+      "line": 390,
+      "name": "createHumanizeProfile",
+      "exported": true,
+      "signature": "export function createHumanizeProfile(config: HumanizeProfileConfig)"
+    },
+    {
+      "id": "src/human/profiles.ts#createPlainProfile",
+      "file": "src/human/profiles.ts",
+      "line": 382,
+      "name": "createPlainProfile",
+      "exported": true,
+      "signature": "export function createPlainProfile(config: PlainProfileConfig)"
+    },
+    {
+      "id": "src/human/profiles.ts#lengthBetween",
+      "file": "src/human/profiles.ts",
+      "line": 378,
+      "name": "lengthBetween",
+      "exported": false,
+      "signature": "function lengthBetween(a: Point, b: Point)"
+    },
+    {
+      "id": "src/human/profiles.ts#normalizeChance",
+      "file": "src/human/profiles.ts",
+      "line": 86,
+      "name": "normalizeChance",
+      "exported": false,
+      "signature": "function normalizeChance(value: number)"
+    },
+    {
+      "id": "src/human/profiles.ts#orderedRange",
+      "file": "src/human/profiles.ts",
+      "line": 82,
+      "name": "orderedRange",
+      "exported": false,
+      "signature": "function orderedRange(value: DelayRange)"
+    },
+    {
+      "id": "src/human/profiles.ts#pickTypo",
+      "file": "src/human/profiles.ts",
+      "line": 93,
+      "name": "pickTypo",
+      "exported": false,
+      "signature": "function pickTypo(char: string, rng: Rng)"
+    },
+    {
+      "id": "src/human/rng.ts#createSeededRng",
+      "file": "src/human/rng.ts",
+      "line": 81,
+      "name": "createSeededRng",
+      "exported": true,
+      "signature": "export function createSeededRng(seed: string | number)"
+    },
+    {
+      "id": "src/human/rng.ts#hashSeed",
+      "file": "src/human/rng.ts",
+      "line": 37,
+      "name": "hashSeed",
+      "exported": false,
+      "signature": "function hashSeed(seed: string | number)"
+    },
+    {
+      "id": "src/human/rng.ts#hashString",
+      "file": "src/human/rng.ts",
+      "line": 28,
+      "name": "hashString",
+      "exported": false,
+      "signature": "function hashString(input: string)"
+    },
+    {
+      "id": "src/mcp/server.ts#createMcpServer",
+      "file": "src/mcp/server.ts",
+      "line": 20,
+      "name": "createMcpServer",
+      "exported": true,
+      "signature": "export function createMcpServer(registry: ToolRegistry, sink: McpSink)"
+    },
+    {
+      "id": "src/mcp/server.ts#handle",
+      "file": "src/mcp/server.ts",
+      "line": 84,
+      "name": "handle",
+      "exported": false,
+      "signature": "async function handle(text: string)"
+    },
+    {
+      "id": "src/mcp/server.ts#handleObject",
+      "file": "src/mcp/server.ts",
+      "line": 21,
+      "name": "handleObject",
+      "exported": false,
+      "signature": "async function handleObject(message: JsonObject)"
+    },
+    {
+      "id": "src/mcp/server.ts#lineStream",
+      "file": "src/mcp/server.ts",
+      "line": 101,
+      "name": "lineStream",
+      "exported": true,
+      "signature": "export function lineStream(chunks: AsyncIterable<Uint8Array>)"
+    },
+    {
+      "id": "src/mcp/server.ts#object",
+      "file": "src/mcp/server.ts",
+      "line": 16,
+      "name": "object",
+      "exported": false,
+      "signature": "function object(value: unknown)"
+    },
+    {
+      "id": "src/record/manifest.ts#createFrameManifest",
+      "file": "src/record/manifest.ts",
+      "line": 158,
+      "name": "createFrameManifest",
+      "exported": true,
+      "signature": "})"
+    },
+    {
+      "id": "src/record/manifest.ts#fail",
+      "file": "src/record/manifest.ts",
+      "line": 43,
+      "name": "fail",
+      "exported": false,
+      "signature": "function fail(message: string)"
+    },
+    {
+      "id": "src/record/manifest.ts#isJsonValue",
+      "file": "src/record/manifest.ts",
+      "line": 55,
+      "name": "isJsonValue",
+      "exported": false,
+      "signature": "function isJsonValue(value: unknown)"
+    },
+    {
+      "id": "src/record/manifest.ts#isNumber",
+      "file": "src/record/manifest.ts",
+      "line": 51,
+      "name": "isNumber",
+      "exported": false,
+      "signature": "function isNumber(value: unknown)"
+    },
+    {
+      "id": "src/record/manifest.ts#isRecord",
+      "file": "src/record/manifest.ts",
+      "line": 47,
+      "name": "isRecord",
+      "exported": false,
+      "signature": "function isRecord(value: unknown)"
+    },
+    {
+      "id": "src/record/manifest.ts#parseManifest",
+      "file": "src/record/manifest.ts",
+      "line": 177,
+      "name": "parseManifest",
+      "exported": true,
+      "signature": "export function parseManifest(text: string)"
+    },
+    {
+      "id": "src/record/manifest.ts#serializeManifest",
+      "file": "src/record/manifest.ts",
+      "line": 172,
+      "name": "serializeManifest",
+      "exported": true,
+      "signature": "export function serializeManifest(manifest: FrameManifest)"
+    },
+    {
+      "id": "src/record/manifest.ts#stableStringify",
+      "file": "src/record/manifest.ts",
+      "line": 64,
+      "name": "stableStringify",
+      "exported": true,
+      "signature": "export function stableStringify(value: unknown)"
+    },
+    {
+      "id": "src/record/manifest.ts#validateComposition",
+      "file": "src/record/manifest.ts",
+      "line": 76,
+      "name": "validateComposition",
+      "exported": false,
+      "signature": "function validateComposition(value: unknown)"
+    },
+    {
+      "id": "src/record/manifest.ts#validateElement",
+      "file": "src/record/manifest.ts",
+      "line": 89,
+      "name": "validateElement",
+      "exported": false,
+      "signature": "function validateElement(value: unknown, frameIndex: number, position: number)"
+    },
+    {
+      "id": "src/record/manifest.ts#validateFrames",
+      "file": "src/record/manifest.ts",
+      "line": 113,
+      "name": "validateFrames",
+      "exported": false,
+      "signature": "function validateFrames(value: unknown, composition: CompositionSpec)"
+    },
+    {
+      "id": "src/record/manifest.ts#validateManifest",
+      "file": "src/record/manifest.ts",
+      "line": 143,
+      "name": "validateManifest",
+      "exported": false,
+      "signature": "function validateManifest(value: unknown)"
+    },
+    {
+      "id": "src/record/manifest.ts#validateProps",
+      "file": "src/record/manifest.ts",
+      "line": 137,
+      "name": "validateProps",
+      "exported": false,
+      "signature": "function validateProps(value: unknown)"
+    },
+    {
+      "id": "src/record/renderer.ts#base64Encode",
+      "file": "src/record/renderer.ts",
+      "line": 41,
+      "name": "base64Encode",
+      "exported": false,
+      "signature": "function base64Encode(bytes: Uint8Array)"
+    },
+    {
+      "id": "src/record/renderer.ts#createEncoder",
+      "file": "src/record/renderer.ts",
+      "line": 145,
+      "name": "createEncoder",
+      "exported": true,
+      "signature": "export function createEncoder(name: string, encode: FrameEncoder)"
+    },
+    {
+      "id": "src/record/renderer.ts#encodeSequence",
+      "file": "src/record/renderer.ts",
+      "line": 155,
+      "name": "encodeSequence",
+      "exported": true,
+      "signature": "export function encodeSequence(manifest: FrameManifest, encoderName: string, range?: FrameRange)"
+    },
+    {
+      "id": "src/record/renderer.ts#escapeXml",
+      "file": "src/record/renderer.ts",
+      "line": 27,
+      "name": "escapeXml",
+      "exported": false,
+      "signature": "function escapeXml(value: string)"
+    },
+    {
+      "id": "src/record/renderer.ts#exportImageSequence",
+      "file": "src/record/renderer.ts",
+      "line": 133,
+      "name": "exportImageSequence",
+      "exported": true,
+      "signature": ")"
+    },
+    {
+      "id": "src/record/renderer.ts#findFrame",
+      "file": "src/record/renderer.ts",
+      "line": 85,
+      "name": "findFrame",
+      "exported": false,
+      "signature": "function findFrame(manifest: FrameManifest, frameIndex: number)"
+    },
+    {
+      "id": "src/record/renderer.ts#framesForRange",
+      "file": "src/record/renderer.ts",
+      "line": 125,
+      "name": "framesForRange",
+      "exported": false,
+      "signature": "function framesForRange(manifest: FrameManifest, range?: FrameRange)"
+    },
+    {
+      "id": "src/record/renderer.ts#num",
+      "file": "src/record/renderer.ts",
+      "line": 36,
+      "name": "num",
+      "exported": false,
+      "signature": "function num(value: number)"
+    },
+    {
+      "id": "src/record/renderer.ts#renderElement",
+      "file": "src/record/renderer.ts",
+      "line": 56,
+      "name": "renderElement",
+      "exported": false,
+      "signature": "function renderElement(element: FrameElement)"
+    },
+    {
+      "id": "src/record/renderer.ts#renderFrame",
+      "file": "src/record/renderer.ts",
+      "line": 100,
+      "name": "renderFrame",
+      "exported": true,
+      "signature": "export function renderFrame(manifest: FrameManifest, frameIndex: number)"
+    },
+    {
+      "id": "src/record/renderer.ts#renderFrameRange",
+      "file": "src/record/renderer.ts",
+      "line": 112,
+      "name": "renderFrameRange",
+      "exported": true,
+      "signature": "export function renderFrameRange(manifest: FrameManifest, from: number, to: number)"
+    },
+    {
+      "id": "src/record/replay.ts#replay",
+      "file": "src/record/replay.ts",
+      "line": 10,
+      "name": "replay",
+      "exported": true,
+      "signature": "export function replay(manifest: FrameManifest)"
+    },
+    {
+      "id": "src/record/replay.ts#replayFrame",
+      "file": "src/record/replay.ts",
+      "line": 26,
+      "name": "replayFrame",
+      "exported": true,
+      "signature": "export function replayFrame(manifest: FrameManifest, index: number)"
+    },
+    {
+      "id": "src/record/screencast.ts#checkScreencastSupport",
+      "file": "src/record/screencast.ts",
+      "line": 50,
+      "name": "checkScreencastSupport",
+      "exported": true,
+      "signature": "mediaRecorderLike: { isTypeSupported(type: string)"
+    },
+    {
+      "id": "src/record/screencast.ts#createScreencastRecorder",
+      "file": "src/record/screencast.ts",
+      "line": 72,
+      "name": "createScreencastRecorder",
+      "exported": true,
+      "signature": "export function createScreencastRecorder(deps: ScreencastRecorderDeps)"
+    },
+    {
+      "id": "src/record/screencast.ts#describeError",
+      "file": "src/record/screencast.ts",
+      "line": 45,
+      "name": "describeError",
+      "exported": false,
+      "signature": "function describeError(error: unknown)"
+    },
+    {
+      "id": "tests/core.test.ts#record",
+      "file": "tests/core.test.ts",
+      "line": 18,
+      "name": "record",
+      "exported": false,
+      "signature": "function record(url: string, text = \"body\")"
+    },
+    {
+      "id": "tests/crawl.test.ts#crawlOnce",
+      "file": "tests/crawl.test.ts",
+      "line": 192,
+      "name": "crawlOnce",
+      "exported": false,
+      "signature": "async function crawlOnce()"
+    },
+    {
+      "id": "tests/crawl.test.ts#mockResponse",
+      "file": "tests/crawl.test.ts",
+      "line": 41,
+      "name": "mockResponse",
+      "exported": false,
+      "signature": ")"
+    },
+    {
+      "id": "tests/extract.test.ts#fixture",
+      "file": "tests/extract.test.ts",
+      "line": 20,
+      "name": "fixture",
+      "exported": false,
+      "signature": "async function fixture(name: string)"
+    },
+    {
+      "id": "tests/extract.test.ts#schema",
+      "file": "tests/extract.test.ts",
+      "line": 24,
+      "name": "schema",
+      "exported": false,
+      "signature": "async function schema()"
+    },
+    {
+      "id": "tests/record.test.ts#composition",
+      "file": "tests/record.test.ts",
+      "line": 23,
+      "name": "composition",
+      "exported": false,
+      "signature": "function composition()"
+    },
+    {
+      "id": "tests/record.test.ts#fakeRecorder",
+      "file": "tests/record.test.ts",
+      "line": 157,
+      "name": "fakeRecorder",
+      "exported": false,
+      "signature": "function fakeRecorder()"
+    },
+    {
+      "id": "tests/record.test.ts#frames",
+      "file": "tests/record.test.ts",
+      "line": 28,
+      "name": "frames",
+      "exported": false,
+      "signature": "function frames()"
+    },
+    {
+      "id": "tests/record.test.ts#manifest",
+      "file": "tests/record.test.ts",
+      "line": 45,
+      "name": "manifest",
+      "exported": false,
+      "signature": "function manifest()"
+    },
+    {
+      "id": "types/bun.d.ts#describe",
+      "file": "types/bun.d.ts",
+      "line": 35,
+      "name": "describe",
+      "exported": true,
+      "signature": "export function describe(name: string, fn: ()"
+    },
+    {
+      "id": "types/bun.d.ts#it",
+      "file": "types/bun.d.ts",
+      "line": 36,
+      "name": "it",
+      "exported": true,
+      "signature": "export function it(name: string, fn: ()"
+    },
+    {
+      "id": "types/bun.d.ts#test",
+      "file": "types/bun.d.ts",
+      "line": 37,
+      "name": "test",
+      "exported": true,
+      "signature": "export function test(name: string, fn: ()"
+    }
+  ],
+  "features": [
+    {
+      "id": "browser.cdp",
+      "title": "CDP transport",
+      "group": "node",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "dispatch",
+        "websocket"
+      ],
+      "permissions": [],
+      "tests": []
+    },
+    {
+      "id": "browser.page",
+      "title": "Page session",
+      "group": "node",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "actionability",
+        "locators"
+      ],
+      "permissions": [],
+      "tests": []
+    },
+    {
+      "id": "crawl.frontier",
+      "title": "Crawl frontier",
+      "group": "node",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "dedupe",
+        "delay",
+        "depth",
+        "retry",
+        "robots"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+        "test.crawl.frontier > honors robots disallow for the private fixture page",
+        "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+        "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true"
+      ]
+    },
+    {
+      "id": "extract.chain",
+      "title": "Extractor chain",
+      "group": "node",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "dom",
+        "embedded",
+        "jsonld",
+        "microdata",
+        "rdfa",
+        "rss"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+        "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+        "test.extract.chain > RDFa yields the headline as the extracted name",
+        "test.extract.chain > RSS feed.xml yields the rss source and a Feed Entry title",
+        "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+        "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+        "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+        "test.extract.chain > schema.org microdata yields Ada Lovelace",
+        "test.extract.chain > tokenizes void tags, comments and entities without a dependency"
+      ]
+    },
+    {
+      "id": "human.ghost",
+      "title": "Ghost movement profile",
+      "group": "node",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "bezier",
+        "fitts",
+        "overshoot"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+        "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+        "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction",
+        "test.human.ghost > repeated moves never grow the trace beyond the 512-event cap",
+        "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100"
+      ]
+    },
+    {
+      "id": "human.humanize",
+      "title": "Humanize typing profile",
+      "group": "node",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "jitter",
+        "space-pause",
+        "typo"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses"
+      ]
+    },
+    {
+      "id": "record.frames",
+      "title": "Frame manifest recorder",
+      "group": "node",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "pure-render",
+        "replay"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.record.frames > feeds an inclusive range to a pluggable encoder",
+        "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+        "test.record.frames > rejects duplicate and out-of-range frame indexes",
+        "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+        "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+        "test.record.frames > serializes twice byte-identically and round-trips through parse"
+      ]
+    },
+    {
+      "id": "record.screencast",
+      "title": "Native screencast recorder",
+      "group": "node",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "display-media",
+        "media-recorder"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.record.screencast > records injected chunks and reports deterministic:false",
+        "test.record.screencast > selects the first supported MIME type from the preferred list",
+        "test.record.screencast > throws an explicit error when display capture permission is denied"
+      ]
+    },
+    {
+      "id": "session.replay",
+      "title": "Session replay",
+      "group": "node",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "deterministic-frames",
+        "manifest"
+      ],
+      "permissions": [],
+      "tests": []
+    },
+    {
+      "id": "agent",
+      "title": "Agent tool registry",
+      "group": "surface",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "stable-ids",
+        "tool-descriptors"
+      ],
+      "permissions": [
+        "in-process"
+      ],
+      "tests": [
+        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      ]
+    },
+    {
+      "id": "cli",
+      "title": "Command line",
+      "group": "surface",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "crawl",
+        "doctor",
+        "interact",
+        "mcp",
+        "record",
+        "replay",
+        "scrape"
+      ],
+      "permissions": [
+        "fixture-fetch",
+        "local-fs"
+      ],
+      "tests": [
+        "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+        "test.surfaces.cli > returns a usage error for an unknown command",
+        "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      ]
+    },
+    {
+      "id": "craw-plugin",
+      "title": "Craw plugin adapter",
+      "group": "surface",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "doctor",
+        "manifest",
+        "run",
+        "scrape"
+      ],
+      "permissions": [
+        "public-page"
+      ],
+      "tests": [
+        "test.craw-plugin.manifest > contains every verified required field and a valid id",
+        "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+        "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+        "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+        "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically"
+      ]
+    },
+    {
+      "id": "mcp",
+      "title": "MCP server",
+      "group": "surface",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "resources-list",
+        "resources-read",
+        "tools-call",
+        "tools-list"
+      ],
+      "permissions": [
+        "stdio"
+      ],
+      "tests": [
+        "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+        "test.surfaces.mcp > reports unknown tools without throwing",
+        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      ]
+    },
+    {
+      "id": "storage",
+      "title": "Craw-compatible artifacts",
+      "group": "surface",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "key-value-store",
+        "stream-jsonl"
+      ],
+      "permissions": [
+        "local-fs"
+      ],
+      "tests": []
+    },
+    {
+      "id": "crawl",
+      "title": "Crawl",
+      "group": "tool",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "multi-page-crawl"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+        "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+        "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+        "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+        "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+        "test.crawl.frontier > honors robots disallow for the private fixture page",
+        "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+        "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+        "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+        "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+        "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default"
+      ]
+    },
+    {
+      "id": "doctor",
+      "title": "Doctor",
+      "group": "tool",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "environment-probe"
+      ],
+      "permissions": [],
+      "tests": [
+        "synthetic > doctor works",
+        "test.core.doctor > fails when a runtime dependency is declared",
+        "test.core.doctor > reports missing browser without failing when a fixture is present",
+        "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+        "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+      ]
+    },
+    {
+      "id": "interact",
+      "title": "Interact",
+      "group": "tool",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "human-like-input"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.validate.mutation-trap > traps record and interact capabilities independently"
+      ]
+    },
+    {
+      "id": "mcp",
+      "title": "MCP",
+      "group": "tool",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "stdio-server"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+        "test.surfaces.mcp > reports unknown tools without throwing",
+        "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+      ]
+    },
+    {
+      "id": "record",
+      "title": "Record",
+      "group": "tool",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "frames",
+        "screencast"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+        "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+        "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+        "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+        "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+        "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+        "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+        "test.record.frames > feeds an inclusive range to a pluggable encoder",
+        "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+        "test.record.frames > rejects duplicate and out-of-range frame indexes",
+        "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+        "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+        "test.record.frames > serializes twice byte-identically and round-trips through parse",
+        "test.record.replay > is pure and needs no network or browser handle",
+        "test.record.replay > returns frames in index order with hashes matching the renderer",
+        "test.record.screencast > records injected chunks and reports deterministic:false",
+        "test.record.screencast > selects the first supported MIME type from the preferred list",
+        "test.record.screencast > throws an explicit error when display capture permission is denied",
+        "test.validate.mutation-trap > traps record and interact capabilities independently"
+      ]
+    },
+    {
+      "id": "replay",
+      "title": "Replay",
+      "group": "tool",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "deterministic-playback"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.record.replay > is pure and needs no network or browser handle",
+        "test.record.replay > returns frames in index order with hashes matching the renderer"
+      ]
+    },
+    {
+      "id": "scrape",
+      "title": "Scrape",
+      "group": "tool",
+      "source": "docs/registry.kumo.json",
+      "capabilities": [
+        "single-page-extraction"
+      ],
+      "permissions": [],
+      "tests": [
+        "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "id": "a",
+      "file": "src/extract/markdown.ts",
+      "line": 61,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "amp",
+      "file": "src/extract/html.ts",
+      "line": 46,
+      "source": "src/extract/html.ts"
+    },
+    {
+      "id": "apos",
+      "file": "src/extract/html.ts",
+      "line": 50,
+      "source": "src/extract/html.ts"
+    },
+    {
+      "id": "array",
+      "file": "src/extract/schema.ts",
+      "line": 24,
+      "source": "src/extract/schema.ts"
+    },
+    {
+      "id": "b",
+      "file": "src/extract/markdown.ts",
+      "line": 76,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "blockquote",
+      "file": "src/extract/markdown.ts",
+      "line": 182,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "boolean",
+      "file": "src/extract/schema.ts",
+      "line": 22,
+      "source": "src/extract/schema.ts"
+    },
+    {
+      "id": "br",
+      "file": "src/extract/markdown.ts",
+      "line": 90,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "code",
+      "file": "src/extract/markdown.ts",
+      "line": 71,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "crawl",
+      "file": "docs/registry.kumo.json",
+      "line": 1,
+      "source": "docs/registry.kumo.json"
+    },
+    {
+      "id": "crawl",
+      "file": "src/cli/index.ts",
+      "line": 197,
+      "source": "src/cli/index.ts"
+    },
+    {
+      "id": "crawl",
+      "file": "src/cli/parse.ts",
+      "line": 74,
+      "source": "src/cli/parse.ts"
+    },
+    {
+      "id": "crawl",
+      "file": "src/core/types.ts",
+      "line": 89,
+      "source": "src/core/types.ts"
+    },
+    {
+      "id": "csv",
+      "file": "oujiji-engine/src/emit.ts",
+      "line": 17,
+      "source": "oujiji-engine/src/emit.ts"
+    },
+    {
+      "id": "del",
+      "file": "src/extract/markdown.ts",
+      "line": 85,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "doctor",
+      "file": "docs/registry.kumo.json",
+      "line": 1,
+      "source": "docs/registry.kumo.json"
+    },
+    {
+      "id": "doctor",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 23,
+      "source": "oujiji-engine/src/scan.test.ts"
+    },
+    {
+      "id": "doctor",
+      "file": "src/cli/index.ts",
+      "line": 193,
+      "source": "src/cli/index.ts"
+    },
+    {
+      "id": "doctor",
+      "file": "src/cli/parse.ts",
+      "line": 70,
+      "source": "src/cli/parse.ts"
+    },
+    {
+      "id": "doctor",
+      "file": "src/core/types.ts",
+      "line": 89,
+      "source": "src/core/types.ts"
+    },
+    {
+      "id": "em",
+      "file": "src/extract/markdown.ts",
+      "line": 80,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "embedded",
+      "file": "src/extract/chain.ts",
+      "line": 446,
+      "source": "src/extract/chain.ts"
+    },
+    {
+      "id": "excerpt",
+      "file": "src/extract/chain.ts",
+      "line": 450,
+      "source": "src/extract/chain.ts"
+    },
+    {
+      "id": "gt",
+      "file": "src/extract/html.ts",
+      "line": 48,
+      "source": "src/extract/html.ts"
+    },
+    {
+      "id": "hellip",
+      "file": "src/extract/html.ts",
+      "line": 52,
+      "source": "src/extract/html.ts"
+    },
+    {
+      "id": "hr",
+      "file": "src/extract/markdown.ts",
+      "line": 187,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "i",
+      "file": "src/extract/markdown.ts",
+      "line": 81,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "image",
+      "file": "src/record/renderer.ts",
+      "line": 76,
+      "source": "src/record/renderer.ts"
+    },
+    {
+      "id": "img",
+      "file": "src/extract/markdown.ts",
+      "line": 66,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "integer",
+      "file": "src/extract/schema.ts",
+      "line": 21,
+      "source": "src/extract/schema.ts"
+    },
+    {
+      "id": "interact",
+      "file": "docs/registry.kumo.json",
+      "line": 1,
+      "source": "docs/registry.kumo.json"
+    },
+    {
+      "id": "interact",
+      "file": "src/cli/index.ts",
+      "line": 199,
+      "source": "src/cli/index.ts"
+    },
+    {
+      "id": "interact",
+      "file": "src/cli/parse.ts",
+      "line": 84,
+      "source": "src/cli/parse.ts"
+    },
+    {
+      "id": "interact",
+      "file": "src/core/types.ts",
+      "line": 89,
+      "source": "src/core/types.ts"
+    },
+    {
+      "id": "json",
+      "file": "oujiji-engine/src/emit.ts",
+      "line": 14,
+      "source": "oujiji-engine/src/emit.ts"
+    },
+    {
+      "id": "jsonld",
+      "file": "src/extract/chain.ts",
+      "line": 442,
+      "source": "src/extract/chain.ts"
+    },
+    {
+      "id": "lt",
+      "file": "src/extract/html.ts",
+      "line": 47,
+      "source": "src/extract/html.ts"
+    },
+    {
+      "id": "mcp",
+      "file": "docs/registry.kumo.json",
+      "line": 1,
+      "source": "docs/registry.kumo.json"
+    },
+    {
+      "id": "mcp",
+      "file": "src/cli/index.ts",
+      "line": 205,
+      "source": "src/cli/index.ts"
+    },
+    {
+      "id": "mcp",
+      "file": "src/cli/parse.ts",
+      "line": 103,
+      "source": "src/cli/parse.ts"
+    },
+    {
+      "id": "mcp",
+      "file": "src/core/types.ts",
+      "line": 89,
+      "source": "src/core/types.ts"
+    },
+    {
+      "id": "md",
+      "file": "oujiji-engine/src/emit.ts",
+      "line": 19,
+      "source": "oujiji-engine/src/emit.ts"
+    },
+    {
+      "id": "mdash",
+      "file": "src/extract/html.ts",
+      "line": 53,
+      "source": "src/extract/html.ts"
+    },
+    {
+      "id": "microdata",
+      "file": "src/extract/chain.ts",
+      "line": 443,
+      "source": "src/extract/chain.ts"
+    },
+    {
+      "id": "nbsp",
+      "file": "src/extract/html.ts",
+      "line": 51,
+      "source": "src/extract/html.ts"
+    },
+    {
+      "id": "ndash",
+      "file": "src/extract/html.ts",
+      "line": 54,
+      "source": "src/extract/html.ts"
+    },
+    {
+      "id": "null",
+      "file": "src/extract/schema.ts",
+      "line": 25,
+      "source": "src/extract/schema.ts"
+    },
+    {
+      "id": "number",
+      "file": "src/extract/schema.ts",
+      "line": 20,
+      "source": "src/extract/schema.ts"
+    },
+    {
+      "id": "object",
+      "file": "src/extract/schema.ts",
+      "line": 23,
+      "source": "src/extract/schema.ts"
+    },
+    {
+      "id": "ol",
+      "file": "src/extract/markdown.ts",
+      "line": 178,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "p",
+      "file": "src/extract/markdown.ts",
+      "line": 167,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "pre",
+      "file": "src/extract/markdown.ts",
+      "line": 169,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "quot",
+      "file": "src/extract/html.ts",
+      "line": 49,
+      "source": "src/extract/html.ts"
+    },
+    {
+      "id": "rdfa",
+      "file": "src/extract/chain.ts",
+      "line": 444,
+      "source": "src/extract/chain.ts"
+    },
+    {
+      "id": "record",
+      "file": "docs/registry.kumo.json",
+      "line": 1,
+      "source": "docs/registry.kumo.json"
+    },
+    {
+      "id": "record",
+      "file": "src/cli/index.ts",
+      "line": 201,
+      "source": "src/cli/index.ts"
+    },
+    {
+      "id": "record",
+      "file": "src/cli/parse.ts",
+      "line": 91,
+      "source": "src/cli/parse.ts"
+    },
+    {
+      "id": "record",
+      "file": "src/core/types.ts",
+      "line": 89,
+      "source": "src/core/types.ts"
+    },
+    {
+      "id": "rect",
+      "file": "src/record/renderer.ts",
+      "line": 74,
+      "source": "src/record/renderer.ts"
+    },
+    {
+      "id": "replay",
+      "file": "docs/registry.kumo.json",
+      "line": 1,
+      "source": "docs/registry.kumo.json"
+    },
+    {
+      "id": "replay",
+      "file": "src/cli/index.ts",
+      "line": 203,
+      "source": "src/cli/index.ts"
+    },
+    {
+      "id": "replay",
+      "file": "src/cli/parse.ts",
+      "line": 98,
+      "source": "src/cli/parse.ts"
+    },
+    {
+      "id": "replay",
+      "file": "src/core/types.ts",
+      "line": 89,
+      "source": "src/core/types.ts"
+    },
+    {
+      "id": "rss",
+      "file": "src/extract/chain.ts",
+      "line": 448,
+      "source": "src/extract/chain.ts"
+    },
+    {
+      "id": "s",
+      "file": "src/extract/markdown.ts",
+      "line": 86,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "scrape",
+      "file": "docs/registry.kumo.json",
+      "line": 1,
+      "source": "docs/registry.kumo.json"
+    },
+    {
+      "id": "scrape",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 24,
+      "source": "oujiji-engine/src/scan.test.ts"
+    },
+    {
+      "id": "scrape",
+      "file": "src/cli/index.ts",
+      "line": 195,
+      "source": "src/cli/index.ts"
+    },
+    {
+      "id": "scrape",
+      "file": "src/cli/parse.ts",
+      "line": 72,
+      "source": "src/cli/parse.ts"
+    },
+    {
+      "id": "scrape",
+      "file": "src/core/types.ts",
+      "line": 89,
+      "source": "src/core/types.ts"
+    },
+    {
+      "id": "string",
+      "file": "src/extract/schema.ts",
+      "line": 19,
+      "source": "src/extract/schema.ts"
+    },
+    {
+      "id": "strong",
+      "file": "src/extract/markdown.ts",
+      "line": 75,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "table",
+      "file": "src/extract/markdown.ts",
+      "line": 180,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "text",
+      "file": "src/record/renderer.ts",
+      "line": 72,
+      "source": "src/record/renderer.ts"
+    },
+    {
+      "id": "trace",
+      "file": "src/record/renderer.ts",
+      "line": 78,
+      "source": "src/record/renderer.ts"
+    },
+    {
+      "id": "ul",
+      "file": "src/extract/markdown.ts",
+      "line": 176,
+      "source": "src/extract/markdown.ts"
+    },
+    {
+      "id": "yaml",
+      "file": "oujiji-engine/src/emit.ts",
+      "line": 16,
+      "source": "oujiji-engine/src/emit.ts"
+    }
+  ],
+  "docs": [
+    {
+      "path": "HANDOFF.md",
+      "title": "Handoff prompt: implement Kumo (standalone sibling project)",
+      "lines": 218,
+      "headings": [
+        "Handoff prompt: implement Kumo (standalone sibling project)",
+        "Paths (resolve these first)",
+        "Objective",
+        "Hard constraints (non-negotiable)",
+        "Decisions already made",
+        "Research findings you must honor (full detail in `../topos/extensions/kumo/research/`)",
+        "Target layout (rooted at `<kumo>`, not in Topos)",
+        "CLI surface",
+        "Implementation phases (execute in order; gate each)",
+        "Success block",
+        "Working rules"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "README.md",
+      "title": "Kumo",
+      "lines": 108,
+      "headings": [
+        "Kumo",
+        "Relationship to Topos",
+        "Install and run",
+        "From this directory; Bun is the runtime. No npm install is needed.",
+        "Surfaces",
+        "Craw interoperability",
+        "Package exports",
+        "Governance and derived artifacts",
+        "Gates",
+        "Attribution"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "VERIFICATION.md",
+      "title": "Kumo verification evidence (P6 / change.kumo.p6.verify.1)",
+      "lines": 423,
+      "headings": [
+        "Kumo verification evidence (P6 / change.kumo.p6.verify.1)",
+        "Success block under review",
+        "Gate 1 — `bun run check` (exit 0)",
+        "Gate 2 — `bun run test:validate` (exit 0)",
+        "Gate 3 — `bun run doctor --fixture tests/fixtures/site` (exit 0)",
+        "Gate 4 — `npm pack --dry-run` (exit 0)",
+        "Gate 5 — mutation trap (expected exit 1)",
+        "Gate 6 — read-only authority check (exit 0)",
+        "CLI smoke evidence (fixture mode)",
+        "Reviewer verdict",
+        "Independent re-verification (all commands run from `<kumo>`)",
+        "Scenario walkthrough (success block traced through code, not just tests)",
+        "Findings",
+        "Registry.json observation (decided, not a finding)",
+        "Not independently re-run",
+        "Self-fix iteration 2 — critic W2 (change.kumo.p6.selffix.1)",
+        "Fresh critic verdict (iteration 2)"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "contracts/browser-pool-extension-contract.md",
+      "title": "Contract: Browser Pool Extension (Kumo)",
+      "lines": 131,
+      "headings": [
+        "Contract: Browser Pool Extension (Kumo)",
+        "Purpose",
+        "Required shape",
+        "Fields",
+        "Interface rules",
+        "Craw compatibility (verified from the sibling checkout)",
+        "Invariants",
+        "Validation rules",
+        "Authority",
+        "Success",
+        "Prune / change authority"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "contracts/derived-artifacts-contract.md",
+      "title": "Contract: Derived Artifacts",
+      "lines": 60,
+      "headings": [
+        "Contract: Derived Artifacts",
+        "Policy",
+        "Authoring sources",
+        "Emitter shape",
+        "Invariants",
+        "Evidence"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "docs/PLAN.md",
+      "title": "Kumo plan",
+      "lines": 31,
+      "headings": [
+        "Kumo plan",
+        "Delivered phases",
+        "Governance loop",
+        "Boundaries"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "docs/README.md",
+      "title": "Kumo docs — authoring sources",
+      "lines": 29,
+      "headings": [
+        "Kumo docs — authoring sources",
+        "Editing rule"
+      ],
+      "todo": 0,
+      "links": [
+        "../contracts/derived-artifacts-contract.md"
+      ]
+    },
+    {
+      "path": "docs/changelog.csv",
+      "title": "changelog.csv",
+      "lines": 4,
+      "headings": [],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "docs/issues.md",
+      "title": "Kumo issues",
+      "lines": 10,
+      "headings": [
+        "Kumo issues"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "docs/objective.md",
+      "title": "Kumo objective",
+      "lines": 18,
+      "headings": [
+        "Kumo objective",
+        "Non-negotiable constraints"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "docs/questions.md",
+      "title": "Kumo decisions already made",
+      "lines": 17,
+      "headings": [
+        "Kumo decisions already made"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "docs/todo.md",
+      "title": "Kumo todo",
+      "lines": 15,
+      "headings": [
+        "Kumo todo",
+        "Not in scope"
+      ],
+      "todo": 0,
+      "links": []
+    },
+    {
+      "path": "oujiji-engine/README.md",
+      "title": "Oujiji (Kumo)",
+      "lines": 65,
+      "headings": [
+        "Oujiji (Kumo)",
+        "Run",
+        "Derived artifacts",
+        "Inputs",
+        "Outputs (`oujiji-engine/out/`)",
+        "Invariants"
+      ],
+      "todo": 0,
+      "links": []
+    }
+  ],
+  "spine": [
+    {
+      "path": "docs/registry.kumo.json",
+      "format": "json",
+      "keys": [
+        "commands",
+        "nodes",
+        "notice",
+        "project",
+        "schema",
+        "surfaces",
+        "tools"
+      ],
+      "sources": [
+        "agent",
+        "browser.cdp",
+        "browser.page",
+        "cli",
+        "craw-plugin",
+        "crawl",
+        "crawl.frontier",
+        "doctor",
+        "extract.chain",
+        "human.ghost",
+        "human.humanize",
+        "interact",
+        "mcp",
+        "record",
+        "record.frames",
+        "record.screencast",
+        "replay",
+        "scrape",
+        "session.replay",
+        "storage"
+      ]
+    },
+    {
+      "path": "spine/spine.json",
+      "format": "json",
+      "keys": [
+        "authority",
+        "commandIds",
+        "generatedBy",
+        "index",
+        "nodeIds",
+        "notice",
+        "runtimeMirror",
+        "schema",
+        "sources",
+        "surfaceIds",
+        "toolIds"
+      ],
+      "sources": []
+    },
+    {
+      "path": "spine/spine.yaml",
+      "format": "yaml",
+      "keys": [
+        "authority",
+        "commandIds",
+        "generatedBy",
+        "index",
+        "nodeIds",
+        "notice",
+        "runtimeMirror",
+        "schema",
+        "sources",
+        "surfaceIds",
+        "toolIds"
+      ],
+      "sources": [
+        "agent",
+        "browser.cdp",
+        "browser.page",
+        "cli",
+        "craw-plugin",
+        "crawl",
+        "crawl.frontier",
+        "docs/PLAN.md",
+        "docs/objective.md",
+        "docs/registry.kumo.json",
+        "doctor",
+        "extract.chain",
+        "human.ghost",
+        "human.humanize",
+        "interact",
+        "mcp",
+        "record",
+        "record.frames",
+        "record.screencast",
+        "replay",
+        "scrape",
+        "session.replay",
+        "src/core/types.ts",
+        "storage"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "case ${i}",
+      "suite": "oujiji-engine/src/validate.test.ts",
+      "name": "case ${i}",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 21
+    },
+    {
+      "id": "synthetic > alpha works",
+      "suite": "synthetic",
+      "name": "alpha works",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 30
+    },
+    {
+      "id": "synthetic > doctor works",
+      "suite": "synthetic",
+      "name": "doctor works",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 29
+    },
+    {
+      "id": "test.core.doctor > fails when a runtime dependency is declared",
+      "suite": "test.core.doctor",
+      "name": "fails when a runtime dependency is declared",
+      "file": "tests/core.test.ts",
+      "line": 75
+    },
+    {
+      "id": "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "suite": "test.core.doctor",
+      "name": "reports missing browser without failing when a fixture is present",
+      "file": "tests/core.test.ts",
+      "line": 63
+    },
+    {
+      "id": "test.core.fixture > maps the fixed local origin to fixture files",
+      "suite": "test.core.fixture",
+      "name": "maps the fixed local origin to fixture files",
+      "file": "tests/core.test.ts",
+      "line": 45
+    },
+    {
+      "id": "test.core.fixture > rejects external origins and traversal",
+      "suite": "test.core.fixture",
+      "name": "rejects external origins and traversal",
+      "file": "tests/core.test.ts",
+      "line": 54
+    },
+    {
+      "id": "test.core.hash > canonicalizes URLs for stable page ids",
+      "suite": "test.core.hash",
+      "name": "canonicalizes URLs for stable page ids",
+      "file": "tests/core.test.ts",
+      "line": 38
+    },
+    {
+      "id": "test.core.hash > matches known SHA-256 vectors without node:crypto",
+      "suite": "test.core.hash",
+      "name": "matches known SHA-256 vectors without node:crypto",
+      "file": "tests/core.test.ts",
+      "line": 33
+    },
+    {
+      "id": "test.core.output > writes Craw-compatible deterministic artifacts with caps",
+      "suite": "test.core.output",
+      "name": "writes Craw-compatible deterministic artifacts with caps",
+      "file": "tests/core.test.ts",
+      "line": 150
+    },
+    {
+      "id": "test.core.page > enforces strict actionability semantics",
+      "suite": "test.core.page",
+      "name": "enforces strict actionability semantics",
+      "file": "tests/core.test.ts",
+      "line": 116
+    },
+    {
+      "id": "test.core.page > re-resolves strict locators and dispatches CDP input",
+      "suite": "test.core.page",
+      "name": "re-resolves strict locators and dispatches CDP input",
+      "file": "tests/core.test.ts",
+      "line": 123
+    },
+    {
+      "id": "test.core.queue > deduplicates canonically and orders by depth then url",
+      "suite": "test.core.queue",
+      "name": "deduplicates canonically and orders by depth then url",
+      "file": "tests/core.test.ts",
+      "line": 87
+    },
+    {
+      "id": "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
+      "suite": "test.core.scheduler",
+      "name": "applies per-domain delay on the injected clock and preserves input order",
+      "file": "tests/core.test.ts",
+      "line": 103
+    },
+    {
+      "id": "test.craw-plugin.manifest > contains every verified required field and a valid id",
+      "suite": "test.craw-plugin.manifest",
+      "name": "contains every verified required field and a valid id",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 9
+    },
+    {
+      "id": "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "suite": "test.craw-plugin.manifest",
+      "name": "exports hooks on the default plugin object, not just manifest()",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 22
+    },
+    {
+      "id": "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "suite": "test.craw-plugin.records",
+      "name": "honors maxPages, maxRecords and rejects file urls",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 45
+    },
+    {
+      "id": "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "suite": "test.craw-plugin.records",
+      "name": "returns exactly { records, errors } with Craw-shaped records",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 31
+    },
+    {
+      "id": "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "suite": "test.craw-plugin.records",
+      "name": "runs the advertised run and doctor endpoints deterministically",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 53
+    },
+    {
+      "id": "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "suite": "test.crawl.determinism",
+      "name": "crawls the fixture site byte-identically without revisits or private pages",
+      "file": "tests/crawl.test.ts",
+      "line": 191
+    },
+    {
+      "id": "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "suite": "test.crawl.determinism",
+      "name": "honors Retry-After through the virtual clock and records denied/quota errors",
+      "file": "tests/crawl.test.ts",
+      "line": 255
+    },
+    {
+      "id": "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "suite": "test.crawl.determinism",
+      "name": "paces pages per domain without sleeping before the first fetch",
+      "file": "tests/crawl.test.ts",
+      "line": 233
+    },
+    {
+      "id": "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "suite": "test.crawl.determinism",
+      "name": "seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "file": "tests/crawl.test.ts",
+      "line": 290
+    },
+    {
+      "id": "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "suite": "test.crawl.frontier",
+      "name": "canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "file": "tests/crawl.test.ts",
+      "line": 97
+    },
+    {
+      "id": "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "suite": "test.crawl.frontier",
+      "name": "honors robots disallow for the private fixture page",
+      "file": "tests/crawl.test.ts",
+      "line": 120
+    },
+    {
+      "id": "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "suite": "test.crawl.frontier",
+      "name": "orders breadth-first by depth then lexicographic URL and enforces depth",
+      "file": "tests/crawl.test.ts",
+      "line": 82
+    },
+    {
+      "id": "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "suite": "test.crawl.frontier",
+      "name": "rejects file URLs and external hosts while localOnly is true",
+      "file": "tests/crawl.test.ts",
+      "line": 109
+    },
+    {
+      "id": "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "suite": "test.crawl.robots",
+      "name": "parses allow, disallow, sitemap and crawl-delay deterministically",
+      "file": "tests/crawl.test.ts",
+      "line": 131
+    },
+    {
+      "id": "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "suite": "test.crawl.robots",
+      "name": "parses sitemap/feed fixtures and extracts same-origin links only",
+      "file": "tests/crawl.test.ts",
+      "line": 157
+    },
+    {
+      "id": "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "suite": "test.crawl.robots",
+      "name": "uses longest-prefix matching, allow tie-break and empty-robots default",
+      "file": "tests/crawl.test.ts",
+      "line": 143
+    },
+    {
+      "id": "test.extract.adaptive > chooses by text similarity deterministically",
+      "suite": "test.extract.adaptive",
+      "name": "chooses by text similarity deterministically",
+      "file": "tests/extract.test.ts",
+      "line": 163
+    },
+    {
+      "id": "test.extract.adaptive > returns null when no candidate matches",
+      "suite": "test.extract.adaptive",
+      "name": "returns null when no candidate matches",
+      "file": "tests/extract.test.ts",
+      "line": 190
+    },
+    {
+      "id": "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "suite": "test.extract.adaptive",
+      "name": "supports tag[attr=value] selectors with attribute and text hints",
+      "file": "tests/extract.test.ts",
+      "line": 177
+    },
+    {
+      "id": "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+      "suite": "test.extract.chain",
+      "name": "DOM heuristic fallback yields excerpt on a tiny custom document",
+      "file": "tests/extract.test.ts",
+      "line": 71
+    },
+    {
+      "id": "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+      "suite": "test.extract.chain",
+      "name": "JSON-LD wins on index.html with a jsonld extractedBy",
+      "file": "tests/extract.test.ts",
+      "line": 29
+    },
+    {
+      "id": "test.extract.chain > RDFa yields the headline as the extracted name",
+      "suite": "test.extract.chain",
+      "name": "RDFa yields the headline as the extracted name",
+      "file": "tests/extract.test.ts",
+      "line": 47
+    },
+    {
+      "id": "test.extract.chain > RSS feed.xml yields the rss source and a Feed Entry title",
+      "suite": "test.extract.chain",
+      "name": "RSS feed.xml yields the rss source and a Feed Entry title",
+      "file": "tests/extract.test.ts",
+      "line": 62
+    },
+    {
+      "id": "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+      "suite": "test.extract.chain",
+      "name": "embedded __NEXT_DATA__ state yields the embedded product",
+      "file": "tests/extract.test.ts",
+      "line": 54
+    },
+    {
+      "id": "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "suite": "test.extract.chain",
+      "name": "extractPageRecord is deterministic and satisfies PageRecord rules",
+      "file": "tests/extract.test.ts",
+      "line": 98
+    },
+    {
+      "id": "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "suite": "test.extract.chain",
+      "name": "fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "file": "tests/extract.test.ts",
+      "line": 80
+    },
+    {
+      "id": "test.extract.chain > schema.org microdata yields Ada Lovelace",
+      "suite": "test.extract.chain",
+      "name": "schema.org microdata yields Ada Lovelace",
+      "file": "tests/extract.test.ts",
+      "line": 39
+    },
+    {
+      "id": "test.extract.chain > tokenizes void tags, comments and entities without a dependency",
+      "suite": "test.extract.chain",
+      "name": "tokenizes void tags, comments and entities without a dependency",
+      "file": "tests/extract.test.ts",
+      "line": 90
+    },
+    {
+      "id": "test.extract.markdown > preserves structure and strips header/footer boilerplate",
+      "suite": "test.extract.markdown",
+      "name": "preserves structure and strips header/footer boilerplate",
+      "file": "tests/extract.test.ts",
+      "line": 147
+    },
+    {
+      "id": "test.extract.schema > reports sorted missing and wrong-typed fields without a model call",
+      "suite": "test.extract.schema",
+      "name": "reports sorted missing and wrong-typed fields without a model call",
+      "file": "tests/extract.test.ts",
+      "line": 132
+    },
+    {
+      "id": "test.extract.schema > returns no errors for valid fields",
+      "suite": "test.extract.schema",
+      "name": "returns no errors for valid fields",
+      "file": "tests/extract.test.ts",
+      "line": 121
+    },
+    {
+      "id": "test.extract.schema > returns no errors when no schema is supplied",
+      "suite": "test.extract.schema",
+      "name": "returns no errors when no schema is supplied",
+      "file": "tests/extract.test.ts",
+      "line": 141
+    },
+    {
+      "id": "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "suite": "test.human.ghost",
+      "name": "click orders moves, hesitate, press and release with explicit details",
+      "file": "tests/human.test.ts",
+      "line": 123
+    },
+    {
+      "id": "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "suite": "test.human.ghost",
+      "name": "exposes deterministic Fitts, anchor and box-sampling primitives",
+      "file": "tests/human.test.ts",
+      "line": 88
+    },
+    {
+      "id": "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction",
+      "suite": "test.human.ghost",
+      "name": "long moves are bounded, monotonic and include an overshoot correction",
+      "file": "tests/human.test.ts",
+      "line": 101
+    },
+    {
+      "id": "test.human.ghost > repeated moves never grow the trace beyond the 512-event cap",
+      "suite": "test.human.ghost",
+      "name": "repeated moves never grow the trace beyond the 512-event cap",
+      "file": "tests/human.test.ts",
+      "line": 157
+    },
+    {
+      "id": "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100",
+      "suite": "test.human.ghost",
+      "name": "wheelSteps clamps speed and emits one event at speed 100",
+      "file": "tests/human.test.ts",
+      "line": 147
+    },
+    {
+      "id": "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses",
+      "suite": "test.human.humanize",
+      "name": "typing is bounded, jittered and deterministic with mistakes and space pauses",
+      "file": "tests/human.test.ts",
+      "line": 168
+    },
+    {
+      "id": "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "suite": "test.human.seed",
+      "name": "plain profile emits a deterministic, bounded trace",
+      "file": "tests/human.test.ts",
+      "line": 76
+    },
+    {
+      "id": "test.human.seed > same seed and action sequence produce identical trace JSON and hash",
+      "suite": "test.human.seed",
+      "name": "same seed and action sequence produce identical trace JSON and hash",
+      "file": "tests/human.test.ts",
+      "line": 25
+    },
+    {
+      "id": "test.human.seed > seeded RNG streams, inclusive ints and forks are deterministic",
+      "suite": "test.human.seed",
+      "name": "seeded RNG streams, inclusive ints and forks are deterministic",
+      "file": "tests/human.test.ts",
+      "line": 51
+    },
+    {
+      "id": "test.oujiji.docs.emit > adds canonical rows exactly once inside the status regions",
+      "suite": "test.oujiji.docs.emit",
+      "name": "adds canonical rows exactly once inside the status regions",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 42
+    },
+    {
+      "id": "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "suite": "test.oujiji.docs.emit",
+      "name": "is idempotent: a second generation produces byte-identical docs",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 61
+    },
+    {
+      "id": "test.oujiji.docs.emit > names the file when a status marker is missing",
+      "suite": "test.oujiji.docs.emit",
+      "name": "names the file when a status marker is missing",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 69
+    },
+    {
+      "id": "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "suite": "test.oujiji.docs.emit",
+      "name": "preserves unmarked bytes, existing rows and the changelog header",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 50
+    },
+    {
+      "id": "test.oujiji.emit.plan > classifies create, unchanged and update rows and sorts by path",
+      "suite": "test.oujiji.emit.plan",
+      "name": "classifies create, unchanged and update rows and sorts by path",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 19
+    },
+    {
+      "id": "test.oujiji.emit.plan > preserves markers when replacing a fenced region",
+      "suite": "test.oujiji.emit.plan",
+      "name": "preserves markers when replacing a fenced region",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 53
+    },
+    {
+      "id": "test.oujiji.emit.plan > rejects undeclared outputs and duplicate path claims",
+      "suite": "test.oujiji.emit.plan",
+      "name": "rejects undeclared outputs and duplicate path claims",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 33
+    },
+    {
+      "id": "test.oujiji.emit.plan > renders a deterministic plan with no environment or clock data",
+      "suite": "test.oujiji.emit.plan",
+      "name": "renders a deterministic plan with no environment or clock data",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 42
+    },
+    {
+      "id": "test.oujiji.emit.plan > requires generated blobs to carry the marker",
+      "suite": "test.oujiji.emit.plan",
+      "name": "requires generated blobs to carry the marker",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 60
+    },
+    {
+      "id": "test.oujiji.engine.emit > derives a sorted self-description from engine sources",
+      "suite": "test.oujiji.engine.emit",
+      "name": "derives a sorted self-description from engine sources",
+      "file": "oujiji-engine/src/emit-engine.test.ts",
+      "line": 21
+    },
+    {
+      "id": "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "suite": "test.oujiji.engine.emit",
+      "name": "is byte-stable and declares only its own output",
+      "file": "oujiji-engine/src/emit-engine.test.ts",
+      "line": 36
+    },
+    {
+      "id": "test.oujiji.engine.emit > uses fixed fallback values for an empty file map",
+      "suite": "test.oujiji.engine.emit",
+      "name": "uses fixed fallback values for an empty file map",
+      "file": "oujiji-engine/src/emit-engine.test.ts",
+      "line": 30
+    },
+    {
+      "id": "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "suite": "test.oujiji.scan",
+      "name": "builds a sorted Kumo inventory with counts and no fabricated records",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 70
+    },
+    {
+      "id": "test.oujiji.scan > classifies matrix rows as covered, untested or planned",
+      "suite": "test.oujiji.scan",
+      "name": "classifies matrix rows as covered, untested or planned",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 81
+    },
+    {
+      "id": "test.oujiji.scan > collects command ids from dispatch and the registry without duplicates",
+      "suite": "test.oujiji.scan",
+      "name": "collects command ids from dispatch and the registry without duplicates",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 45
+    },
+    {
+      "id": "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "suite": "test.oujiji.scan",
+      "name": "collects docs and bun:test suites with stable ids",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 61
+    },
+    {
+      "id": "test.oujiji.scan > collects functions and arrows in path order with an exported flag",
+      "suite": "test.oujiji.scan",
+      "name": "collects functions and arrows in path order with an exported flag",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 38
+    },
+    {
+      "id": "test.oujiji.scan > collects registry features sorted by group and id",
+      "suite": "test.oujiji.scan",
+      "name": "collects registry features sorted by group and id",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 51
+    },
+    {
+      "id": "test.oujiji.spine.emit > declares exactly the spine outputs and the required metadata",
+      "suite": "test.oujiji.spine.emit",
+      "name": "declares exactly the spine outputs and the required metadata",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 103
+    },
+    {
+      "id": "test.oujiji.spine.emit > derives exactly the sorted ids and sorted JSON keys from a small registry",
+      "suite": "test.oujiji.spine.emit",
+      "name": "derives exactly the sorted ids and sorted JSON keys from a small registry",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 33
+    },
+    {
+      "id": "test.oujiji.spine.emit > emits a marked YAML file containing each derived id exactly once",
+      "suite": "test.oujiji.spine.emit",
+      "name": "emits a marked YAML file containing each derived id exactly once",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 71
+    },
+    {
+      "id": "test.oujiji.spine.emit > invents no ids that are absent from the authority",
+      "suite": "test.oujiji.spine.emit",
+      "name": "invents no ids that are absent from the authority",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 53
+    },
+    {
+      "id": "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
+      "suite": "test.oujiji.spine.emit",
+      "name": "produces byte-identical output on repeated generation",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 89
+    },
+    {
+      "id": "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "suite": "test.oujiji.spine.emit",
+      "name": "throws with the input path when the registry is missing or unparseable",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 96
+    },
+    {
+      "id": "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
+      "suite": "test.oujiji.validate",
+      "name": "fails when the deterministic test count is below the configured minimum",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 58
+    },
+    {
+      "id": "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "suite": "test.oujiji.validate",
+      "name": "fails with the exact id when a required document is missing",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 34
+    },
+    {
+      "id": "test.oujiji.validate > only one",
+      "suite": "test.oujiji.validate",
+      "name": "only one",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 60
+    },
+    {
+      "id": "test.oujiji.validate > passes on a clean synthetic tree",
+      "suite": "test.oujiji.validate",
+      "name": "passes on a clean synthetic tree",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 27
+    },
+    {
+      "id": "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "suite": "test.oujiji.validate",
+      "name": "reports an unparseable spine blob with its path",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 66
+    },
+    {
+      "id": "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "suite": "test.oujiji.validate",
+      "name": "warns about an unresolved relative doc link but does not fail",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 42
+    },
+    {
+      "id": "test.oujiji.validate > warns when a configured surface is absent from the spine",
+      "suite": "test.oujiji.validate",
+      "name": "warns when a configured surface is absent from the spine",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 50
+    },
+    {
+      "id": "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "suite": "test.record.frames",
+      "name": "feeds an inclusive range to a pluggable encoder",
+      "file": "tests/record.test.ts",
+      "line": 119
+    },
+    {
+      "id": "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "suite": "test.record.frames",
+      "name": "image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "file": "tests/record.test.ts",
+      "line": 101
+    },
+    {
+      "id": "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "suite": "test.record.frames",
+      "name": "rejects duplicate and out-of-range frame indexes",
+      "file": "tests/record.test.ts",
+      "line": 58
+    },
+    {
+      "id": "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "suite": "test.record.frames",
+      "name": "renderFrame is pure per index, escapes text and differs across frames",
+      "file": "tests/record.test.ts",
+      "line": 76
+    },
+    {
+      "id": "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "suite": "test.record.frames",
+      "name": "renderFrameRange is inclusive and invalid indexes throw",
+      "file": "tests/record.test.ts",
+      "line": 94
+    },
+    {
+      "id": "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "suite": "test.record.frames",
+      "name": "serializes twice byte-identically and round-trips through parse",
+      "file": "tests/record.test.ts",
+      "line": 50
+    },
+    {
+      "id": "test.record.replay > is pure and needs no network or browser handle",
+      "suite": "test.record.replay",
+      "name": "is pure and needs no network or browser handle",
+      "file": "tests/record.test.ts",
+      "line": 140
+    },
+    {
+      "id": "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "suite": "test.record.replay",
+      "name": "returns frames in index order with hashes matching the renderer",
+      "file": "tests/record.test.ts",
+      "line": 128
+    },
+    {
+      "id": "test.record.screencast > records injected chunks and reports deterministic:false",
+      "suite": "test.record.screencast",
+      "name": "records injected chunks and reports deterministic:false",
+      "file": "tests/record.test.ts",
+      "line": 184
+    },
+    {
+      "id": "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "suite": "test.record.screencast",
+      "name": "selects the first supported MIME type from the preferred list",
+      "file": "tests/record.test.ts",
+      "line": 173
+    },
+    {
+      "id": "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "suite": "test.record.screencast",
+      "name": "throws an explicit error when display capture permission is denied",
+      "file": "tests/record.test.ts",
+      "line": 211
+    },
+    {
+      "id": "test.surfaces.cli > returns a usage error for an unknown command",
+      "suite": "test.surfaces.cli",
+      "name": "returns a usage error for an unknown command",
+      "file": "tests/surfaces.test.ts",
+      "line": 75
+    },
+    {
+      "id": "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "suite": "test.surfaces.cli",
+      "name": "runs doctor and scrape through the CLI dispatcher",
+      "file": "tests/surfaces.test.ts",
+      "line": 67
+    },
+    {
+      "id": "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "suite": "test.surfaces.mcp",
+      "name": "calls a tool deterministically through an in-memory transport",
+      "file": "tests/surfaces.test.ts",
+      "line": 37
+    },
+    {
+      "id": "test.surfaces.mcp > reports unknown tools without throwing",
+      "suite": "test.surfaces.mcp",
+      "name": "reports unknown tools without throwing",
+      "file": "tests/surfaces.test.ts",
+      "line": 58
+    },
+    {
+      "id": "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
+      "suite": "test.surfaces.shared-ids",
+      "name": "honors --headed as the opt-out of default headless mode",
+      "file": "tests/surfaces.test.ts",
+      "line": 26
+    },
+    {
+      "id": "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
+      "suite": "test.surfaces.shared-ids",
+      "name": "rejects ambiguous or invalid flags",
+      "file": "tests/surfaces.test.ts",
+      "line": 20
+    },
+    {
+      "id": "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "suite": "test.surfaces.shared-ids",
+      "name": "uses the same ids for CLI, agent descriptors and MCP",
+      "file": "tests/surfaces.test.ts",
+      "line": 13
+    },
+    {
+      "id": "test.validate.gates > reproduces the success block with no failures",
+      "suite": "test.validate.gates",
+      "name": "reproduces the success block with no failures",
+      "file": "tests/validate.test.ts",
+      "line": 5
+    },
+    {
+      "id": "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "suite": "test.validate.mutation-trap",
+      "name": "names the broken capability when an expected hash is wrong",
+      "file": "tests/validate.test.ts",
+      "line": 15
+    },
+    {
+      "id": "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "suite": "test.validate.mutation-trap",
+      "name": "traps record and interact capabilities independently",
+      "file": "tests/validate.test.ts",
+      "line": 21
+    }
+  ],
+  "definitionsOfSuccess": [
+    {
+      "id": "HANDOFF.md:110",
+      "source": "doc",
+      "statement": "never label it deterministic.",
+      "file": "HANDOFF.md",
+      "line": 110
+    },
+    {
+      "id": "HANDOFF.md:130",
+      "source": "doc",
+      "statement": "do not add craw as",
+      "file": "HANDOFF.md",
+      "line": 130
+    },
+    {
+      "id": "HANDOFF.md:214",
+      "source": "doc",
+      "statement": "never weakens an",
+      "file": "HANDOFF.md",
+      "line": 214
+    },
+    {
+      "id": "HANDOFF.md:216",
+      "source": "doc",
+      "statement": "never in the default suite.",
+      "file": "HANDOFF.md",
+      "line": 216
+    },
+    {
+      "id": "HANDOFF.md:27",
+      "source": "doc",
+      "statement": "Never edit anything under `../topos` or",
+      "file": "HANDOFF.md",
+      "line": 27
+    },
+    {
+      "id": "HANDOFF.md:40",
+      "source": "doc",
+      "statement": "Never run",
+      "file": "HANDOFF.md",
+      "line": 40
+    },
+    {
+      "id": "HANDOFF.md:41",
+      "source": "doc",
+      "statement": "never add them to any `package.json`, never add `node_modules`.",
+      "file": "HANDOFF.md",
+      "line": 41
+    },
+    {
+      "id": "HANDOFF.md:54",
+      "source": "doc",
+      "statement": "Never edit an authority to make a test pass.",
+      "file": "HANDOFF.md",
+      "line": 54
+    },
+    {
+      "id": "HANDOFF.md:57",
+      "source": "doc",
+      "statement": "never hand-edit them. Optionally run `cd ../topos && bun run validate` read-only to",
+      "file": "HANDOFF.md",
+      "line": 57
+    },
+    {
+      "id": "HANDOFF.md:61",
+      "source": "doc",
+      "statement": "do not let",
+      "file": "HANDOFF.md",
+      "line": 61
+    },
+    {
+      "id": "HANDOFF.md:63",
+      "source": "doc",
+      "statement": "Never skip a phase.",
+      "file": "HANDOFF.md",
+      "line": 63
+    },
+    {
+      "id": "HANDOFF.md:81",
+      "source": "doc",
+      "statement": "do NOT vendor their code**;",
+      "file": "HANDOFF.md",
+      "line": 81
+    },
+    {
+      "id": "HANDOFF.md:9",
+      "source": "doc",
+      "statement": "never edit**.",
+      "file": "HANDOFF.md",
+      "line": 9
+    },
+    {
+      "id": "HANDOFF.md:96",
+      "source": "doc",
+      "statement": "never locator resolution, actionability, artifacts, or interception. No evasion",
+      "file": "HANDOFF.md",
+      "line": 96
+    },
+    {
+      "id": "README.md:44",
+      "source": "doc",
+      "statement": "never hidden between calls.",
+      "file": "README.md",
+      "line": 44
+    },
+    {
+      "id": "README.md:79",
+      "source": "doc",
+      "statement": "Never hand-edit a derived file: change `docs/` and run `bun run emit:write -- change.<approved-id>`.",
+      "file": "README.md",
+      "line": 79
+    },
+    {
+      "id": "README.md:96",
+      "source": "doc",
+      "statement": "never part of the default suite. Generated",
+      "file": "README.md",
+      "line": 96
+    },
+    {
+      "id": "VERIFICATION.md:290",
+      "source": "doc",
+      "statement": "do not prove output equals the hash printed there. Proof: `bun scripts/validate.ts`",
+      "file": "VERIFICATION.md",
+      "line": 290
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:1",
+      "source": "doc",
+      "statement": "Do not edit the authority. -->",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 1
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:105",
+      "source": "doc",
+      "statement": "never authors the work it reviews.",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 105
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:130",
+      "source": "doc",
+      "statement": "never weakens an assertion to clear a gate.",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 130
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:41",
+      "source": "doc",
+      "statement": "never dependencies. |",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 41
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:5",
+      "source": "doc",
+      "statement": "success criteria for the Kumo browser/UI testing pool extension.",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 5
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:60",
+      "source": "doc",
+      "statement": "never imports craw at runtime.",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 60
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:90",
+      "source": "doc",
+      "statement": "never hand-edited; only authoring sources change.",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 90
+    },
+    {
+      "id": "contracts/derived-artifacts-contract.md:15",
+      "source": "doc",
+      "statement": "never be hand-edited. Change the authoring source and run the emitter.",
+      "file": "contracts/derived-artifacts-contract.md",
+      "line": 15
+    },
+    {
+      "id": "contracts/derived-artifacts-contract.md:49",
+      "source": "doc",
+      "statement": "do not edit`. |",
+      "file": "contracts/derived-artifacts-contract.md",
+      "line": 49
+    },
+    {
+      "id": "contracts/derived-artifacts-contract.md:9",
+      "source": "doc",
+      "statement": "never edited. The browser-pool contract remains the",
+      "file": "contracts/derived-artifacts-contract.md",
+      "line": 9
+    },
+    {
+      "id": "docs/PLAN.md:30",
+      "source": "doc",
+      "statement": "never dependent on the engine.",
+      "file": "docs/PLAN.md",
+      "line": 30
+    },
+    {
+      "id": "docs/README.md:26",
+      "source": "doc",
+      "statement": "Never hand-edit `spine/spine.json`, `spine/spine.yaml`, `oujiji-engine/spec.json` or",
+      "file": "docs/README.md",
+      "line": 26
+    },
+    {
+      "id": "docs/objective.md:8",
+      "source": "doc",
+      "statement": "never installed or imported; their ideas are",
+      "file": "docs/objective.md",
+      "line": 8
+    },
+    {
+      "id": "oujiji-engine/README.md:41",
+      "source": "doc",
+      "statement": "acceptance criteria, decisions |",
+      "file": "oujiji-engine/README.md",
+      "line": 41
+    },
+    {
+      "id": "oujiji-engine/README.md:64",
+      "source": "doc",
+      "statement": "do not edit`; never hand-edit it.",
+      "file": "oujiji-engine/README.md",
+      "line": 64
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-docs.test.ts:42",
+      "source": "test",
+      "statement": "test.oujiji.docs.emit > adds canonical rows exactly once inside the status regions",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 42
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-docs.test.ts:50",
+      "source": "test",
+      "statement": "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 50
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-docs.test.ts:61",
+      "source": "test",
+      "statement": "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 61
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-docs.test.ts:69",
+      "source": "test",
+      "statement": "test.oujiji.docs.emit > names the file when a status marker is missing",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 69
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-engine.test.ts:21",
+      "source": "test",
+      "statement": "test.oujiji.engine.emit > derives a sorted self-description from engine sources",
+      "file": "oujiji-engine/src/emit-engine.test.ts",
+      "line": 21
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-engine.test.ts:30",
+      "source": "test",
+      "statement": "test.oujiji.engine.emit > uses fixed fallback values for an empty file map",
+      "file": "oujiji-engine/src/emit-engine.test.ts",
+      "line": 30
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-engine.test.ts:36",
+      "source": "test",
+      "statement": "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "file": "oujiji-engine/src/emit-engine.test.ts",
+      "line": 36
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:103",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > declares exactly the spine outputs and the required metadata",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 103
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:33",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > derives exactly the sorted ids and sorted JSON keys from a small registry",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 33
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:53",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > invents no ids that are absent from the authority",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 53
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:71",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > emits a marked YAML file containing each derived id exactly once",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 71
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:89",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 89
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:96",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 96
+    },
+    {
+      "id": "test:oujiji-engine/src/emit.test.ts:19",
+      "source": "test",
+      "statement": "test.oujiji.emit.plan > classifies create, unchanged and update rows and sorts by path",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 19
+    },
+    {
+      "id": "test:oujiji-engine/src/emit.test.ts:33",
+      "source": "test",
+      "statement": "test.oujiji.emit.plan > rejects undeclared outputs and duplicate path claims",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 33
+    },
+    {
+      "id": "test:oujiji-engine/src/emit.test.ts:42",
+      "source": "test",
+      "statement": "test.oujiji.emit.plan > renders a deterministic plan with no environment or clock data",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 42
+    },
+    {
+      "id": "test:oujiji-engine/src/emit.test.ts:53",
+      "source": "test",
+      "statement": "test.oujiji.emit.plan > preserves markers when replacing a fenced region",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 53
+    },
+    {
+      "id": "test:oujiji-engine/src/emit.test.ts:60",
+      "source": "test",
+      "statement": "test.oujiji.emit.plan > requires generated blobs to carry the marker",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 60
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:29",
+      "source": "test",
+      "statement": "synthetic > doctor works",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 29
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:30",
+      "source": "test",
+      "statement": "synthetic > alpha works",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 30
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:38",
+      "source": "test",
+      "statement": "test.oujiji.scan > collects functions and arrows in path order with an exported flag",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 38
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:45",
+      "source": "test",
+      "statement": "test.oujiji.scan > collects command ids from dispatch and the registry without duplicates",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 45
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:51",
+      "source": "test",
+      "statement": "test.oujiji.scan > collects registry features sorted by group and id",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 51
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:61",
+      "source": "test",
+      "statement": "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 61
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:70",
+      "source": "test",
+      "statement": "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 70
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:81",
+      "source": "test",
+      "statement": "test.oujiji.scan > classifies matrix rows as covered, untested or planned",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 81
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:21",
+      "source": "test",
+      "statement": "case ${i}",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 21
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:27",
+      "source": "test",
+      "statement": "test.oujiji.validate > passes on a clean synthetic tree",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 27
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:34",
+      "source": "test",
+      "statement": "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 34
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:42",
+      "source": "test",
+      "statement": "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 42
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:50",
+      "source": "test",
+      "statement": "test.oujiji.validate > warns when a configured surface is absent from the spine",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 50
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:58",
+      "source": "test",
+      "statement": "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 58
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:60",
+      "source": "test",
+      "statement": "test.oujiji.validate > only one",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 60
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:66",
+      "source": "test",
+      "statement": "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 66
+    },
+    {
+      "id": "test:tests/core.test.ts:103",
+      "source": "test",
+      "statement": "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
+      "file": "tests/core.test.ts",
+      "line": 103
+    },
+    {
+      "id": "test:tests/core.test.ts:116",
+      "source": "test",
+      "statement": "test.core.page > enforces strict actionability semantics",
+      "file": "tests/core.test.ts",
+      "line": 116
+    },
+    {
+      "id": "test:tests/core.test.ts:123",
+      "source": "test",
+      "statement": "test.core.page > re-resolves strict locators and dispatches CDP input",
+      "file": "tests/core.test.ts",
+      "line": 123
+    },
+    {
+      "id": "test:tests/core.test.ts:150",
+      "source": "test",
+      "statement": "test.core.output > writes Craw-compatible deterministic artifacts with caps",
+      "file": "tests/core.test.ts",
+      "line": 150
+    },
+    {
+      "id": "test:tests/core.test.ts:33",
+      "source": "test",
+      "statement": "test.core.hash > matches known SHA-256 vectors without node:crypto",
+      "file": "tests/core.test.ts",
+      "line": 33
+    },
+    {
+      "id": "test:tests/core.test.ts:38",
+      "source": "test",
+      "statement": "test.core.hash > canonicalizes URLs for stable page ids",
+      "file": "tests/core.test.ts",
+      "line": 38
+    },
+    {
+      "id": "test:tests/core.test.ts:45",
+      "source": "test",
+      "statement": "test.core.fixture > maps the fixed local origin to fixture files",
+      "file": "tests/core.test.ts",
+      "line": 45
+    },
+    {
+      "id": "test:tests/core.test.ts:54",
+      "source": "test",
+      "statement": "test.core.fixture > rejects external origins and traversal",
+      "file": "tests/core.test.ts",
+      "line": 54
+    },
+    {
+      "id": "test:tests/core.test.ts:63",
+      "source": "test",
+      "statement": "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "file": "tests/core.test.ts",
+      "line": 63
+    },
+    {
+      "id": "test:tests/core.test.ts:75",
+      "source": "test",
+      "statement": "test.core.doctor > fails when a runtime dependency is declared",
+      "file": "tests/core.test.ts",
+      "line": 75
+    },
+    {
+      "id": "test:tests/core.test.ts:87",
+      "source": "test",
+      "statement": "test.core.queue > deduplicates canonically and orders by depth then url",
+      "file": "tests/core.test.ts",
+      "line": 87
+    },
+    {
+      "id": "test:tests/craw-plugin.test.ts:22",
+      "source": "test",
+      "statement": "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 22
+    },
+    {
+      "id": "test:tests/craw-plugin.test.ts:31",
+      "source": "test",
+      "statement": "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 31
+    },
+    {
+      "id": "test:tests/craw-plugin.test.ts:45",
+      "source": "test",
+      "statement": "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 45
+    },
+    {
+      "id": "test:tests/craw-plugin.test.ts:53",
+      "source": "test",
+      "statement": "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 53
+    },
+    {
+      "id": "test:tests/craw-plugin.test.ts:9",
+      "source": "test",
+      "statement": "test.craw-plugin.manifest > contains every verified required field and a valid id",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 9
+    },
+    {
+      "id": "test:tests/crawl.test.ts:109",
+      "source": "test",
+      "statement": "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "file": "tests/crawl.test.ts",
+      "line": 109
+    },
+    {
+      "id": "test:tests/crawl.test.ts:120",
+      "source": "test",
+      "statement": "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "file": "tests/crawl.test.ts",
+      "line": 120
+    },
+    {
+      "id": "test:tests/crawl.test.ts:131",
+      "source": "test",
+      "statement": "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "file": "tests/crawl.test.ts",
+      "line": 131
+    },
+    {
+      "id": "test:tests/crawl.test.ts:143",
+      "source": "test",
+      "statement": "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "file": "tests/crawl.test.ts",
+      "line": 143
+    },
+    {
+      "id": "test:tests/crawl.test.ts:157",
+      "source": "test",
+      "statement": "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "file": "tests/crawl.test.ts",
+      "line": 157
+    },
+    {
+      "id": "test:tests/crawl.test.ts:191",
+      "source": "test",
+      "statement": "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "file": "tests/crawl.test.ts",
+      "line": 191
+    },
+    {
+      "id": "test:tests/crawl.test.ts:233",
+      "source": "test",
+      "statement": "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "file": "tests/crawl.test.ts",
+      "line": 233
+    },
+    {
+      "id": "test:tests/crawl.test.ts:255",
+      "source": "test",
+      "statement": "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "file": "tests/crawl.test.ts",
+      "line": 255
+    },
+    {
+      "id": "test:tests/crawl.test.ts:290",
+      "source": "test",
+      "statement": "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "file": "tests/crawl.test.ts",
+      "line": 290
+    },
+    {
+      "id": "test:tests/crawl.test.ts:82",
+      "source": "test",
+      "statement": "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "file": "tests/crawl.test.ts",
+      "line": 82
+    },
+    {
+      "id": "test:tests/crawl.test.ts:97",
+      "source": "test",
+      "statement": "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "file": "tests/crawl.test.ts",
+      "line": 97
+    },
+    {
+      "id": "test:tests/extract.test.ts:121",
+      "source": "test",
+      "statement": "test.extract.schema > returns no errors for valid fields",
+      "file": "tests/extract.test.ts",
+      "line": 121
+    },
+    {
+      "id": "test:tests/extract.test.ts:132",
+      "source": "test",
+      "statement": "test.extract.schema > reports sorted missing and wrong-typed fields without a model call",
+      "file": "tests/extract.test.ts",
+      "line": 132
+    },
+    {
+      "id": "test:tests/extract.test.ts:141",
+      "source": "test",
+      "statement": "test.extract.schema > returns no errors when no schema is supplied",
+      "file": "tests/extract.test.ts",
+      "line": 141
+    },
+    {
+      "id": "test:tests/extract.test.ts:147",
+      "source": "test",
+      "statement": "test.extract.markdown > preserves structure and strips header/footer boilerplate",
+      "file": "tests/extract.test.ts",
+      "line": 147
+    },
+    {
+      "id": "test:tests/extract.test.ts:163",
+      "source": "test",
+      "statement": "test.extract.adaptive > chooses by text similarity deterministically",
+      "file": "tests/extract.test.ts",
+      "line": 163
+    },
+    {
+      "id": "test:tests/extract.test.ts:177",
+      "source": "test",
+      "statement": "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "file": "tests/extract.test.ts",
+      "line": 177
+    },
+    {
+      "id": "test:tests/extract.test.ts:190",
+      "source": "test",
+      "statement": "test.extract.adaptive > returns null when no candidate matches",
+      "file": "tests/extract.test.ts",
+      "line": 190
+    },
+    {
+      "id": "test:tests/extract.test.ts:29",
+      "source": "test",
+      "statement": "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+      "file": "tests/extract.test.ts",
+      "line": 29
+    },
+    {
+      "id": "test:tests/extract.test.ts:39",
+      "source": "test",
+      "statement": "test.extract.chain > schema.org microdata yields Ada Lovelace",
+      "file": "tests/extract.test.ts",
+      "line": 39
+    },
+    {
+      "id": "test:tests/extract.test.ts:47",
+      "source": "test",
+      "statement": "test.extract.chain > RDFa yields the headline as the extracted name",
+      "file": "tests/extract.test.ts",
+      "line": 47
+    },
+    {
+      "id": "test:tests/extract.test.ts:54",
+      "source": "test",
+      "statement": "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+      "file": "tests/extract.test.ts",
+      "line": 54
+    },
+    {
+      "id": "test:tests/extract.test.ts:62",
+      "source": "test",
+      "statement": "test.extract.chain > RSS feed.xml yields the rss source and a Feed Entry title",
+      "file": "tests/extract.test.ts",
+      "line": 62
+    },
+    {
+      "id": "test:tests/extract.test.ts:71",
+      "source": "test",
+      "statement": "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+      "file": "tests/extract.test.ts",
+      "line": 71
+    },
+    {
+      "id": "test:tests/extract.test.ts:80",
+      "source": "test",
+      "statement": "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "file": "tests/extract.test.ts",
+      "line": 80
+    },
+    {
+      "id": "test:tests/extract.test.ts:90",
+      "source": "test",
+      "statement": "test.extract.chain > tokenizes void tags, comments and entities without a dependency",
+      "file": "tests/extract.test.ts",
+      "line": 90
+    },
+    {
+      "id": "test:tests/extract.test.ts:98",
+      "source": "test",
+      "statement": "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "file": "tests/extract.test.ts",
+      "line": 98
+    },
+    {
+      "id": "test:tests/human.test.ts:101",
+      "source": "test",
+      "statement": "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction",
+      "file": "tests/human.test.ts",
+      "line": 101
+    },
+    {
+      "id": "test:tests/human.test.ts:123",
+      "source": "test",
+      "statement": "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "file": "tests/human.test.ts",
+      "line": 123
+    },
+    {
+      "id": "test:tests/human.test.ts:147",
+      "source": "test",
+      "statement": "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100",
+      "file": "tests/human.test.ts",
+      "line": 147
+    },
+    {
+      "id": "test:tests/human.test.ts:157",
+      "source": "test",
+      "statement": "test.human.ghost > repeated moves never grow the trace beyond the 512-event cap",
+      "file": "tests/human.test.ts",
+      "line": 157
+    },
+    {
+      "id": "test:tests/human.test.ts:168",
+      "source": "test",
+      "statement": "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses",
+      "file": "tests/human.test.ts",
+      "line": 168
+    },
+    {
+      "id": "test:tests/human.test.ts:25",
+      "source": "test",
+      "statement": "test.human.seed > same seed and action sequence produce identical trace JSON and hash",
+      "file": "tests/human.test.ts",
+      "line": 25
+    },
+    {
+      "id": "test:tests/human.test.ts:51",
+      "source": "test",
+      "statement": "test.human.seed > seeded RNG streams, inclusive ints and forks are deterministic",
+      "file": "tests/human.test.ts",
+      "line": 51
+    },
+    {
+      "id": "test:tests/human.test.ts:76",
+      "source": "test",
+      "statement": "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "file": "tests/human.test.ts",
+      "line": 76
+    },
+    {
+      "id": "test:tests/human.test.ts:88",
+      "source": "test",
+      "statement": "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "file": "tests/human.test.ts",
+      "line": 88
+    },
+    {
+      "id": "test:tests/record.test.ts:101",
+      "source": "test",
+      "statement": "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "file": "tests/record.test.ts",
+      "line": 101
+    },
+    {
+      "id": "test:tests/record.test.ts:119",
+      "source": "test",
+      "statement": "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "file": "tests/record.test.ts",
+      "line": 119
+    },
+    {
+      "id": "test:tests/record.test.ts:128",
+      "source": "test",
+      "statement": "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "file": "tests/record.test.ts",
+      "line": 128
+    },
+    {
+      "id": "test:tests/record.test.ts:140",
+      "source": "test",
+      "statement": "test.record.replay > is pure and needs no network or browser handle",
+      "file": "tests/record.test.ts",
+      "line": 140
+    },
+    {
+      "id": "test:tests/record.test.ts:173",
+      "source": "test",
+      "statement": "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "file": "tests/record.test.ts",
+      "line": 173
+    },
+    {
+      "id": "test:tests/record.test.ts:184",
+      "source": "test",
+      "statement": "test.record.screencast > records injected chunks and reports deterministic:false",
+      "file": "tests/record.test.ts",
+      "line": 184
+    },
+    {
+      "id": "test:tests/record.test.ts:211",
+      "source": "test",
+      "statement": "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "file": "tests/record.test.ts",
+      "line": 211
+    },
+    {
+      "id": "test:tests/record.test.ts:50",
+      "source": "test",
+      "statement": "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "file": "tests/record.test.ts",
+      "line": 50
+    },
+    {
+      "id": "test:tests/record.test.ts:58",
+      "source": "test",
+      "statement": "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "file": "tests/record.test.ts",
+      "line": 58
+    },
+    {
+      "id": "test:tests/record.test.ts:76",
+      "source": "test",
+      "statement": "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "file": "tests/record.test.ts",
+      "line": 76
+    },
+    {
+      "id": "test:tests/record.test.ts:94",
+      "source": "test",
+      "statement": "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "file": "tests/record.test.ts",
+      "line": 94
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:13",
+      "source": "test",
+      "statement": "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "file": "tests/surfaces.test.ts",
+      "line": 13
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:20",
+      "source": "test",
+      "statement": "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
+      "file": "tests/surfaces.test.ts",
+      "line": 20
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:26",
+      "source": "test",
+      "statement": "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
+      "file": "tests/surfaces.test.ts",
+      "line": 26
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:37",
+      "source": "test",
+      "statement": "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "file": "tests/surfaces.test.ts",
+      "line": 37
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:58",
+      "source": "test",
+      "statement": "test.surfaces.mcp > reports unknown tools without throwing",
+      "file": "tests/surfaces.test.ts",
+      "line": 58
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:67",
+      "source": "test",
+      "statement": "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "file": "tests/surfaces.test.ts",
+      "line": 67
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:75",
+      "source": "test",
+      "statement": "test.surfaces.cli > returns a usage error for an unknown command",
+      "file": "tests/surfaces.test.ts",
+      "line": 75
+    },
+    {
+      "id": "test:tests/validate.test.ts:15",
+      "source": "test",
+      "statement": "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "file": "tests/validate.test.ts",
+      "line": 15
+    },
+    {
+      "id": "test:tests/validate.test.ts:21",
+      "source": "test",
+      "statement": "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "file": "tests/validate.test.ts",
+      "line": 21
+    },
+    {
+      "id": "test:tests/validate.test.ts:5",
+      "source": "test",
+      "statement": "test.validate.gates > reproduces the success block with no failures",
+      "file": "tests/validate.test.ts",
+      "line": 5
+    }
+  ],
+  "gaps": [],
+  "counts": {
+    "functions": 240,
+    "features": 21,
+    "commands": 77,
+    "docs": 13,
+    "spineBlobs": 3,
+    "tests": 107,
+    "successCriteria": 140,
+    "coverageGaps": 139,
+    "planned": 3,
+    "gaps": 0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "change.kumo.p1.core.1",
+  "title": "Build the zero-dependency core and local fixture transport",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "orchestrator",
+  "files": [
+    "package.json",
+    "tsconfig.json",
+    "src/core/types.ts",
+    "src/core/hash.ts",
+    "src/core/fixture.ts",
+    "tests/fixtures/site/index.html",
+    "tests/fixtures/site/about.html",
+    "tests/fixtures/site/article.html",
+    "tests/fixtures/site/nested/page.html",
+    "tests/fixtures/site/feed.xml",
+    "tests/fixtures/site/sitemap.xml",
+    "tests/fixtures/site/robots.txt",
+    "tests/fixtures/site/schema.json",
+    "tests/fixtures/site/private/blocked.html",
+    "tests/core.test.ts"
+  ],
+  "skills": ["contract-first-feature", "deterministic-tests"],
+  "contracts": ["browser-pool-extension-contract", "test-contract"],
+  "tests": ["test.core.hash", "test.core.fixture", "test.core.doctor"],
+  "success": {
+    "assertions": [
+      "package.json declares an empty dependencies object",
+      "SHA-256 and canonical page id output matches node:crypto for fixture URLs",
+      "Fixture fetch maps only the fixed local origin and returns deterministic bytes",
+      "doctor reports missing, not fail, when no browser is available",
+      "Default tests use no network, clock, Math.random or ordering dependence"
+    ],
+    "evidence": ["bun run typecheck", "bun test tests/core.test.ts", "npm pack --dry-run"]
+  }
+}

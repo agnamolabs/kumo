@@ -1,0 +1,990 @@
+{
+  "schema": 1,
+  "generator": "oujiji",
+  "criteria": [
+    {
+      "id": "HANDOFF.md:110",
+      "source": "doc",
+      "statement": "never label it deterministic.",
+      "file": "HANDOFF.md",
+      "line": 110
+    },
+    {
+      "id": "HANDOFF.md:130",
+      "source": "doc",
+      "statement": "do not add craw as",
+      "file": "HANDOFF.md",
+      "line": 130
+    },
+    {
+      "id": "HANDOFF.md:214",
+      "source": "doc",
+      "statement": "never weakens an",
+      "file": "HANDOFF.md",
+      "line": 214
+    },
+    {
+      "id": "HANDOFF.md:216",
+      "source": "doc",
+      "statement": "never in the default suite.",
+      "file": "HANDOFF.md",
+      "line": 216
+    },
+    {
+      "id": "HANDOFF.md:27",
+      "source": "doc",
+      "statement": "Never edit anything under `../topos` or",
+      "file": "HANDOFF.md",
+      "line": 27
+    },
+    {
+      "id": "HANDOFF.md:40",
+      "source": "doc",
+      "statement": "Never run",
+      "file": "HANDOFF.md",
+      "line": 40
+    },
+    {
+      "id": "HANDOFF.md:41",
+      "source": "doc",
+      "statement": "never add them to any `package.json`, never add `node_modules`.",
+      "file": "HANDOFF.md",
+      "line": 41
+    },
+    {
+      "id": "HANDOFF.md:54",
+      "source": "doc",
+      "statement": "Never edit an authority to make a test pass.",
+      "file": "HANDOFF.md",
+      "line": 54
+    },
+    {
+      "id": "HANDOFF.md:57",
+      "source": "doc",
+      "statement": "never hand-edit them. Optionally run `cd ../topos && bun run validate` read-only to",
+      "file": "HANDOFF.md",
+      "line": 57
+    },
+    {
+      "id": "HANDOFF.md:61",
+      "source": "doc",
+      "statement": "do not let",
+      "file": "HANDOFF.md",
+      "line": 61
+    },
+    {
+      "id": "HANDOFF.md:63",
+      "source": "doc",
+      "statement": "Never skip a phase.",
+      "file": "HANDOFF.md",
+      "line": 63
+    },
+    {
+      "id": "HANDOFF.md:81",
+      "source": "doc",
+      "statement": "do NOT vendor their code**;",
+      "file": "HANDOFF.md",
+      "line": 81
+    },
+    {
+      "id": "HANDOFF.md:9",
+      "source": "doc",
+      "statement": "never edit**.",
+      "file": "HANDOFF.md",
+      "line": 9
+    },
+    {
+      "id": "HANDOFF.md:96",
+      "source": "doc",
+      "statement": "never locator resolution, actionability, artifacts, or interception. No evasion",
+      "file": "HANDOFF.md",
+      "line": 96
+    },
+    {
+      "id": "README.md:44",
+      "source": "doc",
+      "statement": "never hidden between calls.",
+      "file": "README.md",
+      "line": 44
+    },
+    {
+      "id": "README.md:79",
+      "source": "doc",
+      "statement": "Never hand-edit a derived file: change `docs/` and run `bun run emit:write -- change.<approved-id>`.",
+      "file": "README.md",
+      "line": 79
+    },
+    {
+      "id": "README.md:96",
+      "source": "doc",
+      "statement": "never part of the default suite. Generated",
+      "file": "README.md",
+      "line": 96
+    },
+    {
+      "id": "VERIFICATION.md:290",
+      "source": "doc",
+      "statement": "do not prove output equals the hash printed there. Proof: `bun scripts/validate.ts`",
+      "file": "VERIFICATION.md",
+      "line": 290
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:1",
+      "source": "doc",
+      "statement": "Do not edit the authority. -->",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 1
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:105",
+      "source": "doc",
+      "statement": "never authors the work it reviews.",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 105
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:130",
+      "source": "doc",
+      "statement": "never weakens an assertion to clear a gate.",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 130
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:41",
+      "source": "doc",
+      "statement": "never dependencies. |",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 41
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:5",
+      "source": "doc",
+      "statement": "success criteria for the Kumo browser/UI testing pool extension.",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 5
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:60",
+      "source": "doc",
+      "statement": "never imports craw at runtime.",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 60
+    },
+    {
+      "id": "contracts/browser-pool-extension-contract.md:90",
+      "source": "doc",
+      "statement": "never hand-edited; only authoring sources change.",
+      "file": "contracts/browser-pool-extension-contract.md",
+      "line": 90
+    },
+    {
+      "id": "contracts/derived-artifacts-contract.md:15",
+      "source": "doc",
+      "statement": "never be hand-edited. Change the authoring source and run the emitter.",
+      "file": "contracts/derived-artifacts-contract.md",
+      "line": 15
+    },
+    {
+      "id": "contracts/derived-artifacts-contract.md:49",
+      "source": "doc",
+      "statement": "do not edit`. |",
+      "file": "contracts/derived-artifacts-contract.md",
+      "line": 49
+    },
+    {
+      "id": "contracts/derived-artifacts-contract.md:9",
+      "source": "doc",
+      "statement": "never edited. The browser-pool contract remains the",
+      "file": "contracts/derived-artifacts-contract.md",
+      "line": 9
+    },
+    {
+      "id": "docs/PLAN.md:30",
+      "source": "doc",
+      "statement": "never dependent on the engine.",
+      "file": "docs/PLAN.md",
+      "line": 30
+    },
+    {
+      "id": "docs/README.md:26",
+      "source": "doc",
+      "statement": "Never hand-edit `spine/spine.json`, `spine/spine.yaml`, `oujiji-engine/spec.json` or",
+      "file": "docs/README.md",
+      "line": 26
+    },
+    {
+      "id": "docs/objective.md:8",
+      "source": "doc",
+      "statement": "never installed or imported; their ideas are",
+      "file": "docs/objective.md",
+      "line": 8
+    },
+    {
+      "id": "oujiji-engine/README.md:41",
+      "source": "doc",
+      "statement": "acceptance criteria, decisions |",
+      "file": "oujiji-engine/README.md",
+      "line": 41
+    },
+    {
+      "id": "oujiji-engine/README.md:64",
+      "source": "doc",
+      "statement": "do not edit`; never hand-edit it.",
+      "file": "oujiji-engine/README.md",
+      "line": 64
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-docs.test.ts:42",
+      "source": "test",
+      "statement": "test.oujiji.docs.emit > adds canonical rows exactly once inside the status regions",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 42
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-docs.test.ts:50",
+      "source": "test",
+      "statement": "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 50
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-docs.test.ts:61",
+      "source": "test",
+      "statement": "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 61
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-docs.test.ts:69",
+      "source": "test",
+      "statement": "test.oujiji.docs.emit > names the file when a status marker is missing",
+      "file": "oujiji-engine/src/emit-docs.test.ts",
+      "line": 69
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-engine.test.ts:21",
+      "source": "test",
+      "statement": "test.oujiji.engine.emit > derives a sorted self-description from engine sources",
+      "file": "oujiji-engine/src/emit-engine.test.ts",
+      "line": 21
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-engine.test.ts:30",
+      "source": "test",
+      "statement": "test.oujiji.engine.emit > uses fixed fallback values for an empty file map",
+      "file": "oujiji-engine/src/emit-engine.test.ts",
+      "line": 30
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-engine.test.ts:36",
+      "source": "test",
+      "statement": "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "file": "oujiji-engine/src/emit-engine.test.ts",
+      "line": 36
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:103",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > declares exactly the spine outputs and the required metadata",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 103
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:33",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > derives exactly the sorted ids and sorted JSON keys from a small registry",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 33
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:53",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > invents no ids that are absent from the authority",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 53
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:71",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > emits a marked YAML file containing each derived id exactly once",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 71
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:89",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 89
+    },
+    {
+      "id": "test:oujiji-engine/src/emit-spine.test.ts:96",
+      "source": "test",
+      "statement": "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "file": "oujiji-engine/src/emit-spine.test.ts",
+      "line": 96
+    },
+    {
+      "id": "test:oujiji-engine/src/emit.test.ts:19",
+      "source": "test",
+      "statement": "test.oujiji.emit.plan > classifies create, unchanged and update rows and sorts by path",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 19
+    },
+    {
+      "id": "test:oujiji-engine/src/emit.test.ts:33",
+      "source": "test",
+      "statement": "test.oujiji.emit.plan > rejects undeclared outputs and duplicate path claims",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 33
+    },
+    {
+      "id": "test:oujiji-engine/src/emit.test.ts:42",
+      "source": "test",
+      "statement": "test.oujiji.emit.plan > renders a deterministic plan with no environment or clock data",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 42
+    },
+    {
+      "id": "test:oujiji-engine/src/emit.test.ts:53",
+      "source": "test",
+      "statement": "test.oujiji.emit.plan > preserves markers when replacing a fenced region",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 53
+    },
+    {
+      "id": "test:oujiji-engine/src/emit.test.ts:60",
+      "source": "test",
+      "statement": "test.oujiji.emit.plan > requires generated blobs to carry the marker",
+      "file": "oujiji-engine/src/emit.test.ts",
+      "line": 60
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:29",
+      "source": "test",
+      "statement": "synthetic > doctor works",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 29
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:30",
+      "source": "test",
+      "statement": "synthetic > alpha works",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 30
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:38",
+      "source": "test",
+      "statement": "test.oujiji.scan > collects functions and arrows in path order with an exported flag",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 38
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:45",
+      "source": "test",
+      "statement": "test.oujiji.scan > collects command ids from dispatch and the registry without duplicates",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 45
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:51",
+      "source": "test",
+      "statement": "test.oujiji.scan > collects registry features sorted by group and id",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 51
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:61",
+      "source": "test",
+      "statement": "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 61
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:70",
+      "source": "test",
+      "statement": "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 70
+    },
+    {
+      "id": "test:oujiji-engine/src/scan.test.ts:81",
+      "source": "test",
+      "statement": "test.oujiji.scan > classifies matrix rows as covered, untested or planned",
+      "file": "oujiji-engine/src/scan.test.ts",
+      "line": 81
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:21",
+      "source": "test",
+      "statement": "case ${i}",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 21
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:27",
+      "source": "test",
+      "statement": "test.oujiji.validate > passes on a clean synthetic tree",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 27
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:34",
+      "source": "test",
+      "statement": "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 34
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:42",
+      "source": "test",
+      "statement": "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 42
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:50",
+      "source": "test",
+      "statement": "test.oujiji.validate > warns when a configured surface is absent from the spine",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 50
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:58",
+      "source": "test",
+      "statement": "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 58
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:60",
+      "source": "test",
+      "statement": "test.oujiji.validate > only one",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 60
+    },
+    {
+      "id": "test:oujiji-engine/src/validate.test.ts:66",
+      "source": "test",
+      "statement": "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "file": "oujiji-engine/src/validate.test.ts",
+      "line": 66
+    },
+    {
+      "id": "test:tests/core.test.ts:103",
+      "source": "test",
+      "statement": "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
+      "file": "tests/core.test.ts",
+      "line": 103
+    },
+    {
+      "id": "test:tests/core.test.ts:116",
+      "source": "test",
+      "statement": "test.core.page > enforces strict actionability semantics",
+      "file": "tests/core.test.ts",
+      "line": 116
+    },
+    {
+      "id": "test:tests/core.test.ts:123",
+      "source": "test",
+      "statement": "test.core.page > re-resolves strict locators and dispatches CDP input",
+      "file": "tests/core.test.ts",
+      "line": 123
+    },
+    {
+      "id": "test:tests/core.test.ts:150",
+      "source": "test",
+      "statement": "test.core.output > writes Craw-compatible deterministic artifacts with caps",
+      "file": "tests/core.test.ts",
+      "line": 150
+    },
+    {
+      "id": "test:tests/core.test.ts:33",
+      "source": "test",
+      "statement": "test.core.hash > matches known SHA-256 vectors without node:crypto",
+      "file": "tests/core.test.ts",
+      "line": 33
+    },
+    {
+      "id": "test:tests/core.test.ts:38",
+      "source": "test",
+      "statement": "test.core.hash > canonicalizes URLs for stable page ids",
+      "file": "tests/core.test.ts",
+      "line": 38
+    },
+    {
+      "id": "test:tests/core.test.ts:45",
+      "source": "test",
+      "statement": "test.core.fixture > maps the fixed local origin to fixture files",
+      "file": "tests/core.test.ts",
+      "line": 45
+    },
+    {
+      "id": "test:tests/core.test.ts:54",
+      "source": "test",
+      "statement": "test.core.fixture > rejects external origins and traversal",
+      "file": "tests/core.test.ts",
+      "line": 54
+    },
+    {
+      "id": "test:tests/core.test.ts:63",
+      "source": "test",
+      "statement": "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "file": "tests/core.test.ts",
+      "line": 63
+    },
+    {
+      "id": "test:tests/core.test.ts:75",
+      "source": "test",
+      "statement": "test.core.doctor > fails when a runtime dependency is declared",
+      "file": "tests/core.test.ts",
+      "line": 75
+    },
+    {
+      "id": "test:tests/core.test.ts:87",
+      "source": "test",
+      "statement": "test.core.queue > deduplicates canonically and orders by depth then url",
+      "file": "tests/core.test.ts",
+      "line": 87
+    },
+    {
+      "id": "test:tests/craw-plugin.test.ts:22",
+      "source": "test",
+      "statement": "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 22
+    },
+    {
+      "id": "test:tests/craw-plugin.test.ts:31",
+      "source": "test",
+      "statement": "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 31
+    },
+    {
+      "id": "test:tests/craw-plugin.test.ts:45",
+      "source": "test",
+      "statement": "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 45
+    },
+    {
+      "id": "test:tests/craw-plugin.test.ts:53",
+      "source": "test",
+      "statement": "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 53
+    },
+    {
+      "id": "test:tests/craw-plugin.test.ts:9",
+      "source": "test",
+      "statement": "test.craw-plugin.manifest > contains every verified required field and a valid id",
+      "file": "tests/craw-plugin.test.ts",
+      "line": 9
+    },
+    {
+      "id": "test:tests/crawl.test.ts:109",
+      "source": "test",
+      "statement": "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "file": "tests/crawl.test.ts",
+      "line": 109
+    },
+    {
+      "id": "test:tests/crawl.test.ts:120",
+      "source": "test",
+      "statement": "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "file": "tests/crawl.test.ts",
+      "line": 120
+    },
+    {
+      "id": "test:tests/crawl.test.ts:131",
+      "source": "test",
+      "statement": "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "file": "tests/crawl.test.ts",
+      "line": 131
+    },
+    {
+      "id": "test:tests/crawl.test.ts:143",
+      "source": "test",
+      "statement": "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "file": "tests/crawl.test.ts",
+      "line": 143
+    },
+    {
+      "id": "test:tests/crawl.test.ts:157",
+      "source": "test",
+      "statement": "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "file": "tests/crawl.test.ts",
+      "line": 157
+    },
+    {
+      "id": "test:tests/crawl.test.ts:191",
+      "source": "test",
+      "statement": "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "file": "tests/crawl.test.ts",
+      "line": 191
+    },
+    {
+      "id": "test:tests/crawl.test.ts:233",
+      "source": "test",
+      "statement": "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "file": "tests/crawl.test.ts",
+      "line": 233
+    },
+    {
+      "id": "test:tests/crawl.test.ts:255",
+      "source": "test",
+      "statement": "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "file": "tests/crawl.test.ts",
+      "line": 255
+    },
+    {
+      "id": "test:tests/crawl.test.ts:290",
+      "source": "test",
+      "statement": "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "file": "tests/crawl.test.ts",
+      "line": 290
+    },
+    {
+      "id": "test:tests/crawl.test.ts:82",
+      "source": "test",
+      "statement": "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "file": "tests/crawl.test.ts",
+      "line": 82
+    },
+    {
+      "id": "test:tests/crawl.test.ts:97",
+      "source": "test",
+      "statement": "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "file": "tests/crawl.test.ts",
+      "line": 97
+    },
+    {
+      "id": "test:tests/extract.test.ts:121",
+      "source": "test",
+      "statement": "test.extract.schema > returns no errors for valid fields",
+      "file": "tests/extract.test.ts",
+      "line": 121
+    },
+    {
+      "id": "test:tests/extract.test.ts:132",
+      "source": "test",
+      "statement": "test.extract.schema > reports sorted missing and wrong-typed fields without a model call",
+      "file": "tests/extract.test.ts",
+      "line": 132
+    },
+    {
+      "id": "test:tests/extract.test.ts:141",
+      "source": "test",
+      "statement": "test.extract.schema > returns no errors when no schema is supplied",
+      "file": "tests/extract.test.ts",
+      "line": 141
+    },
+    {
+      "id": "test:tests/extract.test.ts:147",
+      "source": "test",
+      "statement": "test.extract.markdown > preserves structure and strips header/footer boilerplate",
+      "file": "tests/extract.test.ts",
+      "line": 147
+    },
+    {
+      "id": "test:tests/extract.test.ts:163",
+      "source": "test",
+      "statement": "test.extract.adaptive > chooses by text similarity deterministically",
+      "file": "tests/extract.test.ts",
+      "line": 163
+    },
+    {
+      "id": "test:tests/extract.test.ts:177",
+      "source": "test",
+      "statement": "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "file": "tests/extract.test.ts",
+      "line": 177
+    },
+    {
+      "id": "test:tests/extract.test.ts:190",
+      "source": "test",
+      "statement": "test.extract.adaptive > returns null when no candidate matches",
+      "file": "tests/extract.test.ts",
+      "line": 190
+    },
+    {
+      "id": "test:tests/extract.test.ts:29",
+      "source": "test",
+      "statement": "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+      "file": "tests/extract.test.ts",
+      "line": 29
+    },
+    {
+      "id": "test:tests/extract.test.ts:39",
+      "source": "test",
+      "statement": "test.extract.chain > schema.org microdata yields Ada Lovelace",
+      "file": "tests/extract.test.ts",
+      "line": 39
+    },
+    {
+      "id": "test:tests/extract.test.ts:47",
+      "source": "test",
+      "statement": "test.extract.chain > RDFa yields the headline as the extracted name",
+      "file": "tests/extract.test.ts",
+      "line": 47
+    },
+    {
+      "id": "test:tests/extract.test.ts:54",
+      "source": "test",
+      "statement": "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+      "file": "tests/extract.test.ts",
+      "line": 54
+    },
+    {
+      "id": "test:tests/extract.test.ts:62",
+      "source": "test",
+      "statement": "test.extract.chain > RSS feed.xml yields the rss source and a Feed Entry title",
+      "file": "tests/extract.test.ts",
+      "line": 62
+    },
+    {
+      "id": "test:tests/extract.test.ts:71",
+      "source": "test",
+      "statement": "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+      "file": "tests/extract.test.ts",
+      "line": 71
+    },
+    {
+      "id": "test:tests/extract.test.ts:80",
+      "source": "test",
+      "statement": "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "file": "tests/extract.test.ts",
+      "line": 80
+    },
+    {
+      "id": "test:tests/extract.test.ts:90",
+      "source": "test",
+      "statement": "test.extract.chain > tokenizes void tags, comments and entities without a dependency",
+      "file": "tests/extract.test.ts",
+      "line": 90
+    },
+    {
+      "id": "test:tests/extract.test.ts:98",
+      "source": "test",
+      "statement": "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "file": "tests/extract.test.ts",
+      "line": 98
+    },
+    {
+      "id": "test:tests/human.test.ts:101",
+      "source": "test",
+      "statement": "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction",
+      "file": "tests/human.test.ts",
+      "line": 101
+    },
+    {
+      "id": "test:tests/human.test.ts:123",
+      "source": "test",
+      "statement": "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "file": "tests/human.test.ts",
+      "line": 123
+    },
+    {
+      "id": "test:tests/human.test.ts:147",
+      "source": "test",
+      "statement": "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100",
+      "file": "tests/human.test.ts",
+      "line": 147
+    },
+    {
+      "id": "test:tests/human.test.ts:157",
+      "source": "test",
+      "statement": "test.human.ghost > repeated moves never grow the trace beyond the 512-event cap",
+      "file": "tests/human.test.ts",
+      "line": 157
+    },
+    {
+      "id": "test:tests/human.test.ts:168",
+      "source": "test",
+      "statement": "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses",
+      "file": "tests/human.test.ts",
+      "line": 168
+    },
+    {
+      "id": "test:tests/human.test.ts:25",
+      "source": "test",
+      "statement": "test.human.seed > same seed and action sequence produce identical trace JSON and hash",
+      "file": "tests/human.test.ts",
+      "line": 25
+    },
+    {
+      "id": "test:tests/human.test.ts:51",
+      "source": "test",
+      "statement": "test.human.seed > seeded RNG streams, inclusive ints and forks are deterministic",
+      "file": "tests/human.test.ts",
+      "line": 51
+    },
+    {
+      "id": "test:tests/human.test.ts:76",
+      "source": "test",
+      "statement": "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "file": "tests/human.test.ts",
+      "line": 76
+    },
+    {
+      "id": "test:tests/human.test.ts:88",
+      "source": "test",
+      "statement": "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "file": "tests/human.test.ts",
+      "line": 88
+    },
+    {
+      "id": "test:tests/record.test.ts:101",
+      "source": "test",
+      "statement": "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "file": "tests/record.test.ts",
+      "line": 101
+    },
+    {
+      "id": "test:tests/record.test.ts:119",
+      "source": "test",
+      "statement": "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "file": "tests/record.test.ts",
+      "line": 119
+    },
+    {
+      "id": "test:tests/record.test.ts:128",
+      "source": "test",
+      "statement": "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "file": "tests/record.test.ts",
+      "line": 128
+    },
+    {
+      "id": "test:tests/record.test.ts:140",
+      "source": "test",
+      "statement": "test.record.replay > is pure and needs no network or browser handle",
+      "file": "tests/record.test.ts",
+      "line": 140
+    },
+    {
+      "id": "test:tests/record.test.ts:173",
+      "source": "test",
+      "statement": "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "file": "tests/record.test.ts",
+      "line": 173
+    },
+    {
+      "id": "test:tests/record.test.ts:184",
+      "source": "test",
+      "statement": "test.record.screencast > records injected chunks and reports deterministic:false",
+      "file": "tests/record.test.ts",
+      "line": 184
+    },
+    {
+      "id": "test:tests/record.test.ts:211",
+      "source": "test",
+      "statement": "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "file": "tests/record.test.ts",
+      "line": 211
+    },
+    {
+      "id": "test:tests/record.test.ts:50",
+      "source": "test",
+      "statement": "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "file": "tests/record.test.ts",
+      "line": 50
+    },
+    {
+      "id": "test:tests/record.test.ts:58",
+      "source": "test",
+      "statement": "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "file": "tests/record.test.ts",
+      "line": 58
+    },
+    {
+      "id": "test:tests/record.test.ts:76",
+      "source": "test",
+      "statement": "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "file": "tests/record.test.ts",
+      "line": 76
+    },
+    {
+      "id": "test:tests/record.test.ts:94",
+      "source": "test",
+      "statement": "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "file": "tests/record.test.ts",
+      "line": 94
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:13",
+      "source": "test",
+      "statement": "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "file": "tests/surfaces.test.ts",
+      "line": 13
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:20",
+      "source": "test",
+      "statement": "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
+      "file": "tests/surfaces.test.ts",
+      "line": 20
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:26",
+      "source": "test",
+      "statement": "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
+      "file": "tests/surfaces.test.ts",
+      "line": 26
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:37",
+      "source": "test",
+      "statement": "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "file": "tests/surfaces.test.ts",
+      "line": 37
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:58",
+      "source": "test",
+      "statement": "test.surfaces.mcp > reports unknown tools without throwing",
+      "file": "tests/surfaces.test.ts",
+      "line": 58
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:67",
+      "source": "test",
+      "statement": "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "file": "tests/surfaces.test.ts",
+      "line": 67
+    },
+    {
+      "id": "test:tests/surfaces.test.ts:75",
+      "source": "test",
+      "statement": "test.surfaces.cli > returns a usage error for an unknown command",
+      "file": "tests/surfaces.test.ts",
+      "line": 75
+    },
+    {
+      "id": "test:tests/validate.test.ts:15",
+      "source": "test",
+      "statement": "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "file": "tests/validate.test.ts",
+      "line": 15
+    },
+    {
+      "id": "test:tests/validate.test.ts:21",
+      "source": "test",
+      "statement": "test.validate.mutation-trap > traps record and interact capabilities independently",
+      "file": "tests/validate.test.ts",
+      "line": 21
+    },
+    {
+      "id": "test:tests/validate.test.ts:5",
+      "source": "test",
+      "statement": "test.validate.gates > reproduces the success block with no failures",
+      "file": "tests/validate.test.ts",
+      "line": 5
+    }
+  ],
+  "counts": {
+    "docs": 33,
+    "tests": 107
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "change.kumo.p0.orient.1",
+  "title": "Orient Kumo as a standalone sibling of Topos",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "orchestrator",
+  "files": [
+    "HANDOFF.md",
+    "contracts/browser-pool-extension-contract.md",
+    "changes/change.kumo.p0.orient.1.json"
+  ],
+  "skills": ["repo-survey", "contract-first-feature"],
+  "contracts": ["browser-pool-extension-contract", "change-contract"],
+  "tests": ["test.p0.authority.read"],
+  "success": {
+    "assertions": [
+      "Topos AGENTS.md, runbook README, contract, Kumo PLAN and all three research notes are read",
+      "Local contract copy names ../topos/runbook/contracts/browser-pool-extension-contract.md as source of truth",
+      "No file under ../topos or ../craw is modified",
+      "Bun, Node, npm and the sibling TypeScript compiler are located for the gates"
+    ],
+    "evidence": [
+      "read ../topos/AGENTS.md",
+      "read ../topos/runbook/contracts/browser-pool-extension-contract.md",
+      "read ../topos/extensions/kumo/PLAN.md",
+      "read ../topos/extensions/kumo/research/browser-control.md",
+      "read ../topos/extensions/kumo/research/extraction-and-video.md",
+      "read ../topos/extensions/kumo/research/craw-integration.md",
+      "bun --version",
+      "node --version",
+      "npm --version"
+    ]
+  }
+}

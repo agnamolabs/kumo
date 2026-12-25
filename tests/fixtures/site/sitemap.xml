@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>http://localhost:41737/</loc></url>
+  <url><loc>http://localhost:41737/about.html</loc></url>
+  <url><loc>http://localhost:41737/article.html</loc></url>
+  <url><loc>http://localhost:41737/nested/page.html</loc></url>
+</urlset>

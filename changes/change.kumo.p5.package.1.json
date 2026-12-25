@@ -1,0 +1,21 @@
+{
+  "id": "change.kumo.p5.package.1",
+  "title": "Make Kumo publishable as a zero-dependency standalone package",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "orchestrator",
+  "files": ["package.json", "README.md", "LICENSE", "scripts/typecheck.ts", "scripts/validate.ts", "src/index.ts"],
+  "skills": ["docs-sync", "definition-of-success"],
+  "contracts": ["browser-pool-extension-contract", "docs-contract"],
+  "tests": ["test.validate.gates", "test.validate.mutation-trap"],
+  "success": {
+    "assertions": [
+      "package.json has an empty dependencies object and explicit core/crawl/extract/human/record/agent/mcp/craw-plugin exports and kumo bin",
+      "README documents usage and the read-only ../topos relationship",
+      "npm pack --dry-run lists only intended files",
+      "scripts/typecheck.ts resolves a TypeScript compiler without adding a dependency",
+      "scripts/validate.ts reproduces the success block and a mutation trap names the broken capability"
+    ],
+    "evidence": ["bun run typecheck", "bun run test:validate", "npm pack --dry-run"]
+  }
+}

@@ -1,0 +1,3909 @@
+[
+  {
+    "id": "a",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "case ${i}",
+      "synthetic > alpha works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.core.fixture > maps the fixed local origin to fixture files",
+      "test.core.fixture > rejects external origins and traversal",
+      "test.core.hash > canonicalizes URLs for stable page ids",
+      "test.core.hash > matches known SHA-256 vectors without node:crypto",
+      "test.core.output > writes Craw-compatible deterministic artifacts with caps",
+      "test.core.page > enforces strict actionability semantics",
+      "test.core.page > re-resolves strict locators and dispatches CDP input",
+      "test.core.queue > deduplicates canonically and orders by depth then url",
+      "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
+      "test.craw-plugin.manifest > contains every verified required field and a valid id",
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "test.extract.adaptive > chooses by text similarity deterministically",
+      "test.extract.adaptive > returns null when no candidate matches",
+      "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+      "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+      "test.extract.chain > RDFa yields the headline as the extracted name",
+      "test.extract.chain > RSS feed.xml yields the rss source and a Feed Entry title",
+      "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.extract.chain > schema.org microdata yields Ada Lovelace",
+      "test.extract.chain > tokenizes void tags, comments and entities without a dependency",
+      "test.extract.markdown > preserves structure and strips header/footer boilerplate",
+      "test.extract.schema > reports sorted missing and wrong-typed fields without a model call",
+      "test.extract.schema > returns no errors for valid fields",
+      "test.extract.schema > returns no errors when no schema is supplied",
+      "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction",
+      "test.human.ghost > repeated moves never grow the trace beyond the 512-event cap",
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100",
+      "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses",
+      "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "test.human.seed > same seed and action sequence produce identical trace JSON and hash",
+      "test.human.seed > seeded RNG streams, inclusive ints and forks are deterministic",
+      "test.oujiji.docs.emit > adds canonical rows exactly once inside the status regions",
+      "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "test.oujiji.docs.emit > names the file when a status marker is missing",
+      "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "test.oujiji.emit.plan > classifies create, unchanged and update rows and sorts by path",
+      "test.oujiji.emit.plan > preserves markers when replacing a fenced region",
+      "test.oujiji.emit.plan > rejects undeclared outputs and duplicate path claims",
+      "test.oujiji.emit.plan > renders a deterministic plan with no environment or clock data",
+      "test.oujiji.emit.plan > requires generated blobs to carry the marker",
+      "test.oujiji.engine.emit > derives a sorted self-description from engine sources",
+      "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "test.oujiji.engine.emit > uses fixed fallback values for an empty file map",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.oujiji.scan > classifies matrix rows as covered, untested or planned",
+      "test.oujiji.scan > collects command ids from dispatch and the registry without duplicates",
+      "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "test.oujiji.scan > collects functions and arrows in path order with an exported flag",
+      "test.oujiji.scan > collects registry features sorted by group and id",
+      "test.oujiji.spine.emit > declares exactly the spine outputs and the required metadata",
+      "test.oujiji.spine.emit > derives exactly the sorted ids and sorted JSON keys from a small registry",
+      "test.oujiji.spine.emit > emits a marked YAML file containing each derived id exactly once",
+      "test.oujiji.spine.emit > invents no ids that are absent from the authority",
+      "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
+      "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
+      "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "test.oujiji.validate > only one",
+      "test.oujiji.validate > passes on a clean synthetic tree",
+      "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "test.oujiji.validate > warns when a configured surface is absent from the spine",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.surfaces.cli > returns a usage error for an unknown command",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
+      "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.validate.gates > reproduces the success block with no failures",
+      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "amp",
+    "kind": "command",
+    "source": "src/extract/html.ts",
+    "tests": [
+      "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "apos",
+    "kind": "command",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "array",
+    "kind": "command",
+    "source": "src/extract/schema.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "b",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.core.hash > canonicalizes URLs for stable page ids",
+      "test.core.output > writes Craw-compatible deterministic artifacts with caps",
+      "test.core.page > enforces strict actionability semantics",
+      "test.core.queue > deduplicates canonically and orders by depth then url",
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "test.extract.adaptive > chooses by text similarity deterministically",
+      "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+      "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+      "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.extract.markdown > preserves structure and strips header/footer boilerplate",
+      "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction",
+      "test.human.ghost > repeated moves never grow the trace beyond the 512-event cap",
+      "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses",
+      "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "test.oujiji.emit.plan > classifies create, unchanged and update rows and sorts by path",
+      "test.oujiji.emit.plan > requires generated blobs to carry the marker",
+      "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "test.oujiji.engine.emit > uses fixed fallback values for an empty file map",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "test.oujiji.scan > collects registry features sorted by group and id",
+      "test.oujiji.spine.emit > invents no ids that are absent from the authority",
+      "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
+      "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
+      "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "test.oujiji.validate > warns when a configured surface is absent from the spine",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
+      "test.validate.gates > reproduces the success block with no failures",
+      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "blockquote",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "boolean",
+    "kind": "command",
+    "source": "src/extract/schema.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "br",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "code",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "crawl",
+    "kind": "command",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "crawl",
+    "kind": "command",
+    "source": "src/cli/index.ts",
+    "tests": [
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "crawl",
+    "kind": "command",
+    "source": "src/cli/parse.ts",
+    "tests": [
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "crawl",
+    "kind": "command",
+    "source": "src/core/types.ts",
+    "tests": [
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "csv",
+    "kind": "command",
+    "source": "oujiji-engine/src/emit.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "del",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.extract.schema > reports sorted missing and wrong-typed fields without a model call"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "doctor",
+    "kind": "command",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "synthetic > doctor works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "doctor",
+    "kind": "command",
+    "source": "oujiji-engine/src/scan.test.ts",
+    "tests": [
+      "synthetic > doctor works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "doctor",
+    "kind": "command",
+    "source": "src/cli/index.ts",
+    "tests": [
+      "synthetic > doctor works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "doctor",
+    "kind": "command",
+    "source": "src/cli/parse.ts",
+    "tests": [
+      "synthetic > doctor works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "doctor",
+    "kind": "command",
+    "source": "src/core/types.ts",
+    "tests": [
+      "synthetic > doctor works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "em",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "test.core.page > enforces strict actionability semantics",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+      "test.extract.chain > schema.org microdata yields Ada Lovelace",
+      "test.extract.schema > reports sorted missing and wrong-typed fields without a model call",
+      "test.extract.schema > returns no errors for valid fields",
+      "test.extract.schema > returns no errors when no schema is supplied",
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100",
+      "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "test.oujiji.docs.emit > adds canonical rows exactly once inside the status regions",
+      "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "test.oujiji.docs.emit > names the file when a status marker is missing",
+      "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "test.oujiji.emit.plan > classifies create, unchanged and update rows and sorts by path",
+      "test.oujiji.emit.plan > preserves markers when replacing a fenced region",
+      "test.oujiji.emit.plan > rejects undeclared outputs and duplicate path claims",
+      "test.oujiji.emit.plan > renders a deterministic plan with no environment or clock data",
+      "test.oujiji.emit.plan > requires generated blobs to carry the marker",
+      "test.oujiji.engine.emit > derives a sorted self-description from engine sources",
+      "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "test.oujiji.engine.emit > uses fixed fallback values for an empty file map",
+      "test.oujiji.spine.emit > declares exactly the spine outputs and the required metadata",
+      "test.oujiji.spine.emit > derives exactly the sorted ids and sorted JSON keys from a small registry",
+      "test.oujiji.spine.emit > emits a marked YAML file containing each derived id exactly once",
+      "test.oujiji.spine.emit > invents no ids that are absent from the authority",
+      "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
+      "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "embedded",
+    "kind": "command",
+    "source": "src/extract/chain.ts",
+    "tests": [
+      "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "excerpt",
+    "kind": "command",
+    "source": "src/extract/chain.ts",
+    "tests": [
+      "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "gt",
+    "kind": "command",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "hellip",
+    "kind": "command",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "hr",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "i",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "case ${i}",
+      "synthetic > alpha works",
+      "synthetic > doctor works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.core.fixture > maps the fixed local origin to fixture files",
+      "test.core.fixture > rejects external origins and traversal",
+      "test.core.hash > canonicalizes URLs for stable page ids",
+      "test.core.hash > matches known SHA-256 vectors without node:crypto",
+      "test.core.output > writes Craw-compatible deterministic artifacts with caps",
+      "test.core.page > enforces strict actionability semantics",
+      "test.core.page > re-resolves strict locators and dispatches CDP input",
+      "test.core.queue > deduplicates canonically and orders by depth then url",
+      "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
+      "test.craw-plugin.manifest > contains every verified required field and a valid id",
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "test.extract.adaptive > chooses by text similarity deterministically",
+      "test.extract.adaptive > returns null when no candidate matches",
+      "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+      "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+      "test.extract.chain > RDFa yields the headline as the extracted name",
+      "test.extract.chain > RSS feed.xml yields the rss source and a Feed Entry title",
+      "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.extract.chain > schema.org microdata yields Ada Lovelace",
+      "test.extract.chain > tokenizes void tags, comments and entities without a dependency",
+      "test.extract.markdown > preserves structure and strips header/footer boilerplate",
+      "test.extract.schema > reports sorted missing and wrong-typed fields without a model call",
+      "test.extract.schema > returns no errors for valid fields",
+      "test.extract.schema > returns no errors when no schema is supplied",
+      "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction",
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100",
+      "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses",
+      "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "test.human.seed > same seed and action sequence produce identical trace JSON and hash",
+      "test.human.seed > seeded RNG streams, inclusive ints and forks are deterministic",
+      "test.oujiji.docs.emit > adds canonical rows exactly once inside the status regions",
+      "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "test.oujiji.docs.emit > names the file when a status marker is missing",
+      "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "test.oujiji.emit.plan > classifies create, unchanged and update rows and sorts by path",
+      "test.oujiji.emit.plan > preserves markers when replacing a fenced region",
+      "test.oujiji.emit.plan > rejects undeclared outputs and duplicate path claims",
+      "test.oujiji.emit.plan > renders a deterministic plan with no environment or clock data",
+      "test.oujiji.emit.plan > requires generated blobs to carry the marker",
+      "test.oujiji.engine.emit > derives a sorted self-description from engine sources",
+      "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "test.oujiji.engine.emit > uses fixed fallback values for an empty file map",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.oujiji.scan > classifies matrix rows as covered, untested or planned",
+      "test.oujiji.scan > collects command ids from dispatch and the registry without duplicates",
+      "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "test.oujiji.scan > collects functions and arrows in path order with an exported flag",
+      "test.oujiji.scan > collects registry features sorted by group and id",
+      "test.oujiji.spine.emit > declares exactly the spine outputs and the required metadata",
+      "test.oujiji.spine.emit > derives exactly the sorted ids and sorted JSON keys from a small registry",
+      "test.oujiji.spine.emit > emits a marked YAML file containing each derived id exactly once",
+      "test.oujiji.spine.emit > invents no ids that are absent from the authority",
+      "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
+      "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
+      "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "test.oujiji.validate > only one",
+      "test.oujiji.validate > passes on a clean synthetic tree",
+      "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "test.oujiji.validate > warns when a configured surface is absent from the spine",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.surfaces.cli > returns a usage error for an unknown command",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
+      "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.validate.gates > reproduces the success block with no failures",
+      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "image",
+    "kind": "command",
+    "source": "src/record/renderer.ts",
+    "tests": [
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "img",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "integer",
+    "kind": "command",
+    "source": "src/extract/schema.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "interact",
+    "kind": "command",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "interact",
+    "kind": "command",
+    "source": "src/cli/index.ts",
+    "tests": [
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "interact",
+    "kind": "command",
+    "source": "src/cli/parse.ts",
+    "tests": [
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "interact",
+    "kind": "command",
+    "source": "src/core/types.ts",
+    "tests": [
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "json",
+    "kind": "command",
+    "source": "oujiji-engine/src/emit.ts",
+    "tests": [
+      "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+      "test.human.seed > same seed and action sequence produce identical trace JSON and hash",
+      "test.oujiji.spine.emit > derives exactly the sorted ids and sorted JSON keys from a small registry"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "jsonld",
+    "kind": "command",
+    "source": "src/extract/chain.ts",
+    "tests": [
+      "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "lt",
+    "kind": "command",
+    "source": "src/extract/html.ts",
+    "tests": [
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "mcp",
+    "kind": "command",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "mcp",
+    "kind": "command",
+    "source": "src/cli/index.ts",
+    "tests": [
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "mcp",
+    "kind": "command",
+    "source": "src/cli/parse.ts",
+    "tests": [
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "mcp",
+    "kind": "command",
+    "source": "src/core/types.ts",
+    "tests": [
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "md",
+    "kind": "command",
+    "source": "oujiji-engine/src/emit.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "mdash",
+    "kind": "command",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "microdata",
+    "kind": "command",
+    "source": "src/extract/chain.ts",
+    "tests": [
+      "test.extract.chain > schema.org microdata yields Ada Lovelace"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "nbsp",
+    "kind": "command",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "ndash",
+    "kind": "command",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "null",
+    "kind": "command",
+    "source": "src/extract/schema.ts",
+    "tests": [
+      "test.extract.adaptive > returns null when no candidate matches"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "number",
+    "kind": "command",
+    "source": "src/extract/schema.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "object",
+    "kind": "command",
+    "source": "src/extract/schema.ts",
+    "tests": [
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "ol",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "test.core.page > re-resolves strict locators and dispatches CDP input",
+      "test.oujiji.scan > collects command ids from dispatch and the registry without duplicates",
+      "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "test.oujiji.scan > collects functions and arrows in path order with an exported flag",
+      "test.oujiji.scan > collects registry features sorted by group and id",
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "p",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "synthetic > alpha works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.core.fixture > maps the fixed local origin to fixture files",
+      "test.core.hash > canonicalizes URLs for stable page ids",
+      "test.core.hash > matches known SHA-256 vectors without node:crypto",
+      "test.core.output > writes Craw-compatible deterministic artifacts with caps",
+      "test.core.page > enforces strict actionability semantics",
+      "test.core.page > re-resolves strict locators and dispatches CDP input",
+      "test.core.queue > deduplicates canonically and orders by depth then url",
+      "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
+      "test.craw-plugin.manifest > contains every verified required field and a valid id",
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "test.extract.adaptive > chooses by text similarity deterministically",
+      "test.extract.adaptive > returns null when no candidate matches",
+      "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+      "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > tokenizes void tags, comments and entities without a dependency",
+      "test.extract.markdown > preserves structure and strips header/footer boilerplate",
+      "test.extract.schema > reports sorted missing and wrong-typed fields without a model call",
+      "test.extract.schema > returns no errors when no schema is supplied",
+      "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "test.human.ghost > repeated moves never grow the trace beyond the 512-event cap",
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100",
+      "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses",
+      "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "test.human.seed > same seed and action sequence produce identical trace JSON and hash",
+      "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "test.oujiji.emit.plan > classifies create, unchanged and update rows and sorts by path",
+      "test.oujiji.emit.plan > preserves markers when replacing a fenced region",
+      "test.oujiji.emit.plan > rejects undeclared outputs and duplicate path claims",
+      "test.oujiji.emit.plan > renders a deterministic plan with no environment or clock data",
+      "test.oujiji.emit.plan > requires generated blobs to carry the marker",
+      "test.oujiji.engine.emit > derives a sorted self-description from engine sources",
+      "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "test.oujiji.engine.emit > uses fixed fallback values for an empty file map",
+      "test.oujiji.scan > classifies matrix rows as covered, untested or planned",
+      "test.oujiji.scan > collects command ids from dispatch and the registry without duplicates",
+      "test.oujiji.scan > collects functions and arrows in path order with an exported flag",
+      "test.oujiji.scan > collects registry features sorted by group and id",
+      "test.oujiji.spine.emit > declares exactly the spine outputs and the required metadata",
+      "test.oujiji.spine.emit > derives exactly the sorted ids and sorted JSON keys from a small registry",
+      "test.oujiji.spine.emit > emits a marked YAML file containing each derived id exactly once",
+      "test.oujiji.spine.emit > invents no ids that are absent from the authority",
+      "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
+      "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "test.oujiji.validate > passes on a clean synthetic tree",
+      "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "test.oujiji.validate > warns when a configured surface is absent from the spine",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.validate.gates > reproduces the success block with no failures",
+      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "pre",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "test.extract.markdown > preserves structure and strips header/footer boilerplate",
+      "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "test.oujiji.emit.plan > preserves markers when replacing a fenced region",
+      "test.record.screencast > selects the first supported MIME type from the preferred list"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "quot",
+    "kind": "command",
+    "source": "src/extract/html.ts",
+    "tests": [
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "rdfa",
+    "kind": "command",
+    "source": "src/extract/chain.ts",
+    "tests": [
+      "test.extract.chain > RDFa yields the headline as the extracted name"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "record",
+    "kind": "command",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "record",
+    "kind": "command",
+    "source": "src/cli/index.ts",
+    "tests": [
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "record",
+    "kind": "command",
+    "source": "src/cli/parse.ts",
+    "tests": [
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "record",
+    "kind": "command",
+    "source": "src/core/types.ts",
+    "tests": [
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "rect",
+    "kind": "command",
+    "source": "src/record/renderer.ts",
+    "tests": [
+      "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "replay",
+    "kind": "command",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "replay",
+    "kind": "command",
+    "source": "src/cli/index.ts",
+    "tests": [
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "replay",
+    "kind": "command",
+    "source": "src/cli/parse.ts",
+    "tests": [
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "replay",
+    "kind": "command",
+    "source": "src/core/types.ts",
+    "tests": [
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "rss",
+    "kind": "command",
+    "source": "src/extract/chain.ts",
+    "tests": [
+      "test.extract.chain > RSS feed.xml yields the rss source and a Feed Entry title"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "s",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "case ${i}",
+      "synthetic > alpha works",
+      "synthetic > doctor works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.core.fixture > maps the fixed local origin to fixture files",
+      "test.core.fixture > rejects external origins and traversal",
+      "test.core.hash > canonicalizes URLs for stable page ids",
+      "test.core.hash > matches known SHA-256 vectors without node:crypto",
+      "test.core.output > writes Craw-compatible deterministic artifacts with caps",
+      "test.core.page > enforces strict actionability semantics",
+      "test.core.page > re-resolves strict locators and dispatches CDP input",
+      "test.core.queue > deduplicates canonically and orders by depth then url",
+      "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
+      "test.craw-plugin.manifest > contains every verified required field and a valid id",
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "test.extract.adaptive > chooses by text similarity deterministically",
+      "test.extract.adaptive > returns null when no candidate matches",
+      "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+      "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+      "test.extract.chain > RDFa yields the headline as the extracted name",
+      "test.extract.chain > RSS feed.xml yields the rss source and a Feed Entry title",
+      "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.extract.chain > schema.org microdata yields Ada Lovelace",
+      "test.extract.chain > tokenizes void tags, comments and entities without a dependency",
+      "test.extract.markdown > preserves structure and strips header/footer boilerplate",
+      "test.extract.schema > reports sorted missing and wrong-typed fields without a model call",
+      "test.extract.schema > returns no errors for valid fields",
+      "test.extract.schema > returns no errors when no schema is supplied",
+      "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction",
+      "test.human.ghost > repeated moves never grow the trace beyond the 512-event cap",
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100",
+      "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses",
+      "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "test.human.seed > same seed and action sequence produce identical trace JSON and hash",
+      "test.human.seed > seeded RNG streams, inclusive ints and forks are deterministic",
+      "test.oujiji.docs.emit > adds canonical rows exactly once inside the status regions",
+      "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "test.oujiji.docs.emit > names the file when a status marker is missing",
+      "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "test.oujiji.emit.plan > classifies create, unchanged and update rows and sorts by path",
+      "test.oujiji.emit.plan > preserves markers when replacing a fenced region",
+      "test.oujiji.emit.plan > rejects undeclared outputs and duplicate path claims",
+      "test.oujiji.emit.plan > renders a deterministic plan with no environment or clock data",
+      "test.oujiji.emit.plan > requires generated blobs to carry the marker",
+      "test.oujiji.engine.emit > derives a sorted self-description from engine sources",
+      "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "test.oujiji.engine.emit > uses fixed fallback values for an empty file map",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.oujiji.scan > classifies matrix rows as covered, untested or planned",
+      "test.oujiji.scan > collects command ids from dispatch and the registry without duplicates",
+      "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "test.oujiji.scan > collects functions and arrows in path order with an exported flag",
+      "test.oujiji.scan > collects registry features sorted by group and id",
+      "test.oujiji.spine.emit > declares exactly the spine outputs and the required metadata",
+      "test.oujiji.spine.emit > derives exactly the sorted ids and sorted JSON keys from a small registry",
+      "test.oujiji.spine.emit > emits a marked YAML file containing each derived id exactly once",
+      "test.oujiji.spine.emit > invents no ids that are absent from the authority",
+      "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
+      "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
+      "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "test.oujiji.validate > only one",
+      "test.oujiji.validate > passes on a clean synthetic tree",
+      "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "test.oujiji.validate > warns when a configured surface is absent from the spine",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.surfaces.cli > returns a usage error for an unknown command",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
+      "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.validate.gates > reproduces the success block with no failures",
+      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "scrape",
+    "kind": "command",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "scrape",
+    "kind": "command",
+    "source": "oujiji-engine/src/scan.test.ts",
+    "tests": [
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "scrape",
+    "kind": "command",
+    "source": "src/cli/index.ts",
+    "tests": [
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "scrape",
+    "kind": "command",
+    "source": "src/cli/parse.ts",
+    "tests": [
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "scrape",
+    "kind": "command",
+    "source": "src/core/types.ts",
+    "tests": [
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "string",
+    "kind": "command",
+    "source": "src/extract/schema.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "strong",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "table",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "test.core.hash > canonicalizes URLs for stable page ids",
+      "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "text",
+    "kind": "command",
+    "source": "src/record/renderer.ts",
+    "tests": [
+      "test.extract.adaptive > chooses by text similarity deterministically",
+      "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "trace",
+    "kind": "command",
+    "source": "src/record/renderer.ts",
+    "tests": [
+      "test.human.ghost > repeated moves never grow the trace beyond the 512-event cap",
+      "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "test.human.seed > same seed and action sequence produce identical trace JSON and hash"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "ul",
+    "kind": "command",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "test.extract.adaptive > returns null when no candidate matches",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "yaml",
+    "kind": "command",
+    "source": "oujiji-engine/src/emit.ts",
+    "tests": [
+      "test.oujiji.spine.emit > emits a marked YAML file containing each derived id exactly once"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "agent",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "browser.cdp",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [],
+    "covered": false,
+    "status": "planned"
+  },
+  {
+    "id": "browser.page",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [],
+    "covered": false,
+    "status": "planned"
+  },
+  {
+    "id": "cli",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "test.surfaces.cli > returns a usage error for an unknown command",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "craw-plugin",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.craw-plugin.manifest > contains every verified required field and a valid id",
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "crawl",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "crawl.frontier",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "doctor",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "synthetic > doctor works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "extract.chain",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+      "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+      "test.extract.chain > RDFa yields the headline as the extracted name",
+      "test.extract.chain > RSS feed.xml yields the rss source and a Feed Entry title",
+      "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.extract.chain > schema.org microdata yields Ada Lovelace",
+      "test.extract.chain > tokenizes void tags, comments and entities without a dependency"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "human.ghost",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction",
+      "test.human.ghost > repeated moves never grow the trace beyond the 512-event cap",
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "human.humanize",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "interact",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "mcp",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "mcp",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "record",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "record.frames",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "record.screencast",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "replay",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "scrape",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "session.replay",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [],
+    "covered": false,
+    "status": "planned"
+  },
+  {
+    "id": "storage",
+    "kind": "feature",
+    "source": "docs/registry.kumo.json",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/cli.ts#snapshot",
+    "kind": "function",
+    "source": "oujiji-engine/src/cli.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-docs.test.ts#files",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-docs.test.ts",
+    "tests": [
+      "test.core.fixture > maps the fixed local origin to fixture files"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/emit-docs.test.ts#generate",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-docs.test.ts",
+    "tests": [
+      "test.oujiji.emit.plan > requires generated blobs to carry the marker"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/emit-docs.ts#changelogDelimiter",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-docs.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-docs.ts#changelogRow",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-docs.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-docs.ts#deriveChangelog",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-docs.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-docs.ts#deriveIssues",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-docs.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-docs.ts#deriveTodo",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-docs.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-docs.ts#markedSpan",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-docs.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-docs.ts#replaceSpan",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-docs.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-docs.ts#resolve",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-docs.ts",
+    "tests": [
+      "test.core.page > re-resolves strict locators and dispatches CDP input",
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/emit-docs.ts#rowsFor",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-docs.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-engine.test.ts#files",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-engine.test.ts",
+    "tests": [
+      "test.core.fixture > maps the fixed local origin to fixture files"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/emit-engine.ts#discoverEmitters",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-engine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-engine.ts#discoverScanners",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-engine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-engine.ts#fixedSpec",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-engine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-engine.ts#ordered",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-engine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-spine.test.ts#files",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-spine.test.ts",
+    "tests": [
+      "test.core.fixture > maps the fixed local origin to fixture files"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/emit-spine.test.ts#generate",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-spine.test.ts",
+    "tests": [
+      "test.oujiji.emit.plan > requires generated blobs to carry the marker"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/emit-spine.ts#isObject",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-spine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-spine.ts#needsQuotes",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-spine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-spine.ts#registryFrom",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-spine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-spine.ts#sectionIds",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-spine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-spine.ts#serializeYaml",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-spine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit-spine.ts#yamlScalar",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit-spine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit.test.ts#emitter",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit.test.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/emit.ts#buildEmitPlan",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/emit.ts#generatedHeader",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit.ts#hasGeneratedMarker",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/emit.ts#lineCount",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/emit.ts#renderEmitPlan",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/emit.ts#replaceMarkedRegion",
+    "kind": "function",
+    "source": "oujiji-engine/src/emit.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/files.ts#isTextFile",
+    "kind": "function",
+    "source": "oujiji-engine/src/files.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/files.ts#readRepo",
+    "kind": "function",
+    "source": "oujiji-engine/src/files.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/files.ts#resolvePath",
+    "kind": "function",
+    "source": "oujiji-engine/src/files.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/files.ts#toPosix",
+    "kind": "function",
+    "source": "oujiji-engine/src/files.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/scan.test.ts#files",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.test.ts",
+    "tests": [
+      "test.core.fixture > maps the fixed local origin to fixture files"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#TEXT",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [
+      "test.extract.adaptive > chooses by text similarity deterministically",
+      "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#buildInventory",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#buildTestMatrix",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#collectBlobs",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#collectCommands",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#collectDocs",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#collectFeatures",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#collectFunctions",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#collectSuccess",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#collectTests",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#covered",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [
+      "test.oujiji.scan > classifies matrix rows as covered, untested or planned"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#isObject",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/scan.ts#lineAt",
+    "kind": "function",
+    "source": "oujiji-engine/src/scan.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/validate.test.ts#cleanFiles",
+    "kind": "function",
+    "source": "oujiji-engine/src/validate.test.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/validate.test.ts#doc",
+    "kind": "function",
+    "source": "oujiji-engine/src/validate.test.ts",
+    "tests": [
+      "synthetic > doctor works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+      "test.oujiji.docs.emit > adds canonical rows exactly once inside the status regions",
+      "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "test.oujiji.docs.emit > names the file when a status marker is missing",
+      "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/validate.ts#check",
+    "kind": "function",
+    "source": "oujiji-engine/src/validate.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "oujiji-engine/src/validate.ts#isExternalLink",
+    "kind": "function",
+    "source": "oujiji-engine/src/validate.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/validate.ts#isNonShippable",
+    "kind": "function",
+    "source": "oujiji-engine/src/validate.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/validate.ts#mergeConfig",
+    "kind": "function",
+    "source": "oujiji-engine/src/validate.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/validate.ts#normalizePath",
+    "kind": "function",
+    "source": "oujiji-engine/src/validate.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "oujiji-engine/src/validate.ts#validate",
+    "kind": "function",
+    "source": "oujiji-engine/src/validate.ts",
+    "tests": [
+      "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
+      "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "test.oujiji.validate > only one",
+      "test.oujiji.validate > passes on a clean synthetic tree",
+      "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "test.oujiji.validate > warns when a configured surface is absent from the spine",
+      "test.validate.gates > reproduces the success block with no failures",
+      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "scripts/craw-validate.ts#check",
+    "kind": "function",
+    "source": "scripts/craw-validate.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "scripts/craw-validate.ts#schemaStub",
+    "kind": "function",
+    "source": "scripts/craw-validate.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "scripts/validate.ts#validate",
+    "kind": "function",
+    "source": "scripts/validate.ts",
+    "tests": [
+      "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
+      "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "test.oujiji.validate > only one",
+      "test.oujiji.validate > passes on a clean synthetic tree",
+      "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "test.oujiji.validate > warns when a configured surface is absent from the spine",
+      "test.validate.gates > reproduces the success block with no failures",
+      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/agent/tools.ts#createToolRegistry",
+    "kind": "function",
+    "source": "src/agent/tools.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/cli/index.ts#buildTrace",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#createExecutors",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/cli/index.ts#dispatch",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [
+      "test.core.page > re-resolves strict locators and dispatches CDP input",
+      "test.oujiji.scan > collects command ids from dispatch and the registry without duplicates",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/cli/index.ts#executeCli",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/cli/index.ts#readJson",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#requireHtml",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#resolveFetch",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#resolveNow",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#runCli",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#runCrawlCommand",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#runDoctorCommand",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#runInteractCommand",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#runRecordCommand",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#runReplayCommand",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/index.ts#runScrapeCommand",
+    "kind": "function",
+    "source": "src/cli/index.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/cli/parse.ts#parseCliArgs",
+    "kind": "function",
+    "source": "src/cli/parse.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/cli/parse.ts#takeValue",
+    "kind": "function",
+    "source": "src/cli/parse.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/core/browser.ts#connectCdp",
+    "kind": "function",
+    "source": "src/core/browser.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/core/browser.ts#probeBrowser",
+    "kind": "function",
+    "source": "src/core/browser.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/core/doctor.ts#doctorExitCode",
+    "kind": "function",
+    "source": "src/core/doctor.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/core/doctor.ts#formatDoctor",
+    "kind": "function",
+    "source": "src/core/doctor.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/core/doctor.ts#runDoctor",
+    "kind": "function",
+    "source": "src/core/doctor.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/core/fixture.ts#createFixtureFetch",
+    "kind": "function",
+    "source": "src/core/fixture.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/core/fixture.ts#fixtureUrl",
+    "kind": "function",
+    "source": "src/core/fixture.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/core/fixture.ts#headers",
+    "kind": "function",
+    "source": "src/core/fixture.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/core/fixture.ts#response",
+    "kind": "function",
+    "source": "src/core/fixture.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/core/fixture.ts#startFixtureServer",
+    "kind": "function",
+    "source": "src/core/fixture.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/core/hash.ts#canonicalUrlForPageId",
+    "kind": "function",
+    "source": "src/core/hash.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/core/hash.ts#pageRecordId",
+    "kind": "function",
+    "source": "src/core/hash.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/core/hash.ts#rotr",
+    "kind": "function",
+    "source": "src/core/hash.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/core/hash.ts#sha256Hex",
+    "kind": "function",
+    "source": "src/core/hash.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/core/json.ts#asJsonObject",
+    "kind": "function",
+    "source": "src/core/json.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/core/json.ts#stableStringify",
+    "kind": "function",
+    "source": "src/core/json.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/core/output.ts#writeDataset",
+    "kind": "function",
+    "source": "src/core/output.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/core/page.ts#actionabilityFailures",
+    "kind": "function",
+    "source": "src/core/page.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/craw-plugin/plugin.ts#defaultFetch",
+    "kind": "function",
+    "source": "src/craw-plugin/plugin.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/craw-plugin/plugin.ts#doctor",
+    "kind": "function",
+    "source": "src/craw-plugin/plugin.ts",
+    "tests": [
+      "synthetic > doctor works",
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/craw-plugin/plugin.ts#manifest",
+    "kind": "function",
+    "source": "src/craw-plugin/plugin.ts",
+    "tests": [
+      "test.craw-plugin.manifest > contains every verified required field and a valid id",
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/craw-plugin/plugin.ts#resolveNow",
+    "kind": "function",
+    "source": "src/craw-plugin/plugin.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/craw-plugin/plugin.ts#run",
+    "kind": "function",
+    "source": "src/craw-plugin/plugin.ts",
+    "tests": [
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/craw-plugin/plugin.ts#scrape",
+    "kind": "function",
+    "source": "src/craw-plugin/plugin.ts",
+    "tests": [
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/crawl/canonical.ts#canonicalizeUrl",
+    "kind": "function",
+    "source": "src/crawl/canonical.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/crawl/canonical.ts#dedupeKeyForUrl",
+    "kind": "function",
+    "source": "src/crawl/canonical.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/crawl/canonical.ts#isLocalFixtureUrl",
+    "kind": "function",
+    "source": "src/crawl/canonical.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/crawl/discovery.ts#absoluteHttpUrl",
+    "kind": "function",
+    "source": "src/crawl/discovery.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/crawl/discovery.ts#cleanText",
+    "kind": "function",
+    "source": "src/crawl/discovery.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/crawl/discovery.ts#decodeEntities",
+    "kind": "function",
+    "source": "src/crawl/discovery.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/crawl/discovery.ts#extractLinks",
+    "kind": "function",
+    "source": "src/crawl/discovery.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/crawl/discovery.ts#parseFeed",
+    "kind": "function",
+    "source": "src/crawl/discovery.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/crawl/discovery.ts#parseSitemap",
+    "kind": "function",
+    "source": "src/crawl/discovery.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/crawl/engine.ts#fetchPageWithRetries",
+    "kind": "function",
+    "source": "src/crawl/engine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/crawl/engine.ts#fetchTextOnce",
+    "kind": "function",
+    "source": "src/crawl/engine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/crawl/engine.ts#mergeRobots",
+    "kind": "function",
+    "source": "src/crawl/engine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/crawl/engine.ts#pushError",
+    "kind": "function",
+    "source": "src/crawl/engine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/crawl/engine.ts#retryAfterMsFrom",
+    "kind": "function",
+    "source": "src/crawl/engine.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/crawl/engine.ts#runCrawl",
+    "kind": "function",
+    "source": "src/crawl/engine.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/crawl/robots.ts#escapeRegex",
+    "kind": "function",
+    "source": "src/crawl/robots.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/crawl/robots.ts#isRobotsAllowed",
+    "kind": "function",
+    "source": "src/crawl/robots.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/crawl/robots.ts#parseRobotsTxt",
+    "kind": "function",
+    "source": "src/crawl/robots.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/crawl/robots.ts#robotsUrlFor",
+    "kind": "function",
+    "source": "src/crawl/robots.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/crawl/robots.ts#ruleMatches",
+    "kind": "function",
+    "source": "src/crawl/robots.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/adaptive.ts#allElements",
+    "kind": "function",
+    "source": "src/extract/adaptive.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/adaptive.ts#findWithAdaptiveSelector",
+    "kind": "function",
+    "source": "src/extract/adaptive.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/extract/adaptive.ts#matchesSelector",
+    "kind": "function",
+    "source": "src/extract/adaptive.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/adaptive.ts#normalize",
+    "kind": "function",
+    "source": "src/extract/adaptive.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/adaptive.ts#parseSelector",
+    "kind": "function",
+    "source": "src/extract/adaptive.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/adaptive.ts#textSimilarity",
+    "kind": "function",
+    "source": "src/extract/adaptive.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#allElements",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#cleanText",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#contentRoot",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#embeddedCandidates",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#escapeRegExp",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#excerptCandidate",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#extractChain",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/extract/chain.ts#extractPageRecord",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/extract/chain.ts#findRecordObject",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#flattenOffers",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#hasProductSignals",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#jsonLdCandidates",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#jsonLdObjects",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#microdataCandidates",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#nameOf",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#normalizeKind",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#propertyValue",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#rdfaCandidates",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#resolveTitle",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#rssCandidates",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/chain.ts#toExtractedBy",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/extract/chain.ts#withNameFromHeadline",
+    "kind": "function",
+    "source": "src/extract/chain.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/html.ts#attr",
+    "kind": "function",
+    "source": "src/extract/html.ts",
+    "tests": [
+      "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/extract/html.ts#decodeEntities",
+    "kind": "function",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/html.ts#findAll",
+    "kind": "function",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/extract/html.ts#findRawClose",
+    "kind": "function",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/html.ts#parseHtml",
+    "kind": "function",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/extract/html.ts#parseOpenTag",
+    "kind": "function",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/html.ts#textContent",
+    "kind": "function",
+    "source": "src/extract/html.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/extract/html.ts#tokenize",
+    "kind": "function",
+    "source": "src/extract/html.ts",
+    "tests": [
+      "test.extract.chain > tokenizes void tags, comments and entities without a dependency"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/extract/markdown.ts#block",
+    "kind": "function",
+    "source": "src/extract/markdown.ts",
+    "tests": [
+      "test.validate.gates > reproduces the success block with no failures"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/extract/markdown.ts#collapse",
+    "kind": "function",
+    "source": "src/extract/markdown.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/markdown.ts#htmlToMarkdown",
+    "kind": "function",
+    "source": "src/extract/markdown.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/extract/markdown.ts#inline",
+    "kind": "function",
+    "source": "src/extract/markdown.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/markdown.ts#renderChildren",
+    "kind": "function",
+    "source": "src/extract/markdown.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/markdown.ts#renderList",
+    "kind": "function",
+    "source": "src/extract/markdown.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/markdown.ts#renderTable",
+    "kind": "function",
+    "source": "src/extract/markdown.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/markdown.ts#selectContentRoot",
+    "kind": "function",
+    "source": "src/extract/markdown.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/schema.ts#isRecord",
+    "kind": "function",
+    "source": "src/extract/schema.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/schema.ts#typeMatches",
+    "kind": "function",
+    "source": "src/extract/schema.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/extract/schema.ts#validateSchema",
+    "kind": "function",
+    "source": "src/extract/schema.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/geometry.ts#bezierAnchors",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/geometry.ts#bezierPath",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/human/geometry.ts#buildLut",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/human/geometry.ts#clamp",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/geometry.ts#cubicAt",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/human/geometry.ts#fitts",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [
+      "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/geometry.ts#getRandomBoxPoint",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/geometry.ts#lengthBetween",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/human/geometry.ts#nonNegative",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/human/geometry.ts#overshoot",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [
+      "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/geometry.ts#sampleLut",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/human/geometry.ts#stepCount",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/geometry.ts#wheelSteps",
+    "kind": "function",
+    "source": "src/human/geometry.ts",
+    "tests": [
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/profiles.ts#clamp",
+    "kind": "function",
+    "source": "src/human/profiles.ts",
+    "tests": [
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/profiles.ts#createGhostProfile",
+    "kind": "function",
+    "source": "src/human/profiles.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/profiles.ts#createHumanizeProfile",
+    "kind": "function",
+    "source": "src/human/profiles.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/profiles.ts#createPlainProfile",
+    "kind": "function",
+    "source": "src/human/profiles.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/profiles.ts#lengthBetween",
+    "kind": "function",
+    "source": "src/human/profiles.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/human/profiles.ts#normalizeChance",
+    "kind": "function",
+    "source": "src/human/profiles.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/human/profiles.ts#orderedRange",
+    "kind": "function",
+    "source": "src/human/profiles.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/human/profiles.ts#pickTypo",
+    "kind": "function",
+    "source": "src/human/profiles.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/human/rng.ts#createSeededRng",
+    "kind": "function",
+    "source": "src/human/rng.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/human/rng.ts#hashSeed",
+    "kind": "function",
+    "source": "src/human/rng.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/human/rng.ts#hashString",
+    "kind": "function",
+    "source": "src/human/rng.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/mcp/server.ts#createMcpServer",
+    "kind": "function",
+    "source": "src/mcp/server.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/mcp/server.ts#handle",
+    "kind": "function",
+    "source": "src/mcp/server.ts",
+    "tests": [
+      "test.record.replay > is pure and needs no network or browser handle"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/mcp/server.ts#handleObject",
+    "kind": "function",
+    "source": "src/mcp/server.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/mcp/server.ts#lineStream",
+    "kind": "function",
+    "source": "src/mcp/server.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/mcp/server.ts#object",
+    "kind": "function",
+    "source": "src/mcp/server.ts",
+    "tests": [
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/manifest.ts#createFrameManifest",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/manifest.ts#fail",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
+      "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "test.validate.gates > reproduces the success block with no failures"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/manifest.ts#isJsonValue",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/manifest.ts#isNumber",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/manifest.ts#isRecord",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/manifest.ts#parseManifest",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/manifest.ts#serializeManifest",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/manifest.ts#stableStringify",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/manifest.ts#validateComposition",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/manifest.ts#validateElement",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/manifest.ts#validateFrames",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/manifest.ts#validateManifest",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/manifest.ts#validateProps",
+    "kind": "function",
+    "source": "src/record/manifest.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/renderer.ts#base64Encode",
+    "kind": "function",
+    "source": "src/record/renderer.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/renderer.ts#createEncoder",
+    "kind": "function",
+    "source": "src/record/renderer.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/renderer.ts#encodeSequence",
+    "kind": "function",
+    "source": "src/record/renderer.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/renderer.ts#escapeXml",
+    "kind": "function",
+    "source": "src/record/renderer.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/renderer.ts#exportImageSequence",
+    "kind": "function",
+    "source": "src/record/renderer.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/renderer.ts#findFrame",
+    "kind": "function",
+    "source": "src/record/renderer.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/renderer.ts#framesForRange",
+    "kind": "function",
+    "source": "src/record/renderer.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/renderer.ts#num",
+    "kind": "function",
+    "source": "src/record/renderer.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/renderer.ts#renderElement",
+    "kind": "function",
+    "source": "src/record/renderer.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "src/record/renderer.ts#renderFrame",
+    "kind": "function",
+    "source": "src/record/renderer.ts",
+    "tests": [
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/renderer.ts#renderFrameRange",
+    "kind": "function",
+    "source": "src/record/renderer.ts",
+    "tests": [
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/replay.ts#replay",
+    "kind": "function",
+    "source": "src/record/replay.ts",
+    "tests": [
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/replay.ts#replayFrame",
+    "kind": "function",
+    "source": "src/record/replay.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/screencast.ts#checkScreencastSupport",
+    "kind": "function",
+    "source": "src/record/screencast.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/screencast.ts#createScreencastRecorder",
+    "kind": "function",
+    "source": "src/record/screencast.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "src/record/screencast.ts#describeError",
+    "kind": "function",
+    "source": "src/record/screencast.ts",
+    "tests": [],
+    "covered": false,
+    "status": "untested"
+  },
+  {
+    "id": "tests/core.test.ts#record",
+    "kind": "function",
+    "source": "tests/core.test.ts",
+    "tests": [
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/crawl.test.ts#crawlOnce",
+    "kind": "function",
+    "source": "tests/crawl.test.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/crawl.test.ts#mockResponse",
+    "kind": "function",
+    "source": "tests/crawl.test.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/extract.test.ts#fixture",
+    "kind": "function",
+    "source": "tests/extract.test.ts",
+    "tests": [
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.core.fixture > maps the fixed local origin to fixture files",
+      "test.core.fixture > rejects external origins and traversal",
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/extract.test.ts#schema",
+    "kind": "function",
+    "source": "tests/extract.test.ts",
+    "tests": [
+      "test.extract.chain > schema.org microdata yields Ada Lovelace",
+      "test.extract.schema > reports sorted missing and wrong-typed fields without a model call",
+      "test.extract.schema > returns no errors for valid fields",
+      "test.extract.schema > returns no errors when no schema is supplied"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/record.test.ts#composition",
+    "kind": "function",
+    "source": "tests/record.test.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/record.test.ts#fakeRecorder",
+    "kind": "function",
+    "source": "tests/record.test.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/record.test.ts#frames",
+    "kind": "function",
+    "source": "tests/record.test.ts",
+    "tests": [
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > returns frames in index order with hashes matching the renderer"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "tests/record.test.ts#manifest",
+    "kind": "function",
+    "source": "tests/record.test.ts",
+    "tests": [
+      "test.craw-plugin.manifest > contains every verified required field and a valid id",
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "types/bun.d.ts#describe",
+    "kind": "function",
+    "source": "types/bun.d.ts",
+    "tests": [],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "types/bun.d.ts#it",
+    "kind": "function",
+    "source": "types/bun.d.ts",
+    "tests": [
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.core.hash > matches known SHA-256 vectors without node:crypto",
+      "test.core.output > writes Craw-compatible deterministic artifacts with caps",
+      "test.core.page > enforces strict actionability semantics",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.extract.adaptive > chooses by text similarity deterministically",
+      "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+      "test.extract.chain > RSS feed.xml yields the rss source and a Feed Entry title",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.extract.chain > tokenizes void tags, comments and entities without a dependency",
+      "test.extract.schema > reports sorted missing and wrong-typed fields without a model call",
+      "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100",
+      "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses",
+      "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "test.oujiji.docs.emit > adds canonical rows exactly once inside the status regions",
+      "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "test.oujiji.docs.emit > names the file when a status marker is missing",
+      "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "test.oujiji.emit.plan > classifies create, unchanged and update rows and sorts by path",
+      "test.oujiji.emit.plan > preserves markers when replacing a fenced region",
+      "test.oujiji.emit.plan > rejects undeclared outputs and duplicate path claims",
+      "test.oujiji.emit.plan > renders a deterministic plan with no environment or clock data",
+      "test.oujiji.emit.plan > requires generated blobs to carry the marker",
+      "test.oujiji.engine.emit > derives a sorted self-description from engine sources",
+      "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "test.oujiji.engine.emit > uses fixed fallback values for an empty file map",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.oujiji.scan > collects command ids from dispatch and the registry without duplicates",
+      "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "test.oujiji.scan > collects functions and arrows in path order with an exported flag",
+      "test.oujiji.spine.emit > declares exactly the spine outputs and the required metadata",
+      "test.oujiji.spine.emit > derives exactly the sorted ids and sorted JSON keys from a small registry",
+      "test.oujiji.spine.emit > emits a marked YAML file containing each derived id exactly once",
+      "test.oujiji.spine.emit > invents no ids that are absent from the authority",
+      "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
+      "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.validate.gates > reproduces the success block with no failures",
+      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  },
+  {
+    "id": "types/bun.d.ts#test",
+    "kind": "function",
+    "source": "types/bun.d.ts",
+    "tests": [
+      "test.core.doctor > fails when a runtime dependency is declared",
+      "test.core.doctor > reports missing browser without failing when a fixture is present",
+      "test.core.fixture > maps the fixed local origin to fixture files",
+      "test.core.fixture > rejects external origins and traversal",
+      "test.core.hash > canonicalizes URLs for stable page ids",
+      "test.core.hash > matches known SHA-256 vectors without node:crypto",
+      "test.core.output > writes Craw-compatible deterministic artifacts with caps",
+      "test.core.page > enforces strict actionability semantics",
+      "test.core.page > re-resolves strict locators and dispatches CDP input",
+      "test.core.queue > deduplicates canonically and orders by depth then url",
+      "test.core.scheduler > applies per-domain delay on the injected clock and preserves input order",
+      "test.craw-plugin.manifest > contains every verified required field and a valid id",
+      "test.craw-plugin.manifest > exports hooks on the default plugin object, not just manifest()",
+      "test.craw-plugin.records > honors maxPages, maxRecords and rejects file urls",
+      "test.craw-plugin.records > returns exactly { records, errors } with Craw-shaped records",
+      "test.craw-plugin.records > runs the advertised run and doctor endpoints deterministically",
+      "test.crawl.determinism > crawls the fixture site byte-identically without revisits or private pages",
+      "test.crawl.determinism > honors Retry-After through the virtual clock and records denied/quota errors",
+      "test.crawl.determinism > paces pages per domain without sleeping before the first fetch",
+      "test.crawl.determinism > seeds the frontier from robots sitemap, sitemap.xml and feed.xml",
+      "test.crawl.frontier > canonicalizes and deduplicates /, /index.html and trailing slashes",
+      "test.crawl.frontier > honors robots disallow for the private fixture page",
+      "test.crawl.frontier > orders breadth-first by depth then lexicographic URL and enforces depth",
+      "test.crawl.frontier > rejects file URLs and external hosts while localOnly is true",
+      "test.crawl.robots > parses allow, disallow, sitemap and crawl-delay deterministically",
+      "test.crawl.robots > parses sitemap/feed fixtures and extracts same-origin links only",
+      "test.crawl.robots > uses longest-prefix matching, allow tie-break and empty-robots default",
+      "test.extract.adaptive > chooses by text similarity deterministically",
+      "test.extract.adaptive > returns null when no candidate matches",
+      "test.extract.adaptive > supports tag[attr=value] selectors with attribute and text hints",
+      "test.extract.chain > DOM heuristic fallback yields excerpt on a tiny custom document",
+      "test.extract.chain > JSON-LD wins on index.html with a jsonld extractedBy",
+      "test.extract.chain > RDFa yields the headline as the extracted name",
+      "test.extract.chain > RSS feed.xml yields the rss source and a Feed Entry title",
+      "test.extract.chain > embedded __NEXT_DATA__ state yields the embedded product",
+      "test.extract.chain > extractPageRecord is deterministic and satisfies PageRecord rules",
+      "test.extract.chain > fails closed on ambiguity: earlier source wins and conflict is recorded",
+      "test.extract.chain > schema.org microdata yields Ada Lovelace",
+      "test.extract.chain > tokenizes void tags, comments and entities without a dependency",
+      "test.extract.markdown > preserves structure and strips header/footer boilerplate",
+      "test.extract.schema > reports sorted missing and wrong-typed fields without a model call",
+      "test.extract.schema > returns no errors for valid fields",
+      "test.extract.schema > returns no errors when no schema is supplied",
+      "test.human.ghost > click orders moves, hesitate, press and release with explicit details",
+      "test.human.ghost > exposes deterministic Fitts, anchor and box-sampling primitives",
+      "test.human.ghost > long moves are bounded, monotonic and include an overshoot correction",
+      "test.human.ghost > repeated moves never grow the trace beyond the 512-event cap",
+      "test.human.ghost > wheelSteps clamps speed and emits one event at speed 100",
+      "test.human.humanize > typing is bounded, jittered and deterministic with mistakes and space pauses",
+      "test.human.seed > plain profile emits a deterministic, bounded trace",
+      "test.human.seed > same seed and action sequence produce identical trace JSON and hash",
+      "test.human.seed > seeded RNG streams, inclusive ints and forks are deterministic",
+      "test.oujiji.docs.emit > adds canonical rows exactly once inside the status regions",
+      "test.oujiji.docs.emit > is idempotent: a second generation produces byte-identical docs",
+      "test.oujiji.docs.emit > names the file when a status marker is missing",
+      "test.oujiji.docs.emit > preserves unmarked bytes, existing rows and the changelog header",
+      "test.oujiji.emit.plan > classifies create, unchanged and update rows and sorts by path",
+      "test.oujiji.emit.plan > preserves markers when replacing a fenced region",
+      "test.oujiji.emit.plan > rejects undeclared outputs and duplicate path claims",
+      "test.oujiji.emit.plan > renders a deterministic plan with no environment or clock data",
+      "test.oujiji.emit.plan > requires generated blobs to carry the marker",
+      "test.oujiji.engine.emit > derives a sorted self-description from engine sources",
+      "test.oujiji.engine.emit > is byte-stable and declares only its own output",
+      "test.oujiji.engine.emit > uses fixed fallback values for an empty file map",
+      "test.oujiji.scan > builds a sorted Kumo inventory with counts and no fabricated records",
+      "test.oujiji.scan > classifies matrix rows as covered, untested or planned",
+      "test.oujiji.scan > collects command ids from dispatch and the registry without duplicates",
+      "test.oujiji.scan > collects docs and bun:test suites with stable ids",
+      "test.oujiji.scan > collects functions and arrows in path order with an exported flag",
+      "test.oujiji.scan > collects registry features sorted by group and id",
+      "test.oujiji.spine.emit > declares exactly the spine outputs and the required metadata",
+      "test.oujiji.spine.emit > derives exactly the sorted ids and sorted JSON keys from a small registry",
+      "test.oujiji.spine.emit > emits a marked YAML file containing each derived id exactly once",
+      "test.oujiji.spine.emit > invents no ids that are absent from the authority",
+      "test.oujiji.spine.emit > produces byte-identical output on repeated generation",
+      "test.oujiji.spine.emit > throws with the input path when the registry is missing or unparseable",
+      "test.oujiji.validate > fails when the deterministic test count is below the configured minimum",
+      "test.oujiji.validate > fails with the exact id when a required document is missing",
+      "test.oujiji.validate > only one",
+      "test.oujiji.validate > passes on a clean synthetic tree",
+      "test.oujiji.validate > reports an unparseable spine blob with its path",
+      "test.oujiji.validate > warns about an unresolved relative doc link but does not fail",
+      "test.oujiji.validate > warns when a configured surface is absent from the spine",
+      "test.record.frames > feeds an inclusive range to a pluggable encoder",
+      "test.record.frames > image sequence data URLs are stable and decode to the rendered SVG bytes",
+      "test.record.frames > rejects duplicate and out-of-range frame indexes",
+      "test.record.frames > renderFrame is pure per index, escapes text and differs across frames",
+      "test.record.frames > renderFrameRange is inclusive and invalid indexes throw",
+      "test.record.frames > serializes twice byte-identically and round-trips through parse",
+      "test.record.replay > is pure and needs no network or browser handle",
+      "test.record.replay > returns frames in index order with hashes matching the renderer",
+      "test.record.screencast > records injected chunks and reports deterministic:false",
+      "test.record.screencast > selects the first supported MIME type from the preferred list",
+      "test.record.screencast > throws an explicit error when display capture permission is denied",
+      "test.surfaces.cli > returns a usage error for an unknown command",
+      "test.surfaces.cli > runs doctor and scrape through the CLI dispatcher",
+      "test.surfaces.mcp > calls a tool deterministically through an in-memory transport",
+      "test.surfaces.mcp > reports unknown tools without throwing",
+      "test.surfaces.shared-ids > honors --headed as the opt-out of default headless mode",
+      "test.surfaces.shared-ids > rejects ambiguous or invalid flags",
+      "test.surfaces.shared-ids > uses the same ids for CLI, agent descriptors and MCP",
+      "test.validate.gates > reproduces the success block with no failures",
+      "test.validate.mutation-trap > names the broken capability when an expected hash is wrong",
+      "test.validate.mutation-trap > traps record and interact capabilities independently"
+    ],
+    "covered": true,
+    "status": "covered"
+  }
+]

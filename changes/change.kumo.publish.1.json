@@ -1,0 +1,32 @@
+{
+  "id": "change.kumo.publish.1",
+  "title": "Align Kumo repository and package metadata with agnamolabs/kumo",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "orchestrator",
+  "files": [
+    "package.json",
+    ".gitignore",
+    "README.md",
+    "HANDOFF.md",
+    "VERIFICATION.md",
+    "docs/objective.md",
+    "docs/questions.md",
+    "src/craw-plugin/plugin.ts",
+    "scripts/craw-validate.ts",
+    "scripts/validate.ts",
+    "tests/craw-plugin.test.ts"
+  ],
+  "skills": ["docs-sync", "definition-of-success"],
+  "contracts": ["browser-pool-extension-contract", "derived-artifacts-contract"],
+  "tests": ["test.craw-plugin.manifest"],
+  "success": {
+    "assertions": [
+      "package.json names @agnamo/kumo, points at github.com/agnamolabs/kumo and publishes publicly",
+      "Craw plugin manifest and validation expect @agnamo/kumo and the agnamolabs/kumo homepage",
+      "npm pack --dry-run and npm publish --dry-run succeed for the public package",
+      "git tag v0.1.0 matches package.json version"
+    ],
+    "evidence": ["bun test tests/craw-plugin.test.ts", "npm pack --dry-run", "npm publish --dry-run"]
+  }
+}

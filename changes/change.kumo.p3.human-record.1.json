@@ -1,0 +1,35 @@
+{
+  "id": "change.kumo.p3.human-record.1",
+  "title": "Implement seeded human input profiles and replayable recording",
+  "source": "browser-pool-extension-contract",
+  "status": "approved",
+  "owner": "orchestrator",
+  "files": [
+    "src/human/rng.ts",
+    "src/human/clock.ts",
+    "src/human/geometry.ts",
+    "src/human/profiles.ts",
+    "src/human/trace.ts",
+    "src/human/index.ts",
+    "src/record/manifest.ts",
+    "src/record/renderer.ts",
+    "src/record/screencast.ts",
+    "src/record/replay.ts",
+    "src/record/index.ts",
+    "tests/human.test.ts",
+    "tests/record.test.ts"
+  ],
+  "skills": ["deterministic-tests", "contract-first-feature"],
+  "contracts": ["browser-pool-extension-contract", "test-contract"],
+  "tests": ["test.human.seed", "test.human.ghost", "test.human.humanize", "test.record.frames", "test.record.screencast", "test.record.replay"],
+  "success": {
+    "assertions": [
+      "Same seed and virtual clock produce byte-identical traces; different seeds differ",
+      "--ghost and --humanize each produce a bounded movement/keystroke trace",
+      "Frame manifests are JSON-serializable, timestamp-free and hash-stable",
+      "renderFrame is a pure function of frame index and props; replay needs no live browser",
+      "Screencast uses injected MediaRecorder/getDisplayMedia and is never labeled deterministic"
+    ],
+    "evidence": ["bun test tests/human.test.ts", "bun test tests/record.test.ts", "bun run typecheck"]
+  }
+}
